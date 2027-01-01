@@ -1,6 +1,6 @@
 # 10,000 Thai words
 
-Flashcards and search for 10,000 Thai words, most useful first. About 1,000 show a related Sanskrit word in Devanagari.
+Flashcards and search for 10,000 Thai words, most useful first. About 1,000 show a related Sanskrit word in Devanagari. It also has 123 Kham Mueang (Northern Thai) words with their Central Thai pairs, and a map of Thai consonants against Devanagari.
 
 Open it: https://arviman.github.io/thai-words/
 
@@ -8,4 +8,6 @@ Open it: https://arviman.github.io/thai-words/
 
 Meanings, pronunciation and Sanskrit links come from [Wiktionary](https://en.wiktionary.org/wiki/Category:Thai_lemmas) contributors, via [kaikki.org](https://kaikki.org/dictionary/Thai/), shortened and partly rewritten. Word order uses [FrequencyWords](https://github.com/hermitdave/FrequencyWords) and the corpora in [PyThaiNLP](https://github.com/PyThaiNLP/pythainlp).
 
-The word list is shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Kham Mueang words come from Wiktionary and Wikipedia's [Northern Thai language](https://en.wikipedia.org/wiki/Northern_Thai_language) article, with a few phrases and the Central Thai pairs added by hand.
+
+The word lists are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
