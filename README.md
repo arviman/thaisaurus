@@ -14,6 +14,8 @@ Signing in with Google is optional and keeps your words on every device, using F
 
 Meanings, pronunciation and Sanskrit links come from [Wiktionary](https://en.wiktionary.org/wiki/Category:Thai_lemmas) contributors, via [kaikki.org](https://kaikki.org/dictionary/Thai/), shortened and partly rewritten. Word order uses [FrequencyWords](https://github.com/hermitdave/FrequencyWords) and the corpora in [PyThaiNLP](https://github.com/PyThaiNLP/pythainlp).
 
+Example sentences for the first 1,000 words (`examples.csv`) come from [Tatoeba](https://tatoeba.org) contributors ([CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/); `source` is the sentence number) and Wiktionary (`W:` and the entry), some with the English tidied. Those marked `C` were written by AI and haven't been checked by a Thai speaker.
+
 Kham Mueang words come from Wiktionary and Wikipedia's [Northern Thai language](https://en.wikipedia.org/wiki/Northern_Thai_language) article, with a few phrases and the Central Thai pairs added by hand.
 
 The word lists are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

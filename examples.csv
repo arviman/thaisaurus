@@ -1,0 +1,1246 @@
+number,use,thai,english,source,pronunciation
+1,"no, not",ผมไม่หิว,I'm not hungry.,C,pǒm mâi hǐu
+2,at,ฉันอยู่ที่บ้านตอนนั้น,I was at home then.,8671235,chǎn yùu tîi bâan dtɔɔn-nán
+2,place,ผมกำลังหาที่นั่ง,I'm looking for a place to sit.,10531545,pǒm gam-lang hǎa tîi-nâng
+2,"that, which, who",คนที่โทรมาคือใคร,Who is the person who called?,C,kon tîi too-rá- maa kʉʉ krai
+3,to go,ฉันจะไป,I'll go.,8669203,chǎn jà bpai
+3,away,พวกเขาทั้งหมดวิ่งหนีไป,They all ran away.,10647613,pûuak-kǎo táng-mòt wîng nǐi bpai
+3,too,เขามาถึงเร็วเกินไป,He arrived too early.,8669456,kǎo maa-tʉ̌ng reo gəən-bpai
+4,"will, going to",ผมจะไปช่วยคุณ,I'm going to help you.,10364155,pǒm jà bpai chûai kun
+5,to be,เป็นไปไม่ได้!,It can't be!,7878812,bpen-bpai-mâi-dâi
+5,to know how to,เขาว่ายน้ำเป็น,He knows how to swim.,C,kǎo wâai-náam bpen
+6,can,ผมไปกับคุณได้,I can go with you.,10162195,pǒm bpai gàp kun dâai
+6,to get,คุณได้มันมาจากไหน?,Where did you get that?,8720133,kun dâai man maa-jàak nǎi
+6,did (before the verb),เมื่อวานฉันไม่ได้ไป,I didn't go yesterday.,C,mʉ̂ʉa-waan chǎn mâi dâai bpai
+7,to have,เธอกำลังจะมีลูก,She's going to have a baby.,11084431,təə gam-lang jà mii lûuk
+7,there is/are,มีผู้รอดชีวิตไหม,Are there survivors?,10220328,mii pûu-rɔ̂ɔt-chii-wít mǎi
+8,"I, me",เขาดีต่อฉันมาก,He's so good to me.,W:ดี,kǎo dii dtɔ̀ɔ chǎn mâak
+9,to say,คุณว่าอะไรนะ,What did you say?,11533349,kun wâa à-rai ná
+9,that,เขาบอกว่าจะมา,He said that he would come.,C,kǎo bɔ̀ɔk wâa jà maa
+10,already,ผมเคยพูดไปแล้ว,I've said that already.,10624626,pǒm kəəi pûut bpai lɛ́ɛo
+10,then,แล้วเราจะทำอะไร,Then what will we do?,C,lɛ́ɛo rao jà tam à-rai
+11,also,ฉันก็ไม่กินเนื้อวัว,I also do not eat beef.,W:ก็,chǎn gɔ̂ mâi gin nʉ́ʉa wuua
+11,"then, so",ถ้าเหนื่อยก็พัก,"If you're tired, then rest.",C,tâa nʉ̀ai gɔ̂ pák
+12,since,ฉันรู้จักเขามาตั้งแต่เขายังเป็นเด็ก,I have known him since he was a baby.,7784234,chǎn rúu-jàk kǎo maa dtâng-dtɛ̀ɛ kǎo yang bpen dèk
+12,to come,เพื่อนจะมาที่บ้าน,My friend is coming to my house.,C,pʉ̂ʉan jà maa tîi bâan
+12,towards the speaker,เอาน้ำมาให้หน่อย,Please bring me some water.,C,ao náam maa hâi nɔ̀i
+13,of,นี่คือเพื่อนของผม,This is my friend.,13228522,nîi kʉʉ pʉ̂ʉan kɔ̌ɔng pǒm
+13,"thing, stuff",ผมต้องการของบางอย่าง,I want some of that stuff.,10517735,pǒm dtɔ̂ng-gaan kɔ̌ɔng baang yàang
+14,in,คุณเป็นอย่างไรในโรงเรียน?,How are you doing in school?,7879094,kun bpen yàang-rai nai roong-riian
+14,inside,ห้องน้ำอยู่ด้านในห้องนอน,The bathroom is inside the bedroom.,W:ห้อง,hɔ̂ng-náam yùu dâan nai hɔ̂ng-nɔɔn
+14,into,มองเข้าไปในตาของฉัน,Look into my eyes.,8722681,mɔɔng kâo-bpai nai dtaa kɔ̌ɔng chǎn
+15,and,ฉันเหนื่อยและอยากไปนอน,I am tired and I want to go to bed.,8728779,chǎn nʉ̀ai lɛ́ yàak bpai nɔɔn
+16,something,เกิดอะไรบางอย่างขึ้น,Something happened.,8669511,gə̀ət à-rai baang yàang kʉ̂n
+16,anything,คุณไม่ต้องทำอะไร,You don't have to do anything.,10633701,kun mâi dtɔ̂ng tam à-rai
+16,what?,นี่คืออะไร,What is this?,C,nîi kʉʉ à-rai
+17,to give,คุณจะให้อะไรผม,What'll you give me?,10365778,kun jà hâi à-rai pǒm
+17,to let,ให้ฉันช่วยคุณ,Let me help you.,8718045,hâi chǎn chûai kun
+17,for,ฉันซื้อให้คุณ,I bought it for you.,C,chǎn sʉ́ʉ hâi kun
+18,"to be at, to stay",ฉันจะอยู่ที่นี่,I'll stay here.,8679081,chǎn jà yùu tîi-nîi
+18,-ing (after the verb),เขานอนอยู่,He is sleeping.,C,kǎo nɔɔn yùu
+19,but,แต่ฉันไม่อยาก,But I don't want to.,8669291,dtɛ̀ɛ chǎn mâi yàak
+19,only,หน้าร้านมีแต่ขยะ,The store front has only trash.,W:หน้า,nâa ráan mii dtɛ̀ɛ kà-yà
+20,"I, me",ผมพาเพื่อนมาด้วย,I brought some friends with me.,10599684,pǒm paa pʉ̂ʉan maa dûai
+20,hair,ผมของฉันยาวเกินไป,My hair is too long.,8671152,pǒm kɔ̌ɔng chǎn yaao gəən-bpai
+21,"he, she, they",พวกเขาพูดอะไรบ้าง,What are they saying?,4437204,pûuak-kǎo pûut à-rai bâng
+21,mountain,ตอนนั้นฉันอยู่ในเขา,I was in the mountains.,4287126,dtɔɔn-nán chǎn yùu nai kǎo
+22,together,อยู่ด้วยกัน,Stay together.,8715734,yùu dûai-gan
+22,each other,เรารักกัน,We love each other.,C,rao rák gan
+23,makes a verb a noun,การเรียนภาษาไทยสนุกมาก,Learning Thai is a lot of fun.,C,gaan-riian paa-sǎa tai sà-nùk mâak
+24,Mr/Ms,คุณกมลอยู่ไหมครับ,Is Mr Kamon here?,W:กมล,kun gà-mon yùu mǎi kráp
+25,"oily, rich",แกงนี้มันมาก,This curry is very rich.,W:มัน,gɛɛng níi man mâak
+25,it,มันอยู่ที่ไหน,Where is it?,C,man yùu tîi-nǎi
+26,"to do, to make",คุณทำอะไรลงไป,What have you been doing?,8675770,kun tam à-rai long bpai
+27,"okay?, you know",ไม่ต้องห่วงหรอกนะ,Don't worry about it!,11533375,mâi dtɔ̂ng hùuang rɔ̀k ná
+28,person,คุณคือคนที่เราต้องการ,You're just the person we need.,11127325,kun kʉʉ kon tîi rao dtɔ̂ng-gaan
+28,people,ผมชอบช่วยคน,I like helping people.,10351161,pǒm chɔ̂ɔp chûai kon
+28,counting people,ฉันมีเพื่อนสามคน,I have three friends.,C,chǎn mii pʉ̂ʉan sǎam kon
+29,"yes, that's right",ใช่ นี่บ้านของฉัน,"Yes, this is my house.",C,châi nîi bâan kɔ̌ɔng chǎn
+30,"to know, to be aware",ฉันต้องรู้ว่าทำไม,I have to know why.,8720170,chǎn dtɔ̂ng rúu wâa tam-mai
+31,"we, us",เราขึ้นอยู่กับคุณ,We depend on you.,8669485,rao kʉ̂n yùu gàp kun
+32,"also, too",ช่วยเขาด้วยนะ,Help him too.,W:นะ,chûai kǎo dûai ná
+32,please,โปรดช่วยฉันด้วย,"Help me, please.",8850935,bpròot chûai chǎn dûai
+32,with,ฉันไปด้วยได้ไหม,Can I go with you?,C,chǎn bpai dûai dâai mǎi
+33,with,ผมจะไปกับคุณ,I am going with you.,9670970,pǒm jà bpai gàp kun
+34,these,พวกนี้สำหรับคุณ,These are for you.,7878961,pûuak níi sǎm-ràp kun
+35,"to go up, get on",เราขึ้นรถไฟที่นี่,We get on the train here.,C,rao kʉ̂n rót-fai tîi-nîi
+35,to increase,ราคาขึ้นทุกปี,The price goes up every year.,C,raa-kaa kʉ̂n túk bpii
+36,nice,เมื่อวานอากาศดีมาก,"Yesterday, the weather was very nice.",1794225,mʉ̂ʉa-waan aa-gàat dii mâak
+36,fine,ทุกอย่างเรียบร้อยดี,Everything's fine.,8675882,túk-yàang rîiap-rɔ́ɔi dii
+36,excellent,มีศิษย์เก่าดีเด่นหลายคน,There are many excellent alumni.,W:ดีเด่น,mii sìt gào dii-dèn lǎai kon
+37,or,คุณเป็นชาวอเมริกันหรือฝรั่งเศส,Are you American or French?,8673117,kun bpen chaao à-mee-rí-gan rʉ̌ʉ fà-ràng-sèet
+38,"must, have to",คุณต้องมากับฉัน,You must come with me.,8675768,kun dtɔ̂ng maa gàp chǎn
+39,those,คนพวกนั้นคือใคร?,Who are those guys?,8703165,kon pûuak nán kʉʉ krai
+40,"she, her",คุณรักเธอไหม?,Do you love her?,8850958,kun rák təə mǎi
+41,at all,ฉันไม่ชอบมันเลย,I don't like it at all.,8717363,chǎn mâi chɔ̂ɔp man ləəi
+41,totally,แพงจังเลยนะ,It's so expensive!,1762947,pɛɛng jang ləəi ná
+41,"so, therefore",ฝนตก เลยไม่ได้ไป,"It rained, so I didn't go.",C,fǒn dtòk ləəi mâi dâai bpai
+42,"kind, type",ฉันซื้อผลไม้สามอย่าง,I bought three kinds of fruit.,C,chǎn sʉ́ʉ pǒn-lá-máai sǎam yàang
+42,"like, as",ทำอย่างนี้,Do it like this.,C,tam yàang níi
+42,-ly,เขาขับรถอย่างช้าๆ,He drives slowly.,C,kǎo kàp rót yàang cháa cháa
+43,a lot,มันช่วยฉันอย่างมาก,It helped me a lot.,8669155,man chûai chǎn yàang mâak
+43,very,อาหารนี้อร่อยมาก,This food is very tasty.,C,aa-hǎan níi à-rɔ̀i mâak
+44,"is, namely",นี่คือแม่ของฉัน,This is my mother.,C,nîi kʉʉ mɛ̂ɛ kɔ̌ɔng chǎn
+45,this,นี่เพื่อนของฉัน,This is my friend.,C,nîi pʉ̂ʉan kɔ̌ɔng chǎn
+46,from,มันทำมาจากอะไร?,What's it made from?,8817723,man tam maa-jàak à-rai
+46,"to leave, part from",อย่าออกจากเมือง,Don't leave town.,8715751,yàa ɔ̀ɔk-jàak mʉʉang
+47,to see,เราต้องได้เห็นมัน,I've got to see it.,10777047,rao dtɔ̂ng dâai hěn man
+47,to think,ฉันเห็นว่าเขาพูดถูก,I think he's right.,C,chǎn hěn wâa kǎo pûut tùuk
+48,makes an adjective or verb a noun,ความสุขอยู่ที่ใจ,Happiness is in the heart.,C,kwaam-sùk yùu tîi jai
+49,polite particle,สบายดีไหมครับ,How are you?,W:สบายดีไหม,sà-baai-dii mǎi kráp
+49,yes,ครับ ผมชอบ,"Yes, I like it.",11984574,kráp pǒm chɔ̂ɔp
+50,about,ใครบอกคุณเรื่องนั้น,Who told you about that?,10239095,krai bɔ̀ɔk kun rʉ̂ʉang nán
+50,"story, matter",เขาเล่าเรื่องตลกให้ฟัง,He told a funny story.,C,kǎo lâo rʉ̂ʉang-dtà-lòk hâi fang
+51,mother,คุณเป็นแม่ที่ดี,You're a good mother.,8679070,kun bpen mɛ̂ɛ tîi dii
+52,to take,เนี่ยเอาไป,"Here, take this.",W:เนี่ย,nîia ao bpai
+52,to want,เอาน้ำเย็นไหม,Do you want some cold water?,C,ao náam yen mǎi
+53,"to enter, go in",ฉันไม่อยากเข้านอน,I don't want to go to bed.,8714370,chǎn mâi yàak kâo-nɔɔn
+54,to speak,คุณพูดภาษาไทยเป็นไหม,Do you speak Thai?,W:พูด,kun pûut paa-sǎa tai bpen mǎi
+55,to look,ดูว่าใครกำลังพูดอยู่,Look who's talking.,8720323,duu wâa krai gam-lang pûut yùu
+55,to watch,พวกเขาดูโทรทัศน์,They were watching television.,8675830,pûuak-kǎo duu too-rá-tát
+56,still,คุณยังอยู่ที่นั่นไหม,Are you still out there?,10568778,kun yang yùu tîi-nân mǎi
+56,yet,เขายังมาไม่ถึง,He hasn't arrived yet.,8703064,kǎo yang maa mâi tʉ̌ng
+56,not yet,พวกเขายังไม่มา,They're not here yet.,10277428,pûuak-kǎo yang mâi maa
+57,more,ผมไม่ต้องการอะไรอีกแล้ว,I'd like nothing more.,10649404,pǒm mâi dtɔ̂ng-gaan à-rai ìik lɛ́ɛo
+57,again,ผมแน่ใจว่าเราจะได้เจอกันอีก,I'm sure we'll see each other again.,10078045,pǒm nɛ̂ɛ-jai wâa rao jà dâai jəə-gan ìik
+58,to think,ฉันคิดว่าฉันเข้าใจ,I think I understand.,8679055,chǎn kít wâa chǎn kâo-jai
+59,to be born,คุณเกิดที่นี่ไหม?,Were you born here?,8719733,kun gə̀ət tîi-nîi mǎi
+59,to happen,มันจะไม่เกิดขึ้น,That won't happen.,4287142,man jà mâi gə̀ət-kʉ̂n
+60,to go out,ออกมาหรือยัง,Have you come out?,W:ออก,ɔ̀ɔk maa rʉ̌ʉ-yang
+60,out,พาทุกคนออกไป,Get everybody out.,10220374,paa túk-kon ɔ̀ɔk bpai
+61,by,นิยายเรื่องนี้แต่งโดยคนไทย,This novel was authored by a Thai.,W:แต่ง,ní-yaai rʉ̂ʉang níi dtɛ̀ng dooi kon tai
+62,Mr,นายสมชายมาแล้ว,Mr Somchai is here.,C,naai sǒm-chaai maa lɛ́ɛo
+63,if,คุณกลับบ้านได้ถ้าต้องการ,You can go home if you like.,8675785,kun glàp-bâan dâai tâa dtɔ̂ng-gaan
+64,you (very respectful),ยินดีต้อนรับทุกท่านครับ,Welcome all of you.,W:ทุกท่าน,yin-dii dtɔ̂ɔn-ráp túk-tân kráp
+65,to tell,ผมบอกใครไม่ได้,I can't tell anyone.,10162016,pǒm bɔ̀ɔk krai mâi dâai
+66,"way, path, direction",คุณจะไปทางไหน,Which way are you going?,10264939,kun jà bpai taang nǎi
+67,one,ฉันต้องการกาแฟหนึ่งแก้ว,I would like a cup of coffee.,8850912,chǎn dtɔ̂ng-gaan gaa-fɛɛ nʉ̀ng gɛ̂ɛo
+68,father,พ่อของคุณอยู่ที่ไหน?,Where is your father?,7878436,pɔ̂ɔ kɔ̌ɔng kun yùu tîi-nǎi
+69,because,นั่นเป็นเพราะว่าคุณเป็นผู้หญิง,That's because you're a girl.,7878380,nân bpen prɔ́-wâa kun bpen pûu-yǐng
+69,melodious,เพลงนี้เพราะมาก,This song is lovely.,C,pleeng níi prɔ́ mâak
+70,to keep,ฉันจะเก็บสิ่งนี้ไว้ได้ไหม?,Can I keep this?,8728806,chǎn jà gèp sìng níi wái dâai mǎi
+70,for later (after the verb),จองโต๊ะไว้แล้ว,I've booked a table.,C,jɔɔng dtó wái lɛ́ɛo
+71,who,ฉันรู้ว่าใครทำ,I knew who did it.,11082924,chǎn rúu wâa krai tam
+71,someone,มีใครอยู่ไหม,Is anyone there?,C,mii krai yùu mǎi
+72,to arrive,มาถึงในวันจันทร์,Arriving on Monday.,W:ใน,maa-tʉ̌ng nai wan jan
+72,until,เธอไม่ว่างไปถึงเดือนหน้า,She is not free until next month.,W:ว่าง,təə mâi wâang bpai tʉ̌ng dʉʉan nâa
+72,about,คุณกำลังพูดถึงอะไร?,What are you talking about?,7878408,kun gam-lang pûut tʉ̌ng à-rai
+73,when,โทรหาผมเมื่อเสร็จแล้ว,Call me when it's done.,10486280,too-rá- hǎa pǒm mʉ̂ʉa sèt lɛ́ɛo
+73,ago,นั่นเมื่อนานมาแล้ว,That was ages ago.,10351027,nân mʉ̂ʉa naan-maa-lɛ́ɛo
+74,year,ฉันอยู่ที่นี่มาห้าปีแล้ว,I've lived here for five years.,C,chǎn yùu tîi-nîi maa hâa bpii lɛ́ɛo
+75,really,เขาเป็นคนไทยจริงหรือ?,Is he really a Thai?,W:หรือ,kǎo bpen kon tai jing rʉ̌ʉ
+75,true,นั่นไม่จริงเลย,That isn't quite true.,10176538,nân mâi jing ləəi
+76,"more than, -er",มันถูกกว่าที่ฉันคิด,It was cheaper than I thought.,8719798,man tùuk gwàa tîi chǎn kít
+77,to listen,คุณไม่ได้ฟังฉัน,You're not listening to me.,8722758,kun mâi dâai fang chǎn
+77,to hear,มาฟังเรื่องน่ารักของคู่นี้ดีกว่า,Let's hear some lovely stories of this couple!,W:น่ารัก,maa fang rʉ̂ʉang nâa-rák kɔ̌ɔng kûu níi dii-gwàa
+78,Thai,ผมพูดไทยไม่เป็น,I don't speak Thai,W:ไทย,pǒm pûut tai mâi bpen
+79,child,คุณมีลูกแล้วหรือยัง,Do you have children?,W:หรือยัง,kun mii lûuk lɛ́ɛo rʉ̌ʉ-yang
+80,before,ไม่เคยคิดมาก่อนเลย,Never thought before.,W:เคย,mâi kəəi kít maa gɔ̀ɔn ləəi
+80,early,คุณควรไปถึงสนามบินก่อนเวลา,You should get to the airport early.,10554189,kun kuuan bpai tʉ̌ng sà-nǎam-bin gɔ̀ɔn wee-laa
+80,previous,นายกคนก่อน,The previous prime minister.,W:ก่อน,naa-yók kon gɔ̀ɔn
+81,to follow,ตามฉันมา,Follow me.,C,dtaam chǎn maa
+81,according to,ทำตามที่หมอบอก,Do as the doctor says.,C,tam dtaam-tîi mɔ̌ɔ bɔ̀ɔk
+81,along,เราเดินตามถนน,We walked along the road.,C,rao dəən dtaam tà-nǒn
+82,cheap,มันไม่ถูก,It isn't cheap.,8817555,man mâi tùuk
+82,correct,คุณคิดว่าอันไหนถูก?,Which one do you think is correct?,6537584,kun kít wâa an nǎi tùuk
+82,"passive, usually bad",เขาถูกงูกัด,He was bitten by a snake.,C,kǎo tùuk nguu gàt
+83,day,ฉันดื่มกาแฟทุกวัน,I drink coffee every day.,C,chǎn dʉ̀ʉm gaa-fɛɛ túk-wan
+84,"body, size",เธอตัวเล็กกว่าฉัน,She's smaller than me.,8675715,təə dtuua lék gwàa chǎn
+84,"counting animals, clothes, furniture",ฉันมีหมาสองตัว,I have two dogs.,C,chǎn mii mǎa sɔ̌ɔng dtuua
+85,down,ต้นไม้จำนวนมากล้มลง,Many trees fell down.,8703082,dtôn-máai jam-nuuan mâak lóm long
+85,to get off,ฉันจะลงสถานีหน้า,I'm getting off at the next station.,C,chǎn jà long sà-tǎa-nii nâa
+86,polite particle,ดิฉันมีคำถามค่ะ,I have a question,W:คำถาม,dì-chǎn mii kam-tǎam kâ
+87,"for, in order to",เขาทำงานเพื่อครอบครัว,He works for his family.,C,kǎo tam-ngaan pʉ̂ʉa krɔ̂ɔp-kruua
+88,worth -ing,หนังเรื่องนี้น่าดู,This film is worth watching.,C,nǎng rʉ̂ʉang níi nâa duu
+89,to help,มันช่วยฉันได้มาก,It helped me a lot.,8669154,man chûai chǎn dâai mâak
+90,time,เรากำลังเสียเวลามาก,We're wasting a lot of time.,10986775,rao gam-lang sǐia-wee-laa mâak
+90,when,เวลาฝนตก รถติดมาก,"When it rains, the traffic is terrible.",C,wee-laa fǒn dtòk rót-dtìt mâak
+91,to understand,ความรักคือความเข้าใจ,Love is understanding.,W:คือ,kwaam-rák kʉʉ kwaam kâo-jai
+92,to look for,ฉันกำลังมองหางาน,I'm looking for work.,8692102,chǎn gam-lang mɔɔng-hǎa ngaan
+92,to visit,เธอหาหมอคนนี้เดือนละครั้ง,She visits this doctor once a month.,W:หา,təə hǎa mɔ̌ɔ kon níi dʉʉan lá kráng
+93,"don't, do not",อย่าถามฉันว่าทำไม,Don't ask me why.,8669420,yàa tǎam chǎn wâa tam-mai
+94,two,ขอกาแฟสองแก้ว,"Two coffees, please.",C,kɔ̌ɔ gaa-fɛɛ sɔ̌ɔng gɛ̂ɛo
+95,to use,คุณใช้รถของฉันได้,You may use my car.,8994562,kun chái rót kɔ̌ɔng chǎn dâai
+96,question particle,ฉันช่วยคุณได้ไหม?,Can I help you?,7878455,chǎn chûai kun dâai mǎi
+96,silk,ผ้าไหมไทยสวยมาก,Thai silk is very beautiful.,C,pâa mǎi tai sǔai mâak
+97,by oneself,ฉันต้องการทำมันเอง,I want to do it myself.,8673096,chǎn dtɔ̂ng-gaan tam man eeng
+98,plural for people,คุณรู้จักคนพวกนั้นไหม,Do you know those people?,10300931,kun rúu-jàk kon pûuak nán mǎi
+99,which (formal),เขาไปเชียงใหม่ ซึ่งอยู่ทางเหนือ,"He went to Chiang Mai, which is in the north.",C,kǎo bpai chiiang-mài sʉ̂ng yùu taang nʉ̌ʉa
+100,why?,ทำไมคุณมาไม่ได้?,Why can't you come?,7878677,tam-mai kun maa mâi dâai
+101,child,เด็กทุกคนรู้เรื่องนี้,Every child knows this.,10736575,dèk túk-kon rúu-rʉ̂ʉang níi
+101,young,คุณยังเด็กอยู่,You're still young.,7878660,kun yang dèk yùu
+102,to want,ฉันอยากให้คุณไป,I want you to go.,8703198,chǎn yàak hâi kun bpai
+102,to want to,ผมอยากรู้ความจริง,I wanted to know the truth.,10103851,pǒm yàak rúu kwaam-jing
+103,"sound, including voice, a sensation perceived by the ear",เสียงประชาคือเสียงสวรรค์,The voice of the people is the voice of heaven.,W:สวรรค์,sǐiang bprà-chaa kʉʉ sǐiang sà-wǎn
+104,in the middle of -ing,คุณกำลังทำอะไรอยู่,What are you doing?,1164869,kun gam-lang tam à-rai yùu
+104,strength,เขาไม่มีกำลังแล้ว,He has no strength left.,C,kǎo mâi mii gam-lang lɛ́ɛo
+105,"some, somewhat",ทำไมคุณไม่กินผักบ้าง?,Why don't you eat some vegetables?,8679086,tam-mai kun mâi gin pàk bâng
+106,"to continue, connect",ต่อสายไฟ,To connect electrical wires,W:ต่อ,dtɔ̀ɔ sǎai fai
+106,per,สิบบาทต่อชั่วโมง,Ten Baht per hour,W:ต่อ,sìp bàat dtɔ̀ɔ chûua-moong
+106,next,สถานีต่อไป,Next station,W:ต่อ,sà-tǎa-nii dtɔ̀ɔ-bpai
+107,to die,หมาตายแล้ว,The dog is dead.,8679066,mǎa dtaai lɛ́ɛo
+108,"style, type, like",เธอเป็นคนแบบไหน?,What is she like?,7879055,təə bpen kon bɛ̀ɛp nǎi
+109,urging or emphasis,มานั่งกับเราสิ,Come sit with us.,10365948,maa nâng gàp rao sì
+110,you (old or affectionate),เจ้าชื่ออะไร,What is your name?,C,jâao chʉ̂ʉ à-rai
+111,"time, occasion",มันได้ผลทุกครั้ง,That works every time.,10300589,man dâai pǒn túk-kráng
+111,counting times,ฉันไปญี่ปุ่นสองครั้ง,I've been to Japan twice.,C,chǎn bpai yîi-bpùn sɔ̌ɔng kráng
+112,to love,คุณรักเขาหรือเปล่า,Do you love her?,2905558,kun rák kǎo rʉ̌ʉ-bplàao
+112,love (ความรัก),ความรักทำให้เขามีความสุข,Love makes him happy.,C,kwaam-rák tam-hâi kǎo mii kwaam-sùk
+113,"ever, used to, have done before",ทำไมคุณไม่เคยบอกผม,Why didn't you ever tell me that?,10143931,tam-mai kun mâi kəəi bɔ̀ɔk pǒm
+114,"which, where",คุณกำลังจะไปไหน?,Where are you going?,7878402,kun gam-lang jà bpai nǎi
+115,those,ฉันเสียใจที่ได้ทานหอยนางรมนั่น,I regret eating those oysters.,8669097,chǎn sǐia-jai tîi dâai taan hɔ̌i-naang-rom nân
+116,"to cause, to make",ข่าวนี้ทำให้ฉันดีใจ,This news makes me happy.,C,kàao níi tam-hâi chǎn dii-jai
+117,to ask for,ผมขอความเห็นคุณ,I'm asking you for your opinion.,10485951,pǒm kɔ̌ɔ kwaam-hěn kun
+117,may I have,ฉันขอใบเสร็จได้ไหม?,May I have a receipt?,8722693,chǎn kɔ̌ɔ bai-sèt dâai mǎi
+118,word,ฉันไม่เข้าใจคำนี้,I don't understand this word.,8669429,chǎn mâi kâo-jai kam níi
+119,thing,สิ่งนั้นคืออะไร?,What's that thing?,7784386,sìng nán kʉʉ à-rai
+120,person who,มีผู้เข้าร่วมกี่คน,How many people were in attendance?,10517794,mii pûu kâo rûuam gìi kon
+121,"home, house",ทำไมคุณไม่มาที่บ้านผม,Why don't you come to my place?,10531645,tam-mai kun mâi maa tîi bâan pǒm
+121,house,บ้านหลังนี้ใหญ่มาก,This house is very big.,C,bâan lǎng níi yài mâak
+122,to return,เราต้องกลับบ้านแล้ว,We have to go home now.,W:เรา,rao dtɔ̂ng glàp-bâan lɛ́ɛo
+122,to come back,ผมจะไม่กลับมา,I won't be coming back.,10502918,pǒm jà mâi glàp maa
+123,similar,สองสีนี้ดูเหมือนกัน,The two colors appear similar.,W:เหมือน,sɔ̌ɔng sǐi níi duu-mʉ̌ʉan gan
+123,"like, as",เธอร้องเพลงเหมือนนก,She sings like a bird.,C,təə rɔ́ɔng-pleeng mʉ̌ʉan nók
+124,friend,พวกเขาเป็นเพื่อนเรา,They're our friends.,10116434,pûuak-kǎo bpen pʉ̂ʉan rao
+125,for,ขอบคุณสำหรับการรับฟัง,Thank you for listening.,8703069,kɔ̀ɔp-kun sǎm-ràp gaan ráp fang
+126,older brother (พี่ชาย),พี่ชายของฉันยังนอนอยู่?,My older brother is still sleeping.,8675771,pîi-chaai kɔ̌ɔng chǎn yang nɔɔn yùu
+126,older sister (พี่สาว),พี่สาวของผมสวย,My older sister is beautiful.,1750062,pîi-sǎao kɔ̌ɔng pǒm sǔai
+126,polite 'you' for someone older,พี่จะไปไหนคะ,Where are you going?,C,pîi jà bpai nǎi ká
+127,name,คุณชื่ออะไร,What is your name?,C,kun chʉ̂ʉ à-rai
+128,"every, each",ฉันออกกำลังกายทุกวัน,I exercise every day.,C,chǎn ɔ̀ɔk-gam-lang-gaai túk-wan
+129,polite particle,สบายดีไหมคะ,How are you?,W:สบายดีไหม,sà-baai-dii mǎi ká
+130,enough,เธอมีเงินพอไหม,Do you have enough money?,1791321,təə mii-ngən pɔɔ mǎi
+130,as soon as,พอถึงบ้าน ฝนก็ตก,"As soon as I got home, it rained.",C,pɔɔ tʉ̌ng bâan fǒn gɔ̂ dtòk
+131,"all, whole",ผมรอมาทั้งคืน,I've been waiting all night.,10567585,pǒm rɔɔ maa táng kʉʉn
+131,both,ทั้งเช้าและเย็น,Both mornings and evenings,W:และ,táng cháao lɛ́ yen
+132,softening or explaining particle,หนังสือเล่มนี้น่ะ แพงมากเลย,This book is pricey.,W:น่ะ,nǎng-sʉ̌ʉ lêm níi nâ pɛɛng mâak ləəi
+133,monk,อยากเป็นพระภิกษุในวัดโบราณ,I want to be a monk in an ancient monastery.,10371958,yàak bpen prá pík-sù nai wát boo-raan
+133,Buddha image,เขาไหว้พระทุกเช้า,He prays to the Buddha image every morning.,C,kǎo wâai prá túk cháao
+134,softens a negative,ไม่ต้องห่วงหรอกนะ,Don't worry about it!,11533375,mâi dtɔ̂ng hùuang rɔ̀k ná
+135,to need,ฉันต้องการความรัก,I need love.,6563867,chǎn dtɔ̂ng-gaan kwaam-rák
+135,to want,คุณต้องการอะไรจากฉัน?,What do you want with me?,7879106,kun dtɔ̂ng-gaan à-rai jàak chǎn
+136,"for example, such as",ฉันชอบผลไม้ เช่น มะม่วง,"I like fruit, such as mango.",C,chǎn chɔ̂ɔp pǒn-lá-máai chên má-mûuang
+137,"you, he or she (very informal)",แกจะไปไหน,Where are you going?,C,gɛɛ jà bpai nǎi
+138,to receive,อินเดียได้รับอิสรภาพจากอังกฤษ,India gained independence from England.,W:อิสร,in-diia dâi-ráp ìt-sà-rà-pâap jàak ang-grìt
+138,to accept,เขาปฏิเสธที่จะรับสินบน,He refused to take the bribe.,8669328,kǎo bpà-dtì-sèet tîi jà ráp sǐn-bon
+139,probably,เขาคงไม่มาแล้ว,He's probably not coming.,C,kǎo kong mâi maa lɛ́ɛo
+140,to like,ฉันไม่ชอบชื่อนั้น,I don't like that name.,7879036,chǎn mâi chɔ̂ɔp chʉ̂ʉ nán
+141,small,หมาตัวน้อย,A small-sized dog,W:น้อย,mǎa dtuua nɔ́ɔi
+141,a little,เราต้องการน้ำตาลเล็กน้อย,We need a little sugar.,8720159,rao dtɔ̂ng-gaan nám-dtaan lék-nɔ́ɔi
+141,"few, little",วันนี้คนน้อย,There aren't many people today.,C,wan-níi kon nɔ́ɔi
+142,"at a time, each",ตอบทีละคน,Answer one at a time.,W:ทีละ,dtɔ̀ɔp tii-lá kon
+142,what about...?,แล้วคุณล่ะ,And what about you?,C,lɛ́ɛo kun lâ
+143,to feel,ฉันรู้สึกดีขึ้นมาก,I'm feeling much better.,8714337,chǎn rúu-sʉ̀k dii-kʉ̂n mâak
+144,work,วันนี้ฉันมีงานมาก,I have a lot of work today.,C,wan-níi chǎn mii ngaan mâak
+145,fast,คุณพูดเร็วมาก,You speak very fast.,8669437,kun pûut reo mâak
+145,early,ทำไมเราไม่กลับบ้านเร็ว,Why don't we go home early?,11127352,tam-mai rao mâi glàp-bâan reo
+146,how,หางานเป็นไงบ้าง?,How is your job search going?,4293636,hǎa ngaan bpen ngai bâng
+146,"see?, I told you",บอกแล้วไง,I told you so.,11533355,bɔ̀ɔk lɛ́ɛo ngai
+147,can,คุณสามารถทำมันได้,You can do it.,8695455,kun sǎa-mâat tam man dâai
+147,to be able or suitable,ผมไม่สามารถตอบคำถามนั้นได้,I'm not able to answer that question.,10202279,pǒm mâi sǎa-mâat dtɔ̀ɔp kam-tǎam nán dâai
+148,to eat,ฉันไม่สามารถกินนี้,I can't eat this.,3257856,chǎn mâi sǎa-mâat gin níi
+148,to take,เช้านี้ผมลืมกินยา,I forgot to take my medicine this morning.,10568781,cháao níi pǒm lʉʉm gin yaa
+148,to drink,คุณกินกาแฟไหม,Do you drink coffee?,1168725,kun gin gaa-fɛɛ mǎi
+149,to stop,หยุดทำสิ่งนั้น,Stop doing that.,8679096,yùt tam sìng nán
+149,to take a break,ให้เด็กได้หยุดพัก,Give the kid a break.,10078067,hâi dèk dâai yùt pák
+149,to be off,ฉันจะหยุดสองหรือสามวัน,I'll take two or three days off.,8675884,chǎn jà yùt sɔ̌ɔng rʉ̌ʉ sǎam wan
+150,no longer (after อีก),ฉันไม่ใช่เด็กอีกต่อไป,I'm not a child anymore.,8722676,chǎn mâi châi dèk ìik dtɔ̀ɔ-bpai
+150,"next, straight on",เดินต่อไป,Keep walking.,C,dəən dtɔ̀ɔ-bpai
+151,at a time,ตอบทีละคน,Answer one at a time.,W:ทีละ,dtɔ̀ɔp tii-lá kon
+151,"time, occasion",ลองอีกที,Try once more.,C,lɔɔng ìik-tii
+152,I (old-fashioned),ข้าไม่กลัวเจ้า,I am not afraid of you.,C,kâa mâi gluua jâao
+153,"mouse, rat",หนูไม่ได้เป็นสัตว์ใหญ่,A mouse is not a large animal.,6633697,nǔu mâi dâai bpen sàt yài
+154,which one?,อันไหน,Which thing?,W:ไหน,an nǎi
+154,counting small objects,ขออันนี้สองอัน,"Two of these, please.",C,kɔ̌ɔ an-níi sɔ̌ɔng an
+155,to ask,ฉันขอถามหน่อย,May I ask you something?,C,chǎn kɔ̌ɔ tǎam nɔ̀i
+156,how,คุณรู้จักผมได้ยังไง,How do you know me?,10597682,kun rúu-jàk pǒm dâai yang-ngai
+157,"might, may",นั่นอาจเป็นความจริง,That might have been true.,11115658,nân àat bpen kwaam-jing
+158,face,หน้าเหมือนเด็ก,A face like a child.,W:หน้า,nâa mʉ̌ʉan dèk
+158,page,โปรดอ่านหน้าเก้าสิบสี่,Please read page ninety-four.,8722670,bpròot àan nâa gâao sìp sìi
+158,next,ร้านจะเปิดถึงเดือนหน้า,The shop will open until next month.,W:ถึง,ráan jà bpə̀ət tʉ̌ng dʉʉan nâa
+159,to look at,มีใครบางคนกำลังมองเรา,Somebody's watching us.,10202123,mii krai baang-kon gam-lang mɔɔng rao
+159,to look for (มองหา),เรากำลังมองหาร้าน,We are looking for a shop.,W:มองหา,rao gam-lang mɔɔng-hǎa ráan
+160,to believe,ฉันเชื่อในตัวคุณ,I believe in you.,8703144,chǎn chʉ̂ʉa nai dtuua kun
+161,life,มันทำให้ชีวิตผมง่ายขึ้น,It makes my life easier.,10669199,man tam-hâi chii-wít pǒm ngâai kʉ̂n
+162,other,จงอธิษฐานเพื่อผู้อื่น,Pray for others.,W:อธิษฐาน,jong à-tít-tǎan pʉ̂ʉa pûu-ʉ̀ʉn
+163,when,เธอสวยมากตอนที่เธอยังเด็ก,She was very beautiful when she was young.,8717411,təə sǔai mâak dtɔɔn tîi təə yang dèk
+163,"part, episode",ตอนนี้เป็นตอนสุดท้าย,This is the last episode.,C,dtɔɔn-níi bpen dtɔɔn sùt-táai
+164,part,นวนิยายเรื่องนี้ประกอบด้วยสามส่วน,This novel consists of three parts.,8679095,ná-wá-ní-yaai rʉ̂ʉang níi bprà-gɔ̀ɔp dûai sǎam sùuan
+164,as for,เขาชอบชา ส่วนฉันชอบกาแฟ,"He likes tea. As for me, I like coffee.",C,kǎo chɔ̂ɔp chaa sùuan chǎn chɔ̂ɔp gaa-fɛɛ
+165,to sit,มานั่งกับเราสิ,Come sit with us.,10365948,maa nâng gàp rao sì
+166,of,สิงโตเป็นราชาแห่งป่า,The lion is the king of the jungle.,7878472,sǐng-dtoo bpen raa-chaa hɛ̀ng bpàa
+166,counting places,ฉันไปมาสามแห่ง,I went to three places.,C,chǎn bpai-maa sǎam hɛ̀ng
+167,"the most, very most",นั่นคือสิ่งที่สำคัญที่สุด,That's the most important thing.,10624646,nân kʉʉ sìng tîi sǎm-kan tîi-sùt
+168,water,น้ำนี้ไม่สามารถดื่มได้,This water isn't drinkable.,11051295,náam níi mâi sǎa-mâat dʉ̀ʉm dâai
+168,water,น้ำเป็นของเหลว,Water is a liquid.,8714385,náam bpen kɔ̌ɔng-lěeo
+169,"should, ought to, must",เราควรทำให้ดีที่สุด,We should do our best.,10078058,rao kuuan tam-hâi dii tîi-sùt
+170,to know,ยินดีที่ได้รู้จักครับ,Nice to know you!,W:ยินดี,yin-dii tîi dâai rúu-jàk kráp
+171,rice field,พ่อทำงานในนา,Father works in the rice field.,C,pɔ̂ɔ tam-ngaan nai naa
+172,to meet,ฉันไม่เคยพบเขา,I've never met him.,8709495,chǎn mâi kəəi póp kǎo
+172,to find,ผมยังไม่พบปัญหา,I haven't found the problem yet.,10531660,pǒm yang mâi póp bpan-hǎa
+173,floor,ตึกนี้ก่อสร้างค้างไว้แค่ชั้นสิบ,The building was left built unfinished at the tenth floor.,W:ค้าง,dtʉ̀k níi gɔ̀ɔ-sâang káang wái kɛ̂ɛ chán sìp
+174,to hear,ฉันสามารถได้ยินเสียงคุณ,I can hear you.,8722762,chǎn sǎa-mâat dâi-yin sǐiang kun
+175,important,จินตนาการสำคัญกว่าความรู้,Imagination is more important than knowledge.,W:จินตนาการ,jin-dtà-naa-gaan sǎm-kan gwàa kwaam-rúu
+176,how?,เราจะทำมันอย่างไร?,How do we do it?,7879087,rao jà tam man yàang-rai
+176,like what?,มันเป็นอย่างไร?,What is it like?,7879102,man bpen yàang-rai
+177,not (formal),ข้าพเจ้ามิได้พูดเช่นนั้น,I did not say that.,C,kâa-pá-jâao mí-dâai pûut chên nán
+178,only,มันก็แค่คำพูด,They're only words.,4293647,man gɔ̂ kɛ̂ɛ kam-pûut
+178,only,อีกแค่สามวัน,Only three more days.,W:แค่,ìik kɛ̂ɛ sǎam wan
+179,ready,ทุกอย่างพร้อมแล้ว,Everything is ready.,7878732,túk-yàang prɔ́ɔm lɛ́ɛo
+180,"so, therefore",ฝนตก ดังนั้นเราอยู่บ้าน,"It's raining, so we're staying at home.",C,fǒn dtòk dang-nán rao yùu bâan
+181,"so, therefore",เขาป่วย จึงไม่มาทำงาน,"He was ill, so he didn't come to work.",C,kǎo bpùai jʉng mâi maa tam-ngaan
+182,or not? (หรือเปล่า),พวกคุณทุกคนเป็นเพื่อนกันหรือเปล่า?,Are all of you friends with each other?,7789817,pûuak-kun túk-kon bpen pʉ̂ʉan gan rʉ̌ʉ-bplàao
+182,empty,มีขวดเปล่าอยู่ในกล่อง,There are some empty bottles in the box.,10130328,mii kùuat bplàao yùu nai glɔ̀ng
+182,"no, not at all",เปล่า ฉันไม่ได้โกรธ,"No, I'm not angry.",C,bplàao chǎn mâi dâai gròot
+183,thank you,ขอบคุณสำหรับการรับฟัง,Thank you for listening.,8703069,kɔ̀ɔp-kun sǎm-ràp gaan ráp fang
+184,until,นักเรียนใหม่คนนั้นฝึกอ่านภาษาไทยจนเก่ง,That new student practised reading Thai until he was good at it.,W:ฝึก,nák-riian mài kon nán fʉ̀k àan paa-sǎa tai jon gèng
+184,poor,ฉันจนมาก,I'm very poor.,8743309,chǎn jon mâak
+185,to walk,ฉันต้องเดินกลับบ้าน,I had to walk home.,8728848,chǎn dtɔ̂ng dəən glàp-bâan
+185,to go for a walk (เดินเล่น),เธอชอบไปเดินเล่นกับเขา,She enjoyed going for walks with him.,14103825,təə chɔ̂ɔp bpai dəən-lên gàp kǎo
+186,several,นักเรียนหลายคนจากโรงเรียนนี้,Several students from this school,W:หลาย,nák-riian lǎai kon jàak roong-riian níi
+186,many,มีหลายคำที่ฉันไม่เข้าใจ,There are many words that I don't understand.,8675895,mii lǎai kam tîi chǎn mâi kâo-jai
+187,to be called,นี่เรียกว่าอะไรคะ?,What is this called?,W:เรียกว่า,nîi rîiak-wâa à-rai ká
+187,to call,แม่เรียกฉันไปกินข้าว,Mum called me to come and eat.,C,mɛ̂ɛ rîiak chǎn bpai gin-kâao
+188,money,เขามีเงินจำนวนมาก,He has a lot of money.,7878694,kǎo mii-ngən jam-nuuan mâak
+189,eye,มีอะไรบางอย่างอยู่ในตาของฉัน,I got something in my eye.,8669083,mii à-rai baang yàang yùu nai dtaa kɔ̌ɔng chǎn
+189,maternal grandfather,ตากับยายอยู่บ้านนอก,Grandpa and Grandma live in the country.,C,dtaa gàp yaai yùu bâan nɔ̂ɔk
+190,"now, at the moment",ตอนนี้ฉันไม่มีเวลาแล้ว,I don't have time now.,7784187,dtɔɔn-níi chǎn mâi mii wee-laa lɛ́ɛo
+191,God,พระเจ้ามีอยู่จริง,God exists.,8692101,prá-jâao mii yùu jing
+192,three,ให้เวลาเราสามนาที,Give us three minutes.,10469440,hâi wee-laa rao sǎam naa-tii
+193,new,คุณมีสามข้อความใหม่,You have three new messages.,W:ข้อความ,kun mii sǎam kɔ̂ɔ-kwaam mài
+193,again,ลองใหม่นะ,Try again.,C,lɔɔng mài ná
+194,on,เด็กป่วยนั่งบนเตียง,The sick child sat up in bed.,10468537,dèk bpùai nâng bon dtiiang
+195,long,คุณอยู่นานแค่ไหน?,How long did you stay?,7878396,kun yùu naan kɛ̂ɛ nǎi
+196,father's younger sibling,อาเป็นน้องของพ่อ,"An ""aa"" is my father's younger sibling.",C,aa bpen nɔ́ɔng kɔ̌ɔng pɔ̂ɔ
+197,only one,ฉันเป็นผู้ชายคนเดียว,I was the only man.,8719796,chǎn bpen pûu-chaai kon-diao
+197,alone,ฉันอยู่คนเดียวค่ะ,I live alone.,W:เดียว,chǎn yùu kon-diao kâ
+198,to wait,พวกเขาจะรอเรา,They will wait for us.,6563865,pûuak-kǎo jà rɔɔ rao
+199,to open,พวกเขาเปิดประตู,They open the door.,2928699,pûuak-kǎo bpə̀ət bprà-dtuu
+199,to be open,ร้านค้าเปิดกี่โมง?,What time does the store open?,8850965,ráan-káa bpə̀ət gìi moong
+200,first,ใครจะลองเป็นคนแรก,Who'll be the first one to try this?,W:แรก,krai jà lɔɔng bpen kon rɛ̂ɛk
+201,to begin,คุณควรเริ่มต้นทันที,You should begin right away.,8673154,kun kuuan rə̂əm-dtôn tan-tii
+201,to start,การแสดงกำลังจะเริ่มขึ้น,The show's about to start.,10519296,gaan-sà-dɛɛng gam-lang jà rə̂əm kʉ̂n
+202,wrong,คุณทำผิดนะ,You did it wrong.,W:นะ,kun tam-pìt ná
+203,broken,ตู้เย็นของเราเสีย,Our fridge is broken.,8719745,dtûu-yen kɔ̌ɔng rao sǐia
+203,to die (เสียชีวิต),เขาเสียชีวิตเมื่อสามปีก่อน,He died three years ago.,822125,kǎo sǐia-chii-wít mʉ̂ʉa sǎam bpii gɔ̀ɔn
+203,"to spend, lose",ฉันเสียเงินไปมาก,I spent a lot of money.,C,chǎn sǐia ngən bpai mâak
+204,"city, town",ฉันรักเมืองของฉัน,I love my city.,8715772,chǎn rák mʉʉang kɔ̌ɔng chǎn
+205,big,ฉันมีหมาตัวใหญ่,I have a big dog.,8692157,chǎn mii mǎa dtuua yài
+206,"world, Earth",โลกกลม,The Earth is round.,C,lôok glom
+207,month,ให้เวลาฉันสามเดือน,Give me three months.,8728783,hâi wee-laa chǎn sǎam dʉʉan
+208,certainly,ดูเหมือนฝนจะตกแน่นอน,It certainly looks like rain.,10202132,duu-mʉ̌ʉan fǒn jà dtòk nɛ̂ɛ-nɔɔn
+208,of course,แน่นอนเธอพูดภาษาอังกฤษได้,Of course she can speak English.,10130338,nɛ̂ɛ-nɔɔn təə pûut paa-sǎa ang-grìt dâai
+209,about,หนังสือเล่มนี้เกี่ยวกับอะไร?,What is the book about?,8817641,nǎng-sʉ̌ʉ lêm níi gìao-gàp à-rai
+210,colour,คุณชอบสีอะไร,What colour do you like?,C,kun chɔ̂ɔp sǐi à-rai
+211,"in that case, then",งั้นเราไปกันเถอะ,"Let's go, then.",C,ngán rao bpai gan tə̀
+212,"in a moment, wait",เดี๋ยวฉันมา,I'll be right back.,C,dǐao chǎn maa
+212,or else,รีบไปเถอะ เดี๋ยวสาย,"Hurry up, or you'll be late.",C,rîip bpai tə̀ dǐao sǎai
+213,to bring,ผมไม่ได้พาพวกเขามา,I didn't bring them.,10189696,pǒm mâi dâai paa pûuak-kǎo maa
+213,to take,ผมจะพาพวกเขาไปกับผม,I'll take them with me.,10130433,pǒm jà paa pûuak-kǎo bpai gàp pǒm
+214,problem,พวกเรามีปัญหาเหมือนกัน,We have the same problem.,1791320,pûuak-rao mii bpan-hǎa mʉ̌ʉan-gan
+215,a little,มีเวลาสักหน่อยไหม,Do you have a little time for me to tell you something?,11756013,mii wee-laa sàk-nɔ̀i mǎi
+215,please,ช่วยฉันหน่อย,Please help me.,C,chûai chǎn nɔ̀i
+216,to send,ส่งมันมาหาฉัน,Send it to me.,8671206,sòng man maa hǎa chǎn
+216,to deliver,ฉันส่งไปให้คุณได้,I can deliver it to you.,11885758,chǎn sòng bpai hâi kun dâai
+216,to drop off,รบกวนส่งอาหารที่หน้าประตูครับ,Please drop the food off at the front door.,W:ส่ง,róp-guuan sòng aa-hǎan tîi nâa bprà-dtuu kráp
+217,to run,ผมคิดว่าเราควรวิ่ง,I think we should run.,10554228,pǒm kít wâa rao kuuan wîng
+218,young woman,สาวคนนั้นสวยมาก,That young woman is very beautiful.,C,sǎao kon nán sǔai mâak
+219,language,ภาษาเดียวไม่เคยพอ,One language is never enough.,478296,paa-sǎa diao mâi kəəi pɔɔ
+220,an answer (คำตอบ),คำตอบของคุณผิด,Your answer is wrong.,7878676,kam-dtɔ̀ɔp kɔ̌ɔng kun pìt
+220,to answer,ทำไมคุณไม่ตอบ,Why don't you answer?,C,tam-mai kun mâi dtɔ̀ɔp
+221,"car, vehicle",รถของฉันอยู่ไหน?,Where's my car?,8850946,rót kɔ̌ɔng chǎn yùu nǎi
+222,sorry,ขอโทษที่เป็นแบบนี้,I'm sorry for being like this.,W:ที่,kɔ̌ɔ-tôot tîi bpen bɛ̀ɛp níi
+222,excuse me,ขอโทษครับ,Excuse me.,8728869,kɔ̌ɔ-tôot kráp
+223,"to fear, to be afraid",พวกเขากลัวคุณ,They feared you.,8720240,pûuak-kǎo gluua kun
+224,during,ฉันนอนระหว่างเรียน,I went to sleep during the lesson.,8675807,chǎn nɔɔn rá-wàang riian
+224,between,ร้านอยู่ระหว่างธนาคารกับโรงแรม,The shop is between the bank and the hotel.,C,ráan yùu rá-wàang tá-naa-kaan gàp roong-rɛɛm
+225,to play,เด็กๆ เล่นอยู่ในสวน,The children are playing in the garden.,C,dèk dèk lên yùu nai sǔuan
+226,today,ฉันจะอยู่บ้านวันนี้,I will stay home today.,8670341,chǎn jà yùu bâan wan-níi
+227,"since, from",ฉันรอตั้งแต่เช้า,I've been waiting since morning.,C,chǎn rɔɔ dtâng-dtɛ̀ɛ cháao
+228,to let out,พวกเขาปล่อยฉันไป,They let me go.,8717370,pûuak-kǎo bplɔ̀i chǎn bpai
+229,to try,ผมพยายามเรียนภาษาฝรั่งเศส,I'm trying to learn French.,8715764,pǒm pá-yaa-yaam riian paa-sǎa fà-ràng-sèet
+230,to hurry,คุณไม่จำเป็นต้องรีบ,You don't have to hurry.,8692155,kun mâi jam-bpen dtɔ̂ng rîip
+231,"to agree, OK",ตกลง เจอกันพรุ่งนี้,"OK, see you tomorrow.",C,dtòk-long jəə-gan prûng-níi
+232,to touch,ลองจับก้อนนี้ดู,Try touching this lump.,W:จับ,lɔɔng jàp gɔ̂ɔn níi duu
+232,to grab,จับเขา,Grab him.,7878712,jàp kǎo
+232,to hold,จับมันไว้!,Hold it!,7784333,jàp man wái
+233,please (formal),โปรดอย่าพูดอย่างนั้น,Please don't say that.,8817744,bpròot yàa pûut yàang-nán
+233,favourite,นี่คือเพลงโปรดของฉัน,This is my favourite song.,C,nîi kʉʉ pleeng bpròot kɔ̌ɔng chǎn
+234,baht,ราคาห้าสิบบาท,It costs fifty baht.,C,raa-kaa hâa-sìp bàat
+235,to know (polite),ผมไม่ทราบครับ,I don't know.,C,pǒm mâi sâap kráp
+236,to run out,น้ำตาลเราหมดแล้ว,We have run out of sugar.,8714376,nám-dtaan rao mòt lɛ́ɛo
+237,some,ผมต้องการของบางอย่าง,I want some of that stuff.,10517735,pǒm dtɔ̂ng-gaan kɔ̌ɔng baang yàang
+237,thin,กระดาษนี้บางมาก,This paper is very thin.,C,grà-dàat níi baang mâak
+238,food,เราให้อาหารพวกเขา,We gave them food.,8675843,rao hâi aa-hǎan pûuak-kǎo
+238,meal,ผมต้องการกาแฟหลังอาหาร,I'd like my coffee after the meal.,10469597,pǒm dtɔ̂ng-gaan gaa-fɛɛ lǎng aa-hǎan
+239,tattoo (รอยสัก),รอยสัก,Tattoo,W:สัก,rɔɔi-sàk
+239,"about, just",รอสักห้านาที,Wait about five minutes.,C,rɔɔ sàk hâa naa-tii
+240,"sure, certain",คุณแน่ใจไหม,Are you sure?,C,kun nɛ̂ɛ-jai mǎi
+241,age,พวกเขาอายุใกล้เคียงกัน,They are about the same age.,8675912,pûuak-kǎo aa-yú glâi-kiiang gan
+242,room,นี่คือห้องเก็บของ,This is the storage room.,11082908,nîi kʉʉ hɔ̂ng gèp kɔ̌ɔng
+243,country,คุณมาจากประเทศอะไร?,What country are you from?,8675828,kun maa-jàak bprà-têet à-rai
+244,all,มันเป็นของผมทั้งหมด,It's all mine.,10486418,man bpen kɔ̌ɔng pǒm táng-mòt
+245,joint,ข้อของฉันปวด,My joints ache.,8703188,kɔ̂ɔ kɔ̌ɔng chǎn bpùuat
+245,"point, item",ข้อนี้ยากมาก,This question is very hard.,C,kɔ̂ɔ níi yâak mâak
+246,to read,คุณอ่านนี่หรือยัง,Have you read this yet?,10252993,kun àan nîi rʉ̌ʉ-yang
+247,urging,มาดูซิ,Have a look.,7766152,maa duu sí
+248,to pass (an exam),คุณสอบผ่านหรือเปล่า,Did you pass your examination?,10101449,kun sɔ̀ɔp pàan rʉ̌ʉ-bplàao
+248,to go by (time),สามสัปดาห์ผ่านไป,Three weeks went by.,8692123,sǎam sàp-daa pàan bpai
+249,rude prefix,ไอ้บ้า,You idiot! (rude),C,âi-bâa
+250,to work,คุณทำงานให้กับใคร?,Who do you work for?,8692068,kun tam-ngaan hâi gàp krai
+251,so much,อย่าดื่มเบียร์มากนัก,Don't drink so much beer.,8679126,yàa dʉ̀ʉm biia mâak nák
+251,person who does,เขาเป็นนักดนตรี,He is a musician.,C,kǎo bpen nák-don-dtrii
+252,"heart, mind",เธอใจดีมาก,She is very kind.,C,təə jai-dii mâak
+253,to kill,สบู่ฆ่าเชื้อโรคได้,Soap can kill germs.,C,sà-bùu kâa chʉ́ʉa-rôok dâai
+254,correct,นั่นคือคำตอบที่ถูกต้อง,It's the correct answer.,8669113,nân kʉʉ kam-dtɔ̀ɔp tîi tùuk-dtɔ̂ng
+255,straight,เดินตรงไป,Go straight ahead.,C,dəən dtrong bpai
+255,"exact, on time",เขามาตรงเวลา,He came on time.,C,kǎo maa dtrong-wee-laa
+255,at,เจอกันตรงประตู,Meet at the gate.,C,jəə-gan dtrong bprà-dtuu
+256,to blame,ฉันไม่โทษคุณ,I don't blame you.,7878740,chǎn mâi tôot kun
+257,"only, just",ฉันเหลือเพื่อนเพียงคนเดียว,I only have one friend left.,10713255,chǎn lʉ̌ʉa pʉ̂ʉan piiang kon-diao
+258,behind,มีสวนหลังบ้านเรา,There's a park behind our house.,10455757,mii sǔuan lǎng bâan rao
+258,after,หลังอาหารเราไปเดินเล่น,After the meal we went for a walk.,C,lǎng aa-hǎan rao bpai dəən-lên
+258,counting houses,เขามีบ้านสองหลัง,He has two houses.,C,kǎo mii bâan sɔ̌ɔng lǎng
+259,woman,ผู้หญิงคนนั้นเป็นหมอ,That woman is a doctor.,C,pûu-yǐng kon nán bpen mɔ̌ɔ
+260,we,พวกเรามีปัญหาเหมือนกัน,We have the same problem.,1791320,pûuak-rao mii bpan-hǎa mʉ̌ʉan-gan
+261,"to sleep, lie down",ฉันต้องไปนอนแล้ว,I have to go to sleep.,4284485,chǎn dtɔ̂ng bpai nɔɔn lɛ́ɛo
+262,book,หนังสือของฉันอยู่ไหน?,Where is my book?,8695460,nǎng-sʉ̌ʉ kɔ̌ɔng chǎn yùu nǎi
+263,human being,มนุษย์ต้องการความรัก,Human beings need love.,C,má-nút dtɔ̂ng-gaan kwaam-rák
+264,crazy,แม่ผมบ้าไปแล้ว,My mother is crazy.,1077790,mɛ̂ɛ pǒm bâa bpai lɛ́ɛo
+265,"only, just, no more than",พระเจ้าเท่านั้นที่รู้,Only God knows.,8719771,prá-jâao tâo-nán tîi rúu
+266,where?,พวกคุณจะไปที่ไหน,Where are you guys headed?,10289279,pûuak-kun jà bpai tîi-nǎi
+267,old (people),พวกเขาคือคนแก่สามคน,They are three old men.,6633661,pûuak-kǎo kʉʉ kon gɛ̀ɛ sǎam kon
+268,to bring,นำเขาเข้ามา,Bring him in.,8695434,nam kǎo kâo-maa
+268,to lead,เขานำเราไปที่วัด,He led us to the temple.,C,kǎo nam rao bpai tîi wát
+269,different,เราทุกคนต่างกัน,Everyone is different.,8669425,rao túk-kon dtàang gan
+270,to write,เขียนอะไรบางอย่าง,Write something.,8669510,kǐian à-rai baang yàang
+270,to draw,เขียนภาพ,Draw a picture,W:เขียน,kǐian pâap
+271,date,วันนี้คือวันที่สามตุลาคม,It's October the third.,8669428,wan-níi kʉʉ wan-tîi sǎam dtù-laa-kom
+272,door,วางไว้ที่หน้าประตู,Put it in front of the door.,W:ที่,waang wái tîi nâa bprà-dtuu
+273,loud,ไม่จำเป็นต้องพูดดังมาก,There's no need to speak so loud.,10632566,mâi jam-bpen dtɔ̂ng pûut dang mâak
+273,famous,ถ้าได้เป็นคนดังก็คงจะดี,"If I could be a famous person, it would be great.",W:ได้,tâa dâai bpen kon dang gɔ̂ kong-jà dii
+274,tall,พ่อของคุณสูง,Your father is tall.,8719805,pɔ̂ɔ kɔ̌ɔng kun sǔung
+274,high,ภูเขานี้สูงมาก,This mountain is very high.,C,puu-kǎo níi sǔung mâak
+275,to set,ตั้งนาฬิกาปลุก,To set an alarm clock,W:ตั้ง,dtâng naa-lí-gaa bplùk
+275,as much as,ส่งจดหมายมาตั้งสิบฉบับ,They sent as many as ten letters.,W:ตั้ง,sòng jòt-mǎai maa dtâng sìp chà-bàp
+276,"to finish, end",การประชุมจบกี่โมง,What time did the meeting end?,10502942,gaan-bprà-chum jòp gìi moong
+277,medicine,เช้านี้ผมลืมกินยา,I forgot to take my medicine this morning.,10568781,cháao níi pǒm lʉʉm gin yaa
+278,"to disappear, be lost",กระเป๋าของฉันหาย,My bag is missing.,C,grà-bpǎo kɔ̌ɔng chǎn hǎai
+278,to get better,เขาหายป่วยแล้ว,He has got over his illness.,C,kǎo hǎai bpùai lɛ́ɛo
+279,sometimes,บางทีฉันก็ขี้เกียจ,Sometimes I'm lazy.,C,baang-tii chǎn gɔ̂ kîi-gìiat
+280,to tell,ใครเล่าเรื่องให้คุณฟัง?,Who told you the story?,8669484,krai lâo-rʉ̂ʉang hâi kun fang
+281,"original, the same",ฉันอยู่บ้านเดิม,I live in the same house as before.,C,chǎn yùu bâan dəəm
+282,to remember,ฉันจำชื่อเขาไม่ได้,I can't remember his name.,C,chǎn jam chʉ̂ʉ kǎo mâi dâai
+283,"male, man",ชายคนนั้น,That man,W:ชาย,chaai kon nán
+284,to act or perform,เธอแสดงละครเป็นครั้งแรก,She acted in a play for the first time.,8673111,təə sà-dɛɛng lá-kɔɔn bpen kráng-rɛ̂ɛk
+284,to show,แสดงให้ฉันดูได้ไหม?,Can you show me?,8728836,sà-dɛɛng hâi chǎn duu dâai mǎi
+285,hand,เอามือออกไป,Hands off.,8850913,ao mʉʉ ɔ̀ɔk bpai
+286,to escape,เขาพยายามหลบหนี,He attempted to escape.,8728809,kǎo pá-yaa-yaam lòp-nǐi
+287,promise,คุณไม่ควรผิดสัญญา,You should not break your promise.,7878352,kun mâi kuuan pìt sǎn-yaa
+287,to promise,ฉันสัญญาว่าจะมา,I promise I'll come.,C,chǎn sǎn-yaa wâa jà maa
+288,"beautiful, pretty",พี่สาวของผมสวย,My older sister is beautiful.,1750062,pîi-sǎao kɔ̌ɔng pǒm sǔai
+289,teacher,ครูของคุณคือใคร?,Who is your teacher?,7878446,kruu kɔ̌ɔng kun kʉʉ krai
+290,"about, roughly",ใช้เวลาประมาณหนึ่งชั่วโมง,It takes about an hour.,C,chái wee-laa bprà-maan nʉ̀ng chûua-moong
+291,small,บ้านของฉันเล็ก,My house is small.,C,bâan kɔ̌ɔng chǎn lék
+292,night,เมื่อคืนฉันเหนื่อยมาก,I was very tired last night.,8675682,mʉ̂ʉa-kʉʉn chǎn nʉ̀ai mâak
+292,"to return, give back",ผมขอเงินคืนได้ไหมครับ,"Can I have my money back, please?",10613107,pǒm kɔ̌ɔ ngən kʉʉn dâai mǎi kráp
+293,doctor,ฉันต้องไปหาหมอ,I need to see a doctor.,C,chǎn dtɔ̂ng bpai hǎa mɔ̌ɔ
+294,side,ห้องน้ำอยู่ด้านหลัง,The toilet is at the back.,C,hɔ̂ng-náam yùu dâan lǎng
+295,oneself,ผมดูแลตัวเองได้,I can take care of myself.,10531571,pǒm duu-lɛɛ dtuua-eeng dâai
+296,to lift,กล่องหนักมากจนยกไม่ได้,The box was so heavy that I couldn't lift it.,10144277,glɔ̀ng nàk mâak jon yók mâi dâai
+297,to put down,วางโทรศัพท์ลง,Put down the phone,W:ลง,waang too-rá-sàp long
+298,"any, which (formal)",ท่านต้องการสิ่งใด,What would you like?,C,tâan dtɔ̂ng-gaan sìng dai
+299,to visit,ไม่เคยมีใครมาเยี่ยมผม,Nobody ever comes to visit me.,10568760,mâi kəəi mii krai maa yîiam pǒm
+299,excellent,เยี่ยมมาก,Excellent!,C,yîiam mâak
+300,"teacher, professor",พวกเขาเป็นอาจารย์,They are teachers.,8669480,pûuak-kǎo bpen aa-jaan
+301,"to arrange, organise",เธอจัดงานวันเกิด,She organised a birthday party.,C,təə jàt ngaan wan-gə̀ət
+302,school,ฉันไม่อยากไปโรงเรียน,I don't want to go to school.,7878412,chǎn mâi yàak bpai roong-riian
+303,style (ทรงผม: hairstyle),ทรงผม,Hairstyle,W:ทรง,song-pǒm
+304,to sing,ฉันไม่ร้องเพลง,I do not sing.,2905546,chǎn mâi rɔ́ɔng-pleeng
+305,female,เขามีลูกหญิงสองคน,He has two daughters.,C,kǎo mii lûuk yǐng sɔ̌ɔng kon
+306,to laugh,เขาอ่านข้อความแล้วหัวเราะ,"He read the message, then laughed.",W:แล้ว,kǎo àan kɔ̂ɔ-kwaam lɛ́ɛo hǔua-rɔ́
+307,always,ผมทำงานหนักมาตลอด,I've always been a hard worker.,10173969,pǒm tam-ngaan-nàk maa dtà-lɔ̀ɔt
+308,"to meet, find",คุณเจอพวกเราได้อย่างไร,How did you find us?,8669102,kun jəə pûuak-rao dâai yàang-rai
+309,"to keep, collect, pick up",ผมอยากให้คุณเก็บมันไว้,I wanted you to keep that.,10202170,pǒm yàak hâi kun gèp man wái
+310,necessary,ในบางครั้งก็จำเป็นที่จะต้องปกปิดความจริง,It's sometimes necessary not to tell the truth.,4284539,nai baang-kráng gɔ̂ jam-bpen tîi jà dtɔ̂ng bpòk-bpìt kwaam-jing
+310,to need to,ไม่จำเป็นต้องรีบร้อน,There's no need to hurry.,8692178,mâi jam-bpen dtɔ̂ng rîip-rɔ́ɔn
+311,"to study, learn",ฉันกำลังเรียนภาษาไทย,I am learning Thai.,8669216,chǎn gam-lang riian paa-sǎa tai
+312,near,ผมรู้ว่าคุณอยู่ใกล้,I know you're near.,10103876,pǒm rúu wâa kun yùu glâi
+312,nearly,อาคารนี้ใกล้เสร็จแล้ว,This building is near completion.,8679127,aa-kaan níi glâi sèt lɛ́ɛo
+312,almost,ใกล้จะเสร็จแล้ว,Almost done.,W:จะ,glâi jà sèt lɛ́ɛo
+313,glad,ฉันยินดีที่จะช่วยคุณ,I will gladly help you.,7878735,chǎn yin-dii tîi jà chûai kun
+313,pleased,ยินดีที่ได้รู้จัก,Pleased to meet you.,W:รู้จัก,yin-dii tîi dâai rúu-jàk
+314,to talk,ฉันพยายามคุยกับคุณ,I was trying to talk to you.,8670363,chǎn pá-yaa-yaam kui gàp kun
+315,"to say goodbye, take leave",ฉันอยากจะบอกลา,I want to say goodbye.,7879076,chǎn yàak jà bɔ̀ɔk laa
+316,to change,ผมต้องการเปลี่ยนการเมืองไทย,I want to change Thai politics.,W:เปลี่ยน,pǒm dtɔ̂ng-gaan bplìian gaan mʉʉang-tai
+317,"they, them",ตอนนี้พวกเขาโดดเดี่ยว,They're now alone.,8671160,dtɔɔn-níi pûuak-kǎo dòot-dìao
+318,group,เราทำงานเป็นกลุ่ม,We work in a group.,C,rao tam-ngaan bpen glùm
+319,hello,สวัสดีค่ะ มาหาใครคะ,Hello. Who would you like to see?,W:หา,sà-wàt-dii kâ maa hǎa krai ká
+320,to be finished,ฉันยังแปลไม่เสร็จ,I haven't finished the translation yet.,10692816,chǎn yang bplɛɛ mâi sèt
+321,family,พวกเขาเหมือนครอบครัว,They're like family.,7920756,pûuak-kǎo mʉ̌ʉan krɔ̂ɔp-kruua
+322,"easy, simple",คำถามข้อนี้ง่ายมาก,This question is very simple.,W:ง่าย,kam-tǎam kɔ̂ɔ níi ngâai mâak
+323,late,ขอโทษที่มาสาย,Sorry I'm late.,C,kɔ̌ɔ-tôot tîi maa-sǎai
+324,"please, go ahead",เชิญนั่งค่ะ,Please have a seat.,C,chəən nâng kâ
+324,to invite,เขาเชิญฉันไปงานแต่งงาน,He invited me to a wedding.,C,kǎo chəən chǎn bpai ngaan-dtɛ̀ɛng-ngaan
+325,"to manage, deal with",ฉันจะจัดการเอง,I'll deal with it myself.,C,chǎn jà jàt-gaan eeng
+326,to shoot,เขายิงประตูได้,He scored a goal.,C,kǎo ying bprà-dtuu dâai
+327,"to build, to construct, to create, to make, etc",สะพานกำลังสร้างอยู่,The bridge is being constructed.,W:สร้าง,sà-paan gam-lang sâang yùu
+328,to choose,เลือกอย่างหนึ่ง,Choose one.,8675783,lʉ̂ʉak yàang nʉ̀ng
+328,to pick,เลือกวัน,Pick a date.,7766178,lʉ̂ʉak wan
+329,younger sister (น้องสาว),นี่คือน้องสาวของฉัน,This is my younger sister.,8709497,nîi kʉʉ nɔ́ɔng-sǎao kɔ̌ɔng chǎn
+329,younger brother (น้องชาย),น้องชายของฉันสูงกว่าฉัน,My younger brother is taller than I am.,8703063,nɔ́ɔng-chaai kɔ̌ɔng chǎn sǔung gwàa chǎn
+329,"you, for someone younger",น้องชื่ออะไร,What's your name?,C,nɔ́ɔng chʉ̂ʉ à-rai
+330,to forget,ผมลืมชื่อของเขา,I forget his name.,822124,pǒm lʉʉm chʉ̂ʉ kɔ̌ɔng kǎo
+331,"all done, sorted",ทุกอย่างเรียบร้อยแล้ว,Everything is sorted.,C,túk-yàang rîiap-rɔ́ɔi lɛ́ɛo
+332,to put in,ใส่น้ำปลาลงไปในแกง,Put fish sauce in the curry.,W:ใส่,sài náam-bplaa long bpai nai gɛɛng
+332,to wear,เขากำลังใส่แว่นตา,He is wearing glasses.,8692204,kǎo gam-lang sài wɛ̂n-dtaa
+333,to regret,อย่าทำอะไรที่เราจะเสียใจ,Let's not do anything we'll regret.,10220351,yàa tam à-rai tîi rao jà sǐia-jai
+334,soldier,พี่ชายของฉันเป็นทหาร,My older brother is a soldier.,C,pîi-chaai kɔ̌ɔng chǎn bpen tá-hǎan
+335,stuck,ฉันติดฝนอยู่ที่ร้าน,I'm stuck at the shop because of the rain.,C,chǎn dtìt fǒn yùu tîi ráan
+335,addicted,เขาติดกาแฟ,He's addicted to coffee.,C,kǎo dtìt gaa-fɛɛ
+336,result,ผลสอบออกแล้ว,The exam results are out.,C,pǒn sɔ̀ɔp ɔ̀ɔk lɛ́ɛo
+337,"round, around",เราเดินรอบเมือง,We walked around the city.,C,rao dəən rɔ̂ɔp mʉʉang
+338,to grow up,เราโตมาด้วยกัน,We grew up together.,10239074,rao dtoo maa dûai-gan
+338,big,หมาตัวนี้โตมาก,This dog is very big.,C,mǎa dtuua níi dtoo mâak
+339,song,ใครแต่งเพลงนี้,Who composed this song?,W:แต่ง,krai dtɛ̀ng pleeng níi
+339,music,ฉันรักเสียงเพลง,I love music.,8720308,chǎn rák sǐiang pleeng
+340,"to be interested, to care",ผมคิดว่าคุณสนใจ,I thought that you were interested.,10189683,pǒm kít wâa kun sǒn-jai
+340,"interested, caring",หนังสือเล่มนั้นน่าสนใจ,That book was interesting.,8669147,nǎng-sʉ̌ʉ lêm nán nâa-sǒn-jai
+341,to be careful,ระวังนะ มันร้อน,Be careful. It's hot.,11533380,rá-wang ná man rɔ́ɔn
+342,"so, very much",วันนี้ร้อนจัง,It's so hot today.,C,wan-níi rɔ́ɔn jang
+343,always,มันเป็นอย่างนั้นเสมอ,It's always been like that.,8675915,man bpen yàang-nán sà-mə̌ə
+344,now,คุณต้องไปเดี๋ยวนี้,You need to go now.,10335896,kun dtɔ̂ng bpai dǐao-níi
+345,minute,ฉันพลาดรถไฟไปหนึ่งนาที,I missed the train by a minute.,8722668,chǎn plâat rót-fai bpai nʉ̀ng naa-tii
+346,either is OK,กินอะไรก็ได้,I'll eat anything.,C,gin à-rai gɔ̂ɔ-dâai
+347,bird,ฉันวาดนกไม่ได้,I can't draw a bird.,8817765,chǎn wâat nók mâi dâai
+348,"president, chairperson",เขาลาออกจากตำแหน่งประธาน,He resigned as president.,10103839,kǎo laa-ɔ̀ɔk jàak dtam-nɛ̀ng bprà-taan
+349,no matter,อะไรจะเกิดขึ้นก็ตาม ฉันจะไป,"Whatever happens, I'm going.",C,à-rai jà gə̀ət-kʉ̂n gɔ̀-dtaam chǎn jà bpai
+350,oneself,ทุกคนมีหน้าที่ของตน,Everyone has their own duty.,C,túk-kon mii nâa-tîi kɔ̌ɔng dton
+351,China,พ่อของฉันไปที่ประเทศจีน,My father went to China.,8717390,pɔ̂ɔ kɔ̌ɔng chǎn bpai tîi bprà-têet jiin
+351,Chinese,ฉันชอบอาหารจีน,I like Chinese food.,1792799,chǎn chɔ̂ɔp aa-hǎan jiin
+351,the Chinese language (ภาษาจีน),เขาพูดภาษาจีน,He speaks Chinese.,2223024,kǎo pûut paa-sǎa jiin
+352,"to, towards",ยินดีต้อนรับสู่ประเทศไทย,Welcome to Thailand.,C,yin-dii dtɔ̂ɔn-ráp sùu bprà-têet tai
+353,to be in an upright position on the feet,ยืนขึ้น!,Stand up!,7878505,yʉʉn kʉ̂n
+354,"cost, fee, value",เดือนนี้ค่าไฟขึ้น,This month's electricity fee is up.,W:ค่า,dʉʉan níi kâa fai kʉ̂n
+355,"cool, cold",เบียร์นี่ไม่เย็นเลย,This beer's not cold.,10089798,biia nîi mâi yen ləəi
+355,evening,สวัสดีตอนเย็น,Good evening.,7878465,sà-wàt-dii dtɔɔn-yen
+356,difficult,มันเป็นภาษาที่ยาก,It's a difficult language.,8717364,man bpen paa-sǎa tîi yâak
+357,"to declare, to mention, to say, to speak, to...","""คุณพูดมากไป"" เขากล่าว","""You talk too much,"" he said.",10777046,kun pûut mâak bpai kǎo glàao
+358,to wait,เรารอคอย,We waited.,8675786,rao rɔɔ-kɔɔi
+359,lesson (บทเรียน),บทเรียนแรกเป็นเรื่องง่าย,The first lesson is easy.,10241183,bòt-riian rɛ̂ɛk bpen rʉ̂ʉang ngâai
+360,"good, fine",ก็ดี ฉันไปด้วย,"Fine, I'll come too.",C,gɔ̂ɔ-dii chǎn bpai dûai
+361,leaf,ใบไม้ร่วง,The leaves are falling.,C,bai-máai rûuang
+361,"counting flat things, containers",ขอแก้วหนึ่งใบ,"One glass, please.",C,kɔ̌ɔ gɛ̂ɛo nʉ̀ng bai
+362,"to lecture, describe",อาจารย์บรรยายเรื่องประวัติศาสตร์ไทย,The professor lectured on Thai history.,C,aa-jaan ban-yaai rʉ̂ʉang bprà-wàt-dtì-sàat tai
+363,inside,ภายในบ้านมืดมาก,It's very dark inside the house.,C,paai-nai bâan mʉ̂ʉt mâak
+363,within (time),ฉันจะเสร็จภายในสามวัน,I'll be finished within three days.,C,chǎn jà sèt paai-nai sǎam wan
+364,man,เขาเป็นผู้ชายตัวสูง,He is a tall man.,W:สูง,kǎo bpen pûu-chaai dtuua sǔung
+365,Mrs,นางมาลีเป็นครู,Mrs Malee is a teacher.,C,naang maa-lii bpen kruu
+366,"reason, rationale",ผมมีเหตุผลของผม,I have my reasons.,10504630,pǒm mii hèet-pǒn kɔ̌ɔng pǒm
+367,to wake up,ได้เวลาตื่นนอนแล้ว,It's time to get up.,8717372,dâai wee-laa dtʉ̀ʉn-nɔɔn lɛ́ɛo
+367,to be alert,คุณต้องตื่นตัว,You must be alert.,10220304,kun dtɔ̂ng dtʉ̀ʉn-dtuua
+368,to worry about,ฉันเป็นห่วงพวกเขา,I'm worried about them.,8675687,chǎn bpen-hùuang pûuak-kǎo
+369,the more...,ยิ่งมีมาก ก็ยิ่งต้องเสียมาก,"The more you have, the more you have to lose.",4284492,yîng mii mâak gɔ̂ yîng dtɔ̂ng sǐia mâak
+370,head,หัวของคุณเจ็บไหม?,Does your head hurt?,8715723,hǔua kɔ̌ɔng kun jèp mǎi
+371,boat,เราไปเกาะโดยเรือ,We went to the island by boat.,C,rao bpai gɔ̀ dooi rʉʉa
+372,student,นักเรียนอ่านหนังสืออยู่,Students are reading books.,W:หนังสือ,nák-riian àan nǎng-sʉ̌ʉ yùu
+373,period,ช่วงนี้ฉันยุ่งมาก,I've been very busy lately.,C,chûuang níi chǎn yûng mâak
+374,tradesperson,ช่างมาซ่อมแอร์แล้ว,The repairman has come to fix the air conditioning.,C,châang maa sɔ̂m ɛɛ lɛ́ɛo
+374,never mind,ช่างมันเถอะ,Never mind.,C,châang man tə̀
+375,morning,เธอตื่นเช้าทุกเช้า,She gets up early every morning.,8675911,təə dtʉ̀ʉn cháao túk cháao
+376,fun,เราแค่สนุกกัน,We just have fun.,10321912,rao kɛ̂ɛ sà-nùk gan
+377,police,ผมเชื่อใจตำรวจ,I trust the police.,10660406,pǒm chʉ̂ʉa-jai dtam-rùuat
+378,hour,ผมมาสายสามชั่วโมง,I was three hours late.,10469420,pǒm maa-sǎai sǎam chûua-moong
+379,to go home,คุณควรกลับบ้านตอนนี้,You'd better go back home now.,8669451,kun kuuan glàp-bâan dtɔɔn-níi
+380,long,มันเป็นเรื่องยาว,It is a long story.,8675736,man bpen rʉ̂ʉang yaao
+381,size,คุณรู้ขนาดของคุณไหม?,Do you know your size?,8671221,kun rúu kà-nàat kɔ̌ɔng kun mǎi
+382,way,ฉันชอบวิธีที่คุณเดิน,I like the way you walk.,8817798,chǎn chɔ̂ɔp wí-tii tîi kun dəən
+383,dog,หมาของฉันชอบวิ่ง,My dog likes to run.,C,mǎa kɔ̌ɔng chǎn chɔ̂ɔp wîng
+384,chance,ผมไม่ได้รับโอกาส,I wasn't given a chance.,10189762,pǒm mâi dâi-ráp oo-gàat
+385,to be sure,ฉันไม่แน่ใจว่าทำไม,I'm not sure why.,8703200,chǎn mâi nɛ̂ɛ-jai wâa tam-mai
+386,glad,ผมดีใจที่คุณกลับบ้าน,I'm glad you're home.,10174096,pǒm dii-jai tîi kun glàp-bâan
+387,"yes, yeah (informal)",เออ รู้แล้ว,"Yeah, I know.",C,əə rúu lɛ́ɛo
+388,to try,ลองชิมดูสิ,Try a taste.,C,lɔɔng chim duu sì
+389,"to hold, carry",เขาถือกระเป๋าใบใหญ่,He's carrying a big bag.,C,kǎo tʉ̌ʉ grà-bpǎo bai yài
+390,"boss, head",หัวหน้าของฉันใจดี,My boss is kind.,C,hǔua-nâa kɔ̌ɔng chǎn jai-dii
+391,strange,นี่เป็นประโยคที่แปลก,This is a strange sentence.,8720213,nîi bpen bprà-yòok tîi bplɛ̀ɛk
+392,to hope,ผมหวังว่าคุณจะเข้าใจ,I hope you understand.,W:หวัง,pǒm wǎng wâa kun jà kâo-jai
+393,side,คุณอยู่ฝ่ายใด?,Whose side are you on?,8692185,kun yùu fàai dai
+394,but,ฉันอยากไป แต่ว่าไม่มีเวลา,"I want to go, but I don't have time.",C,chǎn yàak bpai dtɛ̀ɛ-wâa mâi mii wee-laa
+395,to give up (ยอมแพ้),ฉันไม่ต้องการยอมแพ้,I don't want to give up.,8722673,chǎn mâi dtɔ̂ng-gaan yɔɔm-pɛ́ɛ
+395,to agree to,เขาไม่ยอมไปหาหมอ,He refuses to see a doctor.,C,kǎo mâi yɔɔm bpai hǎa mɔ̌ɔ
+396,jungle,สิงโตเป็นราชาแห่งป่า,The lion is the king of the jungle.,7878472,sǐng-dtoo bpen raa-chaa hɛ̀ng bpàa
+397,young man,เย็นไว้หนุ่ม,"Calm down, young man!",W:หนุ่ม,yen wái nùm
+398,animal,ฉันรักสัตว์,I love animals.,C,chǎn rák sàt
+399,million,ห้าล้านบาท? แพงโคตร!,Five million baht? That's too expensive!,W:แพง,hâa láan bàat pɛɛng kôot
+400,four,บ้านนี้มีสี่ห้อง,This house has four rooms.,C,bâan níi mii sìi hɔ̂ng
+401,quiet,ผมบอกให้เขาเงียบ,I told him to be quiet.,10162131,pǒm bɔ̀ɔk hâi kǎo ngîiap
+402,"official, officer",ถามเจ้าหน้าที่ตรงนั้นได้,You can ask the officer over there.,C,tǎam jâao-nâa-tîi dtrong-nán dâai
+403,hot,วันนี้อากาศร้อนมาก,It's very hot today.,C,wan-níi aa-gàat rɔ́ɔn mâak
+404,level,ระดับน้ำสูงมาก,The water level is very high.,10351008,rá-dàp náam sǔung mâak
+405,"to watch, view",เราไปชมวัดเก่า,We went to see an old temple.,C,rao bpai chom wát gào
+405,to praise,ครูชมนักเรียน,The teacher praised the student.,C,kruu chom nák-riian
+406,"to think of, recall",ฉันนึกไม่ออก,I can't think of it.,C,chǎn nʉ́k mâi ɔ̀ɔk
+407,"final, last",นี่คือวันสุดท้าย,This is the last day.,C,nîi kʉʉ wan sùt-táai
+408,same,เราเกิดในวันเดียวกัน,We were born on the same day.,8673165,rao gə̀ət nai wan diao-gan
+409,to the extent of,แค่เท่านี้หรือ?,Is this it?,8669191,kɛ̂ɛ tâo níi rʉ̌ʉ
+410,to throw away,ทิ้งขยะที่นี่,Throw the rubbish away here.,C,tíng kà-yà tîi-nîi
+411,beside,ทุกคนต้องการนั่งข้างเธอ,Everybody wants to sit beside her.,8695416,túk-kon dtɔ̂ng-gaan nâng kâang təə
+412,person (formal),เขาเป็นบุคคลสำคัญ,He is an important person.,C,kǎo bpen bùk-kon sǎm-kan
+413,smile,ขอบคุณที่ทำให้ผมยิ้มได้เสมอ,Thanks for always making me smile.,10116355,kɔ̀ɔp-kun tîi tam-hâi pǒm yím dâai sà-mə̌ə
+414,picture,ภาพนี้สวยมาก,This picture is very beautiful.,C,pâap níi sǔai mâak
+415,thank you,ดีขึ้นเยอะเลย ขอบใจนะ,"That's much better, thanks.",12631714,dii-kʉ̂n yə́ ləəi kɔ̀ɔp-jai ná
+416,"picture, photo",ผมเคยเห็นรูปนี้มาก่อน,I've seen this picture before.,10239098,pǒm kəəi hěn rûup níi maa gɔ̀ɔn
+417,comfortable,เตียงนี้นอนสบาย,This bed is comfortable.,C,dtiiang níi nɔɔn sà-baai
+418,normal,ปกติผมไม่เต้น,I don't normally dance.,8737960,bpà-gà-dtì pǒm mâi dtên
+418,usual,ปกติคุณทำอะไรในวันอาทิตย์,What do you usually do on Sundays?,8817637,bpà-gà-dtì kun tam à-rai nai wan aa-tít
+419,example,คุณยกตัวอย่างให้ฉันได้ไหม?,Can you give me an example?,8722698,kun yók dtuua-yàang hâi chǎn dâai mǎi
+419,exemplary,ครูตัวอย่าง,Exemplary teacher,W:ตัวอย่าง,kruu dtuua-yàang
+420,"oh, I see",อ้อ เข้าใจแล้ว,"Oh, I see.",C,ɔ̂ɔ kâo-jai lɛ́ɛo
+421,question,ฉันสามารถตอบคำถามได้,I was able to answer the question.,8817742,chǎn sǎa-mâat dtɔ̀ɔp kam-tǎam dâai
+422,to be left,อาหารเหลือไม่มากแล้ว,There isn't much food left.,10366021,aa-hǎan lʉ̌ʉa mâi mâak lɛ́ɛo
+423,if (formal),หากมีปัญหา โปรดโทรหาเรา,"If there is a problem, please call us.",C,hàak mii bpan-hǎa bpròot too-rá- hǎa rao
+424,uncle,ลุงให้นาฬิกาทรายแก่ฉัน,My uncle gave me an hourglass.,11070116,lung hâi naa-lí-gaa-saai gɛ̀ɛ chǎn
+425,light,ช่วยเปิดไฟหน่อยครับ,Would you please turn on the light?,10613088,chûai bpə̀ət fai nɔ̀i kráp
+425,fire,ไฟไหม้บ้าน,The house is on fire.,C,fai-mâi bâan
+426,"to fight, keep going!",สู้ๆ นะ,Keep going! You can do it!,C,sûu sûu ná
+427,to fly,ฉันบินได้,I can fly.,8717371,chǎn bin dâai
+428,to close,ร้านปิดสามทุ่ม,The shop closes at nine in the evening.,C,ráan bpìt sǎam tûm
+429,to wonder,ฉันสงสัยว่าเกิดอะไรขึ้น,I wonder what happened.,8692152,chǎn sǒng-sǎi wâa gə̀ət à-rai kʉ̂n
+429,to doubt,ผมไม่ควรสงสัยคุณ,I shouldn't have doubted you.,10632521,pǒm mâi kuuan sǒng-sǎi kun
+430,"tree, plant",นี่คือต้นมะนาว,This is a lime tree.,8675970,nîi kʉʉ dtôn má-naao
+430,beginning,พ่อจะกลับมาต้นเดือนหน้า,My father will return at the beginning of next month.,11127301,pɔ̂ɔ jà glàp maa dtôn dʉʉan nâa
+431,message,ในแอปนี้ส่งข้อความยังไง,How to send a message on this app?,W:ข้อความ,nai ɛ́p níi sòng kɔ̂ɔ-kwaam yang-ngai
+432,"to treat, cure",บางทีพวกเขาอาจช่วยเราหาวิธีรักษาได้,Maybe they can help us find a cure.,10277498,baang-tii pûuak-kǎo àat chûai rao hǎa wí-tii rák-sǎa dâai
+433,mouth,ฉันเจ็บปาก,My mouth hurts.,C,chǎn jèp bpàak
+434,other than,เขาไม่ทำอะไรนอกจากร้องไห้,He did nothing but cry.,8717406,kǎo mâi tam à-rai nɔ̂ɔk-jàak rɔ́ɔng-hâai
+435,to buy,ฉันอยากซื้อสิ่งนี้,I want to buy this.,W:ซื้อ,chǎn yàak sʉ́ʉ sìng níi
+436,system,ระบบมีปัญหา,The system has a problem.,C,rá-bòp mii bpan-hǎa
+437,"almost, nearly",ฉันเกือบโดนรถชน,I was nearly hit by a car.,8669443,chǎn gʉ̀ʉap doon rót chon
+438,"to apply, rub on",ทาครีมก่อนนอน,Put on cream before bed.,C,taa kriim gɔ̀ɔn nɔɔn
+439,slow,นาฬิกาของคุณช้าสิบนาที,Your watch is ten minutes slow.,8692198,naa-lí-gaa kɔ̌ɔng kun cháa sìp naa-tii
+440,all (formal),ท่านทั้งหลาย โปรดฟัง,"Everyone, please listen.",C,tâan táng-lǎai bpròot fang
+441,nation,เด็กคืออนาคตของชาติ,Children are the future of the nation.,C,dèk kʉʉ à-naa-kót kɔ̌ɔng châat
+442,danger,เราไม่ตกอยู่ในอันตราย,We're not in danger.,8728841,rao mâi dtòk yùu nai an-dtà-raai
+442,dangerous,ข้างนอกมันอันตราย,It's dangerous out there.,11127488,kâang-nɔ̂ɔk man an-dtà-raai
+443,"just now, only just",เธอเพิ่งรู้ว่าเธอท้อง,She's just found out that she's pregnant.,W:รู้,təə pə̂ng rúu wâa təə tɔ́ɔng
+444,people of,ชาวบ้านที่นี่ใจดี,The villagers here are kind.,C,chaao-bâan tîi-nîi jai-dii
+445,to drink,คุณต้องดื่มน้ำ,You have to drink water.,2905405,kun dtɔ̂ng dʉ̀ʉm náam
+445,to drink alcohol,ผมจะออกไปดื่ม,I'm going out for a drink.,10486741,pǒm jà ɔ̀ɔk bpai dʉ̀ʉm
+446,to hunt,เสือล่าสัตว์ตอนกลางคืน,Tigers hunt at night.,C,sʉ̌ʉa lâa sàt dtɔɔn glaang-kʉʉn
+447,to sell,ชาวบ้านจับปลาไปขาย,Villagers catch fish to sell.,W:จับ,chaao-bâan jàp bplaa bpai kǎai
+448,price,ราคาเท่าไร,How much is it?,C,raa-kaa tâo-rai
+449,amount,เขามีเงินจำนวนมาก,He has a lot of money.,7878694,kǎo mii-ngən jam-nuuan mâak
+450,five,เชือกยาวห้าเมตร,A rope five meters long,W:ยาว,chʉ̂ʉak yaao hâa méet
+451,"to gather, include",ราคานี้รวมอาหารเช้า,This price includes breakfast.,C,raa-kaa níi ruuam aa-hǎan-cháao
+452,safe,ที่นี่เราปลอดภัยไหม,Are we safe here?,10599622,tîi-nîi rao bplɔ̀ɔt-pai mǎi
+453,to travel,เธอกำลังเดินทางรอบโลก,She is traveling around the world.,8669106,təə gam-lang dəən-taang rɔ̂ɔp lôok
+454,ten,เปิดไปที่หน้าสิบ,Turn to page ten.,W:หน้า,bpə̀ət bpai tîi nâa sìp
+455,to explain,ช่วยอธิบายอีกครั้งได้ไหม,Could you explain it again?,C,chûai à-tí-baai ìik-kráng dâai mǎi
+456,counting Buddha images,มีพระพุทธรูปสามองค์,There are three Buddha images.,C,mii prá pút rûup sǎam ong
+457,fish,ปลาอาศัยอยู่ในทะเล,Fish live in the sea.,8692117,bplaa aa-sǎi yùu nai tá-lee
+458,duty,ผมทำหน้าที่ของผม,I did my duty.,10502968,pǒm tam nâa-tîi kɔ̌ɔng pǒm
+459,to accept,เขายอมรับความคิดของฉัน,He accepted my idea.,8715692,kǎo yɔɔm-ráp kwaam-kít kɔ̌ɔng chǎn
+459,to agree,ผู้ประท้วงตกลงยอมรับข้อเสนอใหม่,The protesters agree to accept the new suggestion.,W:ตกลง,pûu bprà-túuang dtòk-long yɔɔm-ráp kɔ̂ɔ-sà-nə̌ə mài
+460,party (งานเลี้ยง),เราจะมีงานเลี้ยง,We'll have a party.,10452364,rao jà mii ngaan-líiang
+460,"to raise, keep",เธอเลี้ยงแมวสามตัว,She keeps three cats.,C,təə líiang mɛɛo sǎam dtuua
+460,to treat someone,วันนี้ฉันเลี้ยงเอง,It's my treat today.,C,wan-níi chǎn líiang eeng
+461,after,ฉันดีขึ้นหลังจากกินยานั้น,I got better after taking that medicine.,11127353,chǎn dii-kʉ̂n lǎng-jàak gin yaa nán
+462,"neck, throat",ฉันเจ็บคอ,I have a sore throat.,C,chǎn jèp kɔɔ
+463,tea,ฉันไม่ชอบชา,I don't like tea.,8675696,chǎn mâi chɔ̂ɔp chaa
+463,numb,ขาของฉันชา,My leg has gone numb.,C,kǎa kɔ̌ɔng chǎn chaa
+464,machine,เครื่องนี้เสีย,This machine is broken.,C,krʉ̂ʉang níi sǐia
+465,good at something,ผมไม่เก่งเรื่องนี้,I'm not so good at this.,10202260,pǒm mâi gèng rʉ̂ʉang níi
+466,special,วันนี้เป็นวันพิเศษ,Today is a special day.,C,wan-níi bpen wan pí-sèet
+467,owner,ผมเป็นเจ้าของร้านนี้,I own this store.,10670517,pǒm bpen jâo-kɔ̌ɔng ráan níi
+468,"strong, hard",ลมแรงมาก,The wind is very strong.,C,lom rɛɛng mâak
+469,to light,ชาวนาจุดไฟเผาฟาง,Farmers light up the hay.,W:จุด,chaao-naa jùt fai pǎo faang
+469,point,เราเจอกันที่จุดนี้,We'll meet at this point.,C,rao jəə-gan tîi jùt níi
+470,still,หยุดนิ่ง!,Stand still!,8817644,yùt nîng
+471,"I, me (rude or close friends)",กูไม่รู้,I don't know. (rude),C,guu mâi rúu
+472,to intend,ผมตั้งใจจะให้สิ่งนี้กับคุณ,I intend to give this to you.,10089825,pǒm dtâng-jai jà hâi sìng níi gàp kun
+473,road,ฉันพบดอลลาร์ในถนน,I found a dollar in the street.,8720350,chǎn póp dɔn-lâa nai tà-nǒn
+474,to take part,ฉันต้องการมีส่วนร่วม,I want to participate.,8717356,chǎn dtɔ̂ng-gaan mii sùuan rûuam
+475,adorable,คุณมีดวงตาที่น่ารัก,You have cute eyes.,8719791,kun mii duuang-dtaa tîi nâa-rák
+476,to translate,คุณแปลได้ไหม?,Can you translate?,8717412,kun bplɛɛ dâai mǎi
+477,company,ฉันทำงานให้บริษัทน้ำมัน,I work for an oil company.,8669066,chǎn tam-ngaan hâi bɔɔ-rí-sàt nám-man
+478,case,ในกรณีนี้ฉันคิดว่าเขาถูกต้อง,"In this case, I think he is correct.",8669321,nai gɔɔ-rá-nii níi chǎn kít wâa kǎo tùuk-dtɔ̂ng
+479,"top, peak",เราขึ้นไปถึงยอดเขา,We reached the top of the mountain.,C,rao kʉ̂n bpai tʉ̌ng yɔ̂ɔt kǎo
+480,"shop, restaurant",ร้านอยู่เลยไปหน่อย,The shop is a bit further.,W:เลย,ráan yùu ləəi bpai nɔ̀i
+481,regular,นี่คือร้านประจำของฉัน,This is my regular place.,C,nîi kʉʉ ráan bprà-jam kɔ̌ɔng chǎn
+482,"too much, too",อย่ากินมากเกินไป,Don't eat too much.,8669497,yàa gin mâak gəən-bpai
+483,instead of,ฉันไปแทนเขา,I went instead of him.,C,chǎn bpai tɛɛn kǎo
+484,to count,อย่างนี้นับไหม?,Does this count?,8670331,yàang níi náp mǎi
+485,"these, this group",ไข่มุกเหล่านี้ดูเหมือนจริง,These pearls look real.,8703224,kài-múk lào-níi duu-mʉ̌ʉan jing
+486,gun,ผมไม่เคยยิงปืน,I've never shot a gun.,10543024,pǒm mâi kəəi ying bpʉʉn
+487,kind,นั่นเป็นปลาชนิดอะไร?,What kind of fish is that?,8695474,nân bpen bplaa chá-nít à-rai
+488,wood,ของเล่นนั้นทำจากไม้,That toy is made of wood.,8718090,kɔ̌ɔng-lên nán tam jàak máai
+489,to fish (ตกปลา),ผมตื่นเช้าเพื่อไปตกปลา,I got up early to go fishing.,10104045,pǒm dtʉ̀ʉn cháao pʉ̂ʉa bpai dtòk-bplaa
+489,to fall,ฝนกำลังตก,It's raining.,C,fǒn gam-lang dtòk
+490,leg,ฉันทำขาฉันหัก,I broke my leg.,8681599,chǎn tam kǎa chǎn hàk
+491,"main, principle",อาหารหลักของคนไทยคือข้าว,The main food of Thai people is rice.,C,aa-hǎan làk kɔ̌ɔng kon tai kʉʉ kâao
+492,week,เจอกันใหม่อาทิตย์หน้า,See you next week.,8817572,jəə-gan mài aa-tít nâa
+492,Sunday,มันเปิดวันอาทิตย์ไหม,Is it open on Sunday?,8670810,man bpə̀ət wan aa-tít mǎi
+493,even,ฉันจะไปที่นั่นถึงแม้ฝนจะตก,I will go there even if it rains.,5021461,chǎn jà bpai tîi-nân tʉ̌ng mɛ́ɛ fǒn jà dtòk
+494,specifically,เราชอบอาหาร โดยเฉพาะปลา,"We liked the food, especially the fish.",8692120,rao chɔ̂ɔp aa-hǎan dooi-chà-pɔ́ bplaa
+495,vegan (Chinese-Buddhist style),ร้านนี้มีอาหารเจ,This restaurant has vegan food.,C,ráan níi mii aa-hǎan jee
+496,"unambiguous, clear",กรุณาพูดให้ชัดเจนที่สุด,Please speak as clearly as possible.,8743343,gà-rú-naa pûut hâi chát-jeen tîi-sùt
+497,society,สังคมไทยเปลี่ยนไปมาก,Thai society has changed a lot.,C,sǎng-kom tai bplìian bpai mâak
+498,black,มันเป็นสีดำ,It was black.,8703149,man bpen sǐi dam
+499,"to hurt, be in pain",มันจะเจ็บมากไหม?,Will it hurt a lot?,8671210,man jà jèp mâak mǎi
+500,to hit,ฉันจำเป็นต้องตีใครสักคน,I really need to hit somebody.,8675814,chǎn jam-bpen dtɔ̂ng dtii krai sàk kon
+500,o'clock (1 to 5 am),เขากลับบ้านตอนตีสอง,He came home at two in the morning.,C,kǎo glàp-bâan dtɔɔn dtii sɔ̌ɔng
+501,do...!,จงอธิษฐานเพื่อผู้อื่น,Pray for others.,W:อธิษฐาน,jong à-tít-tǎan pʉ̂ʉa pûu-ʉ̀ʉn
+502,case,มีผู้ป่วยใหม่สิบราย,There are ten new patients.,C,mii pûu-bpùai mài sìp raai
+503,meeting,เราจะเริ่มประชุมตอนเย็น,We will start the meeting in the evening.,W:เริ่ม,rao jà rə̂əm bprà-chum dtɔɔn-yen
+504,government,รัฐบาลประกาศวันหยุด,The government announced a holiday.,C,rát-tà-baan bprà-gàat wan-yùt
+505,immediately,คุณต้องไปทันที,You must leave immediately.,8692106,kun dtɔ̂ng bpai tan-tii
+506,"he, she (royalty, Buddha)",พระองค์เสด็จมาถึงแล้ว,His Majesty has arrived.,C,prá-ong sà-dèt maa-tʉ̌ng lɛ́ɛo
+507,I (formal),ข้าพเจ้าขอขอบคุณทุกท่าน,I would like to thank you all.,C,kâa-pá-jâao kɔ̌ɔ kɔ̀ɔp-kun túk-tân
+508,far,มันไกลจากที่นี่ไหม?,Is it far from here?,7878685,man glai jàak tîi-nîi mǎi
+509,angry,พ่อของฉันโกรธฉันมาก,My father is very angry with me.,8717345,pɔ̂ɔ kɔ̌ɔng chǎn gròot chǎn mâak
+510,to rest,คุณสามารถพักได้,You can rest.,8703160,kun sǎa-mâat pák dâai
+510,to stay,ฉันกำลังพักอยู่,I'm staying.,3573414,chǎn gam-lang pák yùu
+511,information,ฉันต้องการข้อมูลเพิ่ม,I need more information.,C,chǎn dtɔ̂ng-gaan kɔ̂ɔ-muun pə̂əm
+512,to miss,ฉันคิดถึงบ้าน,I miss home.,C,chǎn kít-tʉ̌ng bâan
+513,temple,เขาเข้าวัดทุกวันอาทิตย์,He goes in the temple every Sunday.,W:เข้า,kǎo kâo wát túk-wan aa-tít
+513,to measure,หมอวัดความดัน,The doctor measured my blood pressure.,C,mɔ̌ɔ wát kwaam-dan
+514,"now, present",ปัจจุบันเขาอยู่กรุงเทพ,He currently lives in Bangkok.,C,bpàt-jù-ban kǎo yùu grung-têep
+515,"point, issue",นี่คือประเด็นสำคัญ,This is the important point.,C,nîi kʉʉ bprà-den sǎm-kan
+516,power,เขามีอำนาจมาก,He has a lot of power.,C,kǎo mii am-nâat mâak
+517,lucky,ผมเป็นคนที่โชคดีมาก,I'm a pretty lucky guy.,10613135,pǒm bpen kon tîi chôok-dii mâak
+517,good luck!,ขอให้โชคดี,Good luck!,C,kɔ̌ɔ-hâi chôok-dii
+518,"finally, at last, eventually, lastly, ultimately, in the end",ในที่สุดฉันก็มีงานทำ,I finally got a job.,8728852,nai-tîi-sùt chǎn gɔ̂ mii ngaan tam
+519,what,กินไรดี,What should we eat?,W:ไร,gin rai dii
+520,"until, till, to, up to",คุณสามารถอยู่ได้จนถึงคืนนี้,You can stay till tonight.,8714334,kun sǎa-mâat yùu dâai jon-tʉ̌ng kʉʉn-níi
+521,to receive,ฉันได้รับจดหมายแล้ว,I've received the letter.,C,chǎn dâi-ráp jòt-mǎai lɛ́ɛo
+522,to cough,ผมไอมาตั้งแต่เช้านี้,I've been coughing since this morning.,10321235,pǒm ai maa dtâng-dtɛ̀ɛ cháao níi
+523,to consider,โปรดพิจารณางานของกระผมด้วย,Please consider this work of mine!,W:กระผม,bpròot pí-jaa-rá-naa ngaan kɔ̌ɔng grà-pǒm dûai
+524,maternal grandmother,ยายทำอาหารอร่อย,Grandma cooks well.,C,yaai tam-aa-hǎan à-rɔ̀i
+525,to open wide,อ้าปากของคุณ!,Open your mouth!,7878684,âa bpàak kɔ̌ɔng kun
+526,"most, extremely",อาหารนี้อร่อยที่สุด,This food is the most delicious.,C,aa-hǎan níi à-rɔ̀i tîi-sùt
+527,news,คุณเห็นข่าวไหม,Have you seen the news?,10176441,kun hěn kàao mǎi
+528,to cut,เราตัดพายเป็นสองส่วน,We cut the pie in two.,10103827,rao dtàt paai bpen sɔ̌ɔng sùuan
+529,rice,คุณต้องการข้าวอีกไหม,Do you want some more rice?,10174250,kun dtɔ̂ng-gaan kâao ìik mǎi
+529,"food, meal",กินข้าวหรือยัง,Have you eaten yet?,C,gin-kâao rʉ̌ʉ-yang
+530,"to offer, propose",เขาเสนอความคิดใหม่,He proposed a new idea.,C,kǎo sà-nə̌ə kwaam-kít mài
+531,son,ลูกชายของเขาเป็นหมอ,His son is a doctor.,C,lûuk-chaai kɔ̌ɔng kǎo bpen mɔ̌ɔ
+532,"mm, yes",อืม ก็ดีนะ,"Mm, that's good.",C,ʉʉm gɔ̂ɔ-dii ná
+533,how many,คุณมีพี่น้องกี่คน,How many brothers and sisters do you have?,C,kun mii pîi-nɔ́ɔng gìi kon
+534,"cause, incident",ตำรวจไปถึงที่เกิดเหตุ,The police reached the scene.,C,dtam-rùuat bpai tʉ̌ng tîi gə̀ət hèet
+535,stupid,คุณดูโง่,You look stupid.,7878809,kun duu ngôo
+536,"then, after that",ฉันกินเบอร์เกอร์จากนั้นก็เข้านอน,"I ate a burger, then went to bed.",8743311,chǎn gin bəə-gə̂ə jàak-nán gɔ̂ kâo-nɔɔn
+537,more,คุณต้องการเงินเพิ่มไหม,Do you need more money?,10531849,kun dtɔ̂ng-gaan ngən pə̂əm mǎi
+538,"to dare, be brave",คุณกล้าหาญมาก,You are very brave.,7878421,kun glâa-hǎan mâak
+539,tomorrow,พรุ่งนี้ฉันว่าง,I'm free tomorrow.,C,prûng-níi chǎn wâang
+540,because,ฉันเหนื่อยเพราะว่าทำงานมาก,I'm tired because I worked a lot.,C,chǎn nʉ̀ai prɔ́-wâa tam-ngaan mâak
+541,to look after,คุณจะดูแลแมวผมไหม,Will you look after my cat?,10567687,kun jà duu-lɛɛ mɛɛo pǒm mǎi
+541,to take care of,ผมดูแลตัวเองได้,I can take care of myself.,10531571,pǒm duu-lɛɛ dtuua-eeng dâai
+542,to pour,เทน้ำใส่แก้ว,Pour the water into the glass.,C,tee náam sài gɛ̂ɛo
+543,married woman,คุณเป็นภรรยาที่ดี,You're a good wife.,10578961,kun bpen pan-yaa tîi dii
+544,"to go, come (royalty)",พระราชาเสด็จไปเชียงใหม่,The king travelled to Chiang Mai.,C,prá raa-chaa sà-dèt bpai chiiang-mài
+545,outside,พวกเขาอยู่ข้างนอก,They're outside.,8743258,pûuak-kǎo yùu kâang-nɔ̂ɔk
+546,white,ฉันมีแมวสีขาว,I have a white cat.,8692208,chǎn mii mɛɛo sǐi kǎao
+547,bad,มันดูไม่แย่เลย,It doesn't look so bad.,10189694,man duu mâi yɛ̂ɛ ləəi
+547,terrible,ผมรู้สึกแย่มากกับความผิดพลาดของผม,I feel terrible about my mistake.,10162143,pǒm rúu-sʉ̀k yɛ̂ɛ mâak gàp kwaam-pìt-plâat kɔ̌ɔng pǒm
+548,"usually, tend to",สิ่งที่คุณพูดมักเป็นจริง,What you say is usually true.,8719781,sìng tîi kun pûut mák bpen jing
+549,"era, time",สมัยก่อนไม่มีอินเทอร์เน็ต,In the old days there was no internet.,C,
+550,blood,เขาเสียเลือดมาก,He lost a lot of blood.,C,kǎo sǐia lʉ̂ʉat mâak
+551,to fall asleep,เขากำลังหลับ,He is asleep.,8692158,kǎo gam-lang làp
+552,satisfied,ฉันพอใจกับงานของฉัน,I'm satisfied with my work.,8669073,chǎn pɔɔ-jai gàp ngaan kɔ̌ɔng chǎn
+552,pleased,เธอพอใจกับของขวัญ,She was pleased with the gift.,10543008,təə pɔɔ-jai gàp kɔ̌ɔng-kwǎn
+553,here,ฉันนั่งตรงนี้ได้ไหม?,Can I sit here?,8728799,chǎn nâng dtrong-níi dâai mǎi
+554,to quit,คุณต้องเลิกสูบบุหรี่,You must give up smoking.,10252912,kun dtɔ̂ng lə̂ək sùup-bù-rìi
+554,to break up,เขาเลิกกับแฟนแล้ว,He broke up with his girlfriend.,C,kǎo lə̂ək gàp fɛɛn lɛ́ɛo
+555,and (old spelling of และ),ชายแลหญิง,Men and women.,C,chaai lɛɛ yǐng
+556,paternal grandmother,ย่าคือแม่ของพ่อ,"A ""yaa"" is your father's mother.",C,yâa kʉʉ mɛ̂ɛ kɔ̌ɔng pɔ̂ɔ
+557,to be startled,ฉันตกใจมาก,I was very startled.,C,chǎn dtòk-jai mâak
+558,thousand,ตั๋วราคาสองพันบาท,The ticket costs two thousand baht.,C,dtǔua raa-kaa sɔ̌ɔng pan bàat
+558,to wrap,เขาพันผ้าที่แขน,He wrapped a bandage around his arm.,C,kǎo pan pâa tîi kɛ̌ɛn
+559,gradually,ค่อยๆ เดินนะ,Walk slowly and carefully.,C,kɔ̂i kɔ̂i dəən ná
+559,"then, later",กินข้าวก่อน แล้วค่อยไป,"Eat first, then go.",C,gin-kâao gɔ̀ɔn lɛ́ɛo kɔ̂i bpai
+560,to develop,เมืองนี้พัฒนาเร็วมาก,This city is developing very fast.,C,mʉʉang níi pát-tá-naa reo mâak
+561,to order,ฉันสั่งหนังสือจากลอนดอน,I ordered a book from London.,8692127,chǎn sàng nǎng-sʉ̌ʉ jàak lɔn-dɔn
+562,smart,นั่นคือสิ่งที่คนฉลาดทำ,That's what smart people do.,10264886,nân kʉʉ sìng tîi kon chà-làat tam
+562,intelligent,เธอฉลาดมาก,She is very intelligent.,8692129,təə chà-làat mâak
+563,to get married,คุณแต่งงานแล้วหรือยัง,Are you married?,477173,kun dtɛ̀ng-ngaan lɛ́ɛo rʉ̌ʉ-yang
+564,to appear,ชื่อของเขาปรากฏในหนังสือ,His name appears in the book.,C,chʉ̂ʉ kɔ̌ɔng kǎo bpraa-gòt nai nǎng-sʉ̌ʉ
+565,to reduce,ลดราคาได้ไหม,Can you lower the price?,C,lót raa-kaa dâai mǎi
+566,to look as though,เขาดูเหมือนพ่อของเขา,He looks like his father.,8728823,kǎo duu-mʉ̌ʉan pɔ̂ɔ kɔ̌ɔng kǎo
+567,island,เกาะนี้สวยมาก,This island is very beautiful.,C,gɔ̀ níi sǔai mâak
+568,parents,พ่อแม่ของฉันอยู่ที่อินเดีย,My parents live in India.,C,pɔ̂ɔ-mɛ̂ɛ kɔ̌ɔng chǎn yùu tîi in-diia
+569,"pair, couple",รองเท้าคู่ไหนเป็นของคุณ,Which pair of shoes is yours?,10724088,rɔɔng-táao kûu nǎi bpen kɔ̌ɔng kun
+570,kind,ฉันชอบดนตรีทุกประเภท,I like all kinds of music.,8669474,chǎn chɔ̂ɔp don-dtrii túk bprà-pêet
+571,red,มันเป็นสีแดง,It's red.,8722747,man bpen sǐi dɛɛng
+572,"intensifying particle, similar to an exclamation point",แค่นั้นแหละ,That's it.,7879001,kɛ̂ɛ-nán lɛ̀
+573,tree,ต้นไม้โตเต็มที่,The tree grew to its largest size.,W:เต็มที่,dtôn-máai dtoo dtem-tîi
+574,to change,นั่นจะไม่เปลี่ยนแปลงอะไรทั้งสิ้น,That won't change anything.,8703067,nân jà mâi bplìian-bplɛɛng à-rai táng sîn
+575,delicious,ขนมปังฝรั่งเศสอร่อย,French bread is delicious.,8717360,kà-nǒm-bpang fà-ràng-sèet à-rɔ̀i
+576,to cry,ได้โปรดอย่าร้องไห้อีก,Please don't cry again.,1791323,dâai bpròot yàa rɔ́ɔng-hâai ìik
+577,report,เขาเขียนรายงาน,He wrote the report.,8817768,kǎo kǐian raai-ngaan
+578,heart,เพียงทำตามหัวใจของคุณ,Just follow your heart.,8687759,piiang tam dtaam hǔua-jai kɔ̌ɔng kun
+579,older brother,พี่ชายของฉันชอบดูบอล,My older brother likes watching football.,C,pîi-chaai kɔ̌ɔng chǎn chɔ̂ɔp duu bɔn
+580,law,ทุกคนต้องทำตามกฎหมาย,Everyone must follow the law.,C,túk-kon dtɔ̂ng tam dtaam gòt-mǎai
+581,soil,อากาศนั้นนุ่มและดินนั้นชื้น,"The air is soft, the soil moist.",2177592,aa-gàat nán nûm lɛ́ din nán chʉ́ʉn
+582,outfit,เธอแต่งตัวด้วยชุดดำ,She was dressed in black.,8670339,təə dtɛ̀ng-dtuua dûai chút dam
+583,position,เขาได้ตำแหน่งใหม่,He got a new position.,C,kǎo dâai dtam-nɛ̀ng mài
+584,status,เขามีฐานะดี,He is well off.,C,kǎo mii tǎa-ná dii
+585,to succeed,ในที่สุดเขาก็สำเร็จ,He succeeded in the end.,C,nai-tîi-sùt kǎo gɔ̂ sǎm-rèt
+586,"distance, period",ระยะทางห้ากิโลเมตร,The distance is five kilometres.,C,rá-yá-taang hâa gì-loo-méet
+587,telephone,ขอยืมใช้โทรศัพท์ของคุณได้ไหมครับ,"Will you let me use your telephone, please?",810182,kɔ̌ɔ-yʉʉm chái too-rá-sàp kɔ̌ɔng kun dâai mǎi kráp
+588,To implore,เธอขอร้องให้เขาอยู่,She begged him to stay.,4558318,təə kɔ̌ɔ-rɔ́ɔng hâi kǎo yùu
+589,heavy,กล่องหนักเกินกว่าที่จะแบก,The box is too heavy to carry.,8669301,glɔ̀ng nàk gəən gwàa tîi jà bɛ̀ɛk
+590,tired,วันนี้ฉันเหนื่อยมาก,I'm very tired today.,C,wan-níi chǎn nʉ̀ai mâak
+591,and then,ฉันอาบน้ำ แล้วก็เข้านอน,I had a shower and then went to bed.,C,chǎn àap-náam lɛ́ɛo-gɔ̂ɔ kâo-nɔɔn
+592,to decide,เขาตัดสินใจเลิกสูบบุหรี่,He decided to quit smoking.,8675833,kǎo dtàt-sǐn-jai lə̂ək sùup-bù-rìi
+593,to win,ผมเชื่อว่าผมจะชนะ,I believe I'll win.,10680243,pǒm chʉ̂ʉa wâa pǒm jà chá-ná
+594,to get up,เขาลุกจากเก้าอี้,He got up from the chair.,C,kǎo lúk jàak gâo-îi
+595,pier,เอาเรือเทียบท่า,Place the boat near the port.,W:เทียบ,ao rʉʉa tîiap tâa
+595,"pose, manner",เธอยืนท่าเดียวกัน,She's standing in the same pose.,C,təə yʉʉn tâa diao-gan
+596,the mammal Equus caballus of the family Equidae,ม้าเป็นของฉัน,The horse is mine.,8703083,máa bpen kɔ̌ɔng chǎn
+597,middle,ฉันอยากนั่งตรงกลาง,I want to sit in the middle.,8817612,chǎn yàak nâng dtrong-glaang
+598,"aunt, older woman",ป้าขายผลไม้ที่ตลาด,My aunt sells fruit at the market.,C,bpâa kǎai pǒn-lá-máai tîi dtà-làat
+599,air,ผมแค่ต้องการอากาศบริสุทธิ์,I just need some fresh air.,10632530,pǒm kɛ̂ɛ dtɔ̂ng-gaan aa-gàat bɔɔ-rí-sùt
+600,to agree,ฉันไม่เห็นด้วยกับคุณ,I don't agree with you.,7878751,chǎn mâi hěn-dûai gàp kun
+601,hardly,ฉันไม่ค่อยเก่งภาษาฝรั่งเศส,I'm not very good at French.,8669391,chǎn mâi-kɔ̂i gèng paa-sǎa fà-ràng-sèet
+602,to travel for fun,เราไปเที่ยวทะเลกัน,Let's go to the seaside.,C,rao bpai-tîao tá-lee gan
+603,"origin, source",ที่มาของคำนี้คืออะไร,What is the origin of this word?,C,tîi-maa kɔ̌ɔng kam níi kʉʉ à-rai
+604,hole,เสื้อตัวนี้มีรู,This shirt has a hole.,C,sʉ̂ʉa dtuua níi mii ruu
+605,to be on time,ผมเป็นคนเดียวที่มาที่นี่ทันเวลา,I was the only one to get here on time.,10531690,pǒm bpen kon-diao tîi-maa tîi-nîi tan wee-laa
+606,do not,ห้ามนำทุเรียนขึ้นเครื่องบิน,Do not take durians on to the airplane.,W:ทุเรียน,hâam nam tú-riian kʉ̂n krʉ̂ʉang-bin
+606,to forbid,แม่ห้ามฉันไป,Mum forbade me to go.,C,mɛ̂ɛ hâam chǎn bpai
+607,light,กระเป๋าใบนี้เบามาก,This bag is very light.,C,grà-bpǎo bai níi bao mâak
+607,"quiet, soft",พูดเบาๆ หน่อย,Please speak more quietly.,C,pûut bao bao nɔ̀i
+608,address,ฉันลืมที่อยู่ของเขา,I forgot his address.,8703089,chǎn lʉʉm tîi-yùu kɔ̌ɔng kǎo
+609,full,ถังเต็มไปด้วยน้ำ,The bucket was full of water.,8669330,tǎng dtem bpai dûai náam
+610,"many, a lot",เรามีโอกาสมากมาย,We had a lot of chances.,10613104,rao mii oo-gàat mâak-maai
+611,to announce,เขาประกาศข่าวดี,He announced good news.,C,kǎo bprà-gàat kàao dii
+612,"characteristic, appearance",คนนั้นมีลักษณะอย่างไร,What does that person look like?,C,kon nán mii lák-sà-nà yàang-rai
+613,"to move back, backwards, aside, or away",อย่าถอย,Don't back off.,10777051,yàa tɔ̌i
+614,hungry,ฉันหิวมากตอนนี้,I'm very hungry now.,8850928,chǎn hǐu mâak dtɔɔn-níi
+614,thirsty (หิวน้ำ),ฉันหิวน้ำ,I'm thirsty.,C,chǎn hǐu náam
+615,to leave with someone,ฝากข้อความไว้,Leave a message.,8719750,fàak kɔ̂ɔ-kwaam wái
+615,to deposit,คุณฝากเงินที่ตู้นี้ได้,You can deposit money at this machine.,W:ฝาก,kun fàak ngən tîi dtûu níi dâai
+616,rain,ฝนตกทั้งวันเลย,It's been raining all day.,10176451,fǒn dtòk táng-wan ləəi
+617,above,ดวงจันทร์อยู่เหนือขอบฟ้า,The moon was above the horizon.,8669107,duuang jan yùu nʉ̌ʉa kɔ̀ɔp fáa
+617,north,เชียงใหม่อยู่ทางเหนือ,Chiang Mai is in the north.,C,chiiang-mài yùu taang nʉ̌ʉa
+618,"order, command",ทหารทำตามคำสั่ง,The soldiers followed the order.,C,tá-hǎan tam dtaam kam-sàng
+619,to breathe,หายใจลึกๆ,Breathe deeply.,C,hǎai-jai lʉ́k lʉ́k
+620,to teach,ฉันจะสอนคุณ,I'll teach you.,8669436,chǎn jà sɔ̌ɔn kun
+621,deep,น้ำตรงนี้ลึกมาก,The water here is very deep.,C,náam dtrong-níi lʉ́k mâak
+622,to move,กรุณาขยับทีวีไปทางซ้าย,Please move the TV set to the left.,10736615,gà-rú-naa kà-yàp tii-wii bpai taang-sáai
+623,English,ผมพูดอังกฤษไม่ได้,I don't speak English,W:พูด,pǒm pûut ang-grìt mâi dâai
+624,to live,ฉันอาศัยอยู่ที่นี่,I live here.,7878695,chǎn aa-sǎi yùu tîi-nîi
+625,glass,แก้วของฉันว่างเปล่า,My glass is empty.,8719777,gɛ̂ɛo kɔ̌ɔng chǎn wâang bplàao
+625,counting drinks,ขอชาเย็นหนึ่งแก้ว,"One iced tea, please.",C,kɔ̌ɔ chaa-yen nʉ̀ng gɛ̂ɛo
+626,gold,มีเหรียญทอง,There is a gold coin.,8728849,mii rǐian-tɔɔng
+627,counting documents,ฉันอ่านจดหมายทุกฉบับ,I read every letter.,C,chǎn àan jòt-mǎai túk chà-bàp
+628,right,เลี้ยวขวาตรงนี้,Turn right here.,C,líao kwǎa dtrong-níi
+629,clear,ฉันได้ยินไม่ชัด,I can't hear clearly.,C,chǎn dâi-yin mâi chát
+630,to be different,เราสองคนแตกต่างกัน,The two of us are different.,C,rao sɔ̌ɔng kon dtɛ̀ɛk-dtàang gan
+631,mood,ผมอารมณ์เสียมาก,I'm in a really bad mood.,10777079,pǒm aa-rom sǐia mâak
+632,wife (informal),เมียผมทำงานที่ธนาคาร,My wife works at a bank.,C,miia pǒm tam-ngaan tîi tá-naa-kaan
+633,floor,เขานั่งอยู่บนพื้น,He was sitting on the floor.,8675681,kǎo nâng yùu bon pʉ́ʉn
+634,even,แม้แต่เด็กก็รู้,Even a child knows.,C,mɛ́ɛ-dtɛ̀ɛ dèk gɔ̂ rúu
+635,suitable,ชุดนี้ไม่เหมาะสมกับงาน,This outfit isn't suitable for the event.,C,chút níi mâi mɔ̀-sǒm gàp ngaan
+636,royal (in compounds),เขาเป็นข้าราชการ,He is a government official.,C,kǎo bpen kâa-râat-chá-gaan
+637,"oh! (surprise, teasing)",แหม วันนี้สวยจัง,"My, you look lovely today!",C,mɛ̌ɛ wan-níi sǔai jang
+638,sea,มีเกาะมากมายในทะเล,There are islands in the sea.,3663720,mii gɔ̀ mâak-maai nai tá-lee
+639,the public,ประชาชนมีสิทธิเลือกตั้ง,The people have the right to vote.,C,bprà-chaa-chon mii sìt-tí lʉ̂ʉak-dtâng
+640,a cold,ดูเหมือนว่าฉันติดหวัดแล้ว,I seem to have caught a cold.,2866474,duu-mʉ̌ʉan wâa chǎn dtìt wàt lɛ́ɛo
+641,counting vehicles,ฉันมีรถคันใหม่,I have a new car.,8669167,chǎn mii rót kan mài
+641,itchy,ฉันคันหลัง,My back itches.,C,chǎn kan lǎng
+642,happiness,อะไรคือความสุข?,What is happiness?,9165532,à-rai kʉʉ kwaam-sùk
+643,"smell, scent, odour",ชานี้มีกลิ่นดี,This tea smells good.,8695440,chaa níi mii glìn dii
+644,"evil, bad",อย่าทำชั่ว,Do no evil.,C,yàa tam chûua
+645,"so, therefore",ฝนตก ฉะนั้นเอาร่มไปด้วย,"It's raining, so take an umbrella.",C,fǒn dtòk chà-nán ao rôm bpai dûai
+646,state,นี่คือโรงเรียนของรัฐ,This is a state school.,C,nîi kʉʉ roong-riian kɔ̌ɔng rát
+647,"time, occasion",คราวหน้าฉันจะเลี้ยง,Next time it's my treat.,C,kraao nâa chǎn jà líiang
+648,o'clock,เครื่องบินออกตอนสิบโมง,The plane took off at exactly ten o'clock.,10456354,krʉ̂ʉang-bin ɔ̀ɔk dtɔɔn sìp moong
+649,therefore,เขาป่วย เพราะฉะนั้นเขามาไม่ได้,"He is ill, therefore he can't come.",C,kǎo bpùai prɔ́-chà-nán kǎo maa mâi dâai
+650,right,ฉันมีสิทธิที่จะวิพากษ์วิจารณ์,I have the right to criticise.,2908916,chǎn mii sìt-tí tîi jà wí-pâak wí-jaan
+651,married man,โทรหาสามีของฉัน,Call my husband.,8703227,too-rá- hǎa sǎa-mii kɔ̌ɔng chǎn
+652,to carry out,ทุกคนต้องปฏิบัติตามกฎ,Everyone must follow the rules.,C,túk-kon dtɔ̂ng bpà-dtì-bàt dtaam gòt
+653,to worry,อย่ากังวลกับมันเลย!,Don't worry about it!,8679056,yàa gang-won gàp man ləəi
+654,"answer, reply, response, retort",คำตอบสำหรับคำถามนี้ง่าย,The answer to this question is easy.,10623253,kam-dtɔ̀ɔp sǎm-ràp kam-tǎam níi ngâai
+655,to prosper,ประเทศนี้เจริญมาก,This country is very developed.,C,bprà-têet níi jà-rəən mâak
+656,daughter,ฉันรู้จักลูกสาวของฉัน,I know my daughter.,8717415,chǎn rúu-jàk lûuk-sǎao kɔ̌ɔng chǎn
+657,place,สถานที่นี้สวยมาก,This place is very beautiful.,C,sà-tǎan-tîi níi sǔai mâak
+658,under,แมวอยู่ใต้โต๊ะ,A cat is under the table.,W:ใต้,mɛɛo yùu dtâai dtó
+658,south,ภูเก็ตอยู่ภาคใต้,Phuket is in the south.,C,puu-gèt yùu pâak dtâai
+659,hundred thousand,รถคันนี้ราคาสามแสนบาท,This car costs three hundred thousand baht.,C,rót kan níi raa-kaa sǎam sɛ̌ɛn bàat
+660,region,ภาคเหนืออากาศเย็นกว่า,The northern region is cooler.,C,pâak nʉ̌ʉa aa-gàat yen gwàa
+661,half,ขอครึ่งเดียว,"Just half, please.",C,kɔ̌ɔ krʉ̂ng diao
+662,"area, zone",ที่นี่เป็นเขตห้ามสูบบุหรี่,This is a no-smoking area.,C,tîi-nîi bpen kèet hâam sùup-bù-rìi
+663,old,นี่เป็นหนังสือเก่า,This is an old book.,8675759,nîi bpen nǎng-sʉ̌ʉ gào
+664,flower,คุณซื้อดอกไม้กี่ดอก?,How many flowers did you buy?,8673146,kun sʉ́ʉ dɔ̀ɔk-máai gìi dɔ̀ɔk
+665,please,กรุณาบอกชื่อของคุณ,Please tell me your name.,8692139,gà-rú-naa bɔ̀ɔk chʉ̂ʉ kɔ̌ɔng kun
+666,to be able to,ฉันทนมันไม่ไหวแล้ว,I can't stand it anymore.,8719785,chǎn ton man mâi wǎi lɛ́ɛo
+667,to consist of (ประกอบด้วย),ทีมประกอบด้วยห้าคน,The team consists of five people.,C,tiim bprà-gɔ̀ɔp dûai hâa kon
+668,"to avoid, shelter",เราหลบฝนใต้ต้นไม้,We sheltered from the rain under a tree.,C,rao lòp fǒn dtâai dtôn-máai
+669,"point, item (formal)",มีเหตุผลสามประการ,There are three reasons.,C,mii hèet-pǒn sǎam bprà-gaan
+670,nature,ฉันชอบธรรมชาติ,I like nature.,C,chǎn chɔ̂ɔp tam-má-châat
+671,"he, she (informal)",เค้าไม่มาแล้ว,He's not coming any more.,C,káo mâi maa lɛ́ɛo
+672,"event, incident",ฉันจะจำเหตุการณ์นี้ตลอดไป,I'll remember this incident forever.,8817602,chǎn jà jam hèet-gaan níi dtà-lɔ̀ɔt-bpai
+673,chicken,ฉันไม่สามารถกินไก่,I can't eat chicken.,3257824,chǎn mâi sǎa-mâat gin gài
+674,"oh!, hey!",อ้าว ทำไมกลับเร็ว,Oh! Why are you back so soon?,C,âao tam-mai glàp reo
+675,meat,ฉันไม่สามารถกินเนื้อ,I can't eat meat.,3257832,chǎn mâi sǎa-mâat gin nʉ́ʉa
+676,method,วิธีการนี้ได้ผลดี,This method works well.,C,wí-tii-gaan níi dâai pǒn dii
+677,custody,คุณจำเป็นจะต้องควบคุมตัวเอง,You need to control yourself.,6563862,kun jam-bpen jà dtɔ̂ng kûuap-kum dtuua-eeng
+678,section of a law,มาตรานี้สำคัญมาก,This section is very important.,C,mâat-dtraa níi sǎm-kan mâak
+679,to be used to,ฉันชินกับอากาศร้อนแล้ว,I'm used to the hot weather now.,C,chǎn chin gàp aa-gàat rɔ́ɔn lɛ́ɛo
+680,grandchild,หลานชายของฉันยังเป็นเด็ก,My grandson is still a baby.,8717389,lǎan-chaai kɔ̌ɔng chǎn yang bpen dèk
+680,nephew or niece,หลานเรียกฉันว่าลุง,My nephew calls me uncle.,C,lǎan rîiak chǎn wâa lung
+681,meaning,คำนี้มีความหมายว่าอะไร,What is the meaning of this word?,C,kam níi mii kwaam-mǎai wâa à-rai
+682,to turn,เขาหันมามองฉัน,He turned to look at me.,C,kǎo hǎn maa mɔɔng chǎn
+683,film,หนังเรื่องนี้โคตรมัน,This film is really fun.,W:มัน,nǎng rʉ̂ʉang níi kôot man
+683,leather,รองเท้าคู่นี้ทำจากหนัง,These shoes are made of leather.,C,rɔɔng-táao kûu níi tam jàak nǎng
+684,to move,เธอตัดสินใจย้ายไปเบลเยียม,She decided to move to Belgium.,11491717,təə dtàt-sǐn-jai yáai bpai beel-yîiam
+685,six,ฉันตื่นตอนหกโมง,I get up at six.,8675839,chǎn dtʉ̀ʉn dtɔɔn hòk moong
+686,"yes, sir",กระผมหิวขอรับ,I am hungry,W:ขอรับ,grà-pǒm hǐu kɔ̌ɔ-ráp
+687,"time, when",เขาช่วยฉันในยามลำบาก,He helped me in hard times.,C,kǎo chûai chǎn nai yaam lam-bàak
+688,"trace, mark",มีรอยเท้าบนทราย,There are footprints in the sand.,C,mii rɔɔi-táao bon saai
+689,ton,ลิฟต์ตัวนี้รับน้ำหนักได้มากกว่าห้าตัน,This lift can carry more than five tons.,W:รับ,líp dtuua níi ráp nám-nàk dâai mâak-gwàa hâa dtan
+689,blocked,ท่อน้ำตัน,The pipe is blocked.,C,tɔ̂ɔ-náam dtan
+690,"dollar, coin",ฉันใช้เงินแค่สามเหรียญเท่านั้น,I only spent three dollars.,8743266,chǎn chái ngən kɛ̂ɛ sǎam rǐian tâo-nán
+691,general,นี่คือความรู้ทั่วไป,This is general knowledge.,C,nîi kʉʉ kwaam-rúu tûua-bpai
+692,pregnant,เธอท้องหรือว่าแค่อ้วนกันแน่?,Is she pregnant or just fat?,4332356,təə tɔ́ɔng rʉ̌ʉ wâa kɛ̂ɛ ûuan gan nɛ̂ɛ
+692,stomach,ฉันปวดท้อง,I have a stomach ache.,C,chǎn bpùuat tɔ́ɔng
+693,meaning (ความหมาย),มันมีความหมายมาก,It means a great deal.,10613127,man mii kwaam-mǎai mâak
+693,to mean,คุณหมายถึงใคร,Who do you mean?,C,kun mǎai tʉ̌ng krai
+694,unit,หนึ่งหน่วยราคาสี่บาท,One unit costs four baht.,C,nʉ̀ng nùai raa-kaa sìi bàat
+695,"emphasis, 'this'",ทำอะไรอยู่เนี่ย,What on earth are you doing?,C,tam à-rai yùu nîia
+696,ordinary,ขอข้าวผัดธรรมดา,"A regular fried rice, please.",C,kɔ̌ɔ kâao-pàt tam-má-daa
+697,week,สัปดาห์นี้ผมยุ่งมาก,I've been very busy this week.,10264713,sàp-daa níi pǒm yûng mâak
+698,"shirt, top",เสื้อตัวนี้แพงไป,This shirt is too expensive.,C,sʉ̂ʉa dtuua níi pɛɛng bpai
+699,"deputy, second",เขาเป็นรองประธาน,He is the vice president.,C,kǎo bpen rɔɔng-bprà-taan
+700,bag,กระเป๋าของคุณอยู่ที่ไหน,Where's your bag?,8669169,grà-bpǎo kɔ̌ɔng kun yùu tîi-nǎi
+700,wallet,ทำกระเป๋าตังค์หาย,I lost my wallet,W:กระเป๋าตังค์,tam grà-bpǎo dtang hǎai
+701,war,หนึ่งล้านคนเสียชีวิตในสงคราม,One million people lost their lives in the war.,8675825,nʉ̀ng láan kon sǐia-chii-wít nai sǒng-kraam
+702,each,แต่ละคนคิดไม่เหมือนกัน,Each person thinks differently.,C,dtɛ̀ɛ-lá kon kít mâi mʉ̌ʉan-gan
+703,dead body,ตำรวจพบศพในแม่น้ำ,The police found a body in the river.,C,dtam-rùuat póp sòp nai mɛ̂ɛ-náam
+704,"just, exactly that",เขานั่นเองที่โทรมา,It was he who called.,C,kǎo nân-eeng tîi too-rá- maa
+705,"ahead, in front",มีร้านอาหารอยู่ข้างหน้า,There's a restaurant up ahead.,C,mii ráan-aa-hǎan yùu kâang-nâa
+706,"to contact, get in touch with",ติดต่อกับฉัน,Keep in touch with me.,8675867,dtìt-dtɔ̀ɔ gàp chǎn
+707,to dress (แต่งตัว),แต่งตัวเป็นนักท่องเที่ยว,To dress like a tourist,W:เป็น,dtɛ̀ng-dtuua bpen nák-tɔ̂ng-tîao
+707,to compose,เขาแต่งเพลงนี้,He wrote this song.,C,kǎo dtɛ̀ng pleeng níi
+708,mind,จิตของเขาสงบ,His mind is calm.,C,jìt kɔ̌ɔng kǎo sà-ngòp
+709,name (formal),ในนามของบริษัท ขอขอบคุณ,"On behalf of the company, thank you.",C,nai naam kɔ̌ɔng bɔɔ-rí-sàt kɔ̌ɔ kɔ̀ɔp-kun
+710,to assist,ผมคิดว่าเราต้องการความช่วยเหลือ,I think we need help.,10078055,pǒm kít wâa rao dtɔ̂ng-gaan kwaam-chûai-lʉ̌ʉa
+711,then,ฉันอยู่ที่บ้านตอนนั้น,I was at home then.,8671235,chǎn yùu tîi bâan dtɔɔn-nán
+712,years old,ผมมีลูกชายอายุสามขวบ,I've got a three-year-old son.,10504820,pǒm mii lûuk-chaai aa-yú sǎam kùuap
+713,really into it (slang),ฉันอินกับหนังเรื่องนี้มาก,I got really into this film.,C,chǎn in gàp nǎng rʉ̂ʉang níi mâak
+714,table,กุญแจอยู่บนโต๊ะ,The key is on the desk.,8675780,gun-jɛɛ yùu bon dtó
+715,just right,เสื้อตัวนี้พอดี,This shirt fits just right.,C,sʉ̂ʉa dtuua níi pɔɔ-dii
+716,to go through,เขาฝ่าฝนกลับบ้าน,He went home through the rain.,C,kǎo fàa fǒn glàp-bâan
+717,"I (formal, female)",ดิฉันชื่อมาลีค่ะ,My name is Malee.,C,dì-chǎn chʉ̂ʉ maa-lii kâ
+718,to sum up,สรุปว่าเราไม่ไป,"So, in short, we're not going.",C,sà-rùp wâa rao mâi bpai
+719,flower,เขาให้ดอกไม้กับเธอ,He gave her flowers.,C,kǎo hâi dɔ̀ɔk-máai gàp təə
+720,"to be related, relevant, or pertinent",สิ่งนั้นเกี่ยวข้องกับฉันอย่างไร?,What's that have to do with me?,7879066,sìng nán gìao-kɔ̂ng gàp chǎn yàang-rai
+721,hospital,ฉันไม่ต้องการไปโรงพยาบาล,I don't want to go to the hospital.,8728834,chǎn mâi dtɔ̂ng-gaan bpai roong-pá-yaa-baan
+722,foot,ฉันเจ็บเท้า,My foot hurts.,C,chǎn jèp táao
+723,circuit,มีร้านขายยาในบริเวณใกล้เคียงไหม?,Is there a pharmacy nearby?,11920193,mii ráan kǎai yaa nai bɔɔ-rí-ween glâi-kiiang mǎi
+724,cold,วันนี้อากาศหนาวมาก,It's awfully cold today.,8717394,wan-níi aa-gàat nǎao mâak
+725,melody,ฉันชอบทำนองเพลงนี้,I like the melody of this song.,C,chǎn chɔ̂ɔp tam-nɔɔng pleeng níi
+726,to crash into,ฉันเกือบโดนรถชน,I was nearly hit by a car.,8669443,chǎn gʉ̀ʉap doon rót chon
+726,cheers!,มา ชนแก้ว,"Come on, cheers!",C,maa chon-gɛ̂ɛo
+727,truth,คุณไม่ได้บอกความจริง,You're not telling the truth.,8715673,kun mâi dâai bɔ̀ɔk kwaam-jing
+728,"naturally, is bound to",ทุกคนย่อมทำผิดได้,Everyone is bound to make mistakes.,C,túk-kon yɔ̂m tam-pìt dâai
+729,"garden, park",มีสวนอยู่หน้าบ้าน,There is a garden in front of the house.,8669322,mii sǔuan yùu nâa bâan
+730,to advise,ฉันแนะนำให้คุณเลิกดื่ม,I advise you to give up drinking.,11051299,chǎn nɛ́-nam hâi kun lə̂ək dʉ̀ʉm
+730,to recommend,คุณแนะนำหนังสือเล่มไหน,What books do you recommend?,10568762,kun nɛ́-nam nǎng-sʉ̌ʉ lêm nǎi
+731,"around, in the area",แถวนี้มีไปรษณีย์ไหม,Is there a post office in this area?,W:แถว,tɛ̌o níi mii bprai-sà-nii mǎi
+731,"row, line",กรุณาต่อแถว,Please queue up.,C,gà-rú-naa dtɔ̀ɔ tɛ̌o
+732,for instance,ผลไม้ไทย เช่น มะม่วง ทุเรียน เป็นต้น,"Thai fruits: mango and durian, for instance.",C,pǒn-lá-máai tai chên má-mûuang tú-riian bpen-dtôn
+733,namely,ฉันพูดได้สองภาษา ได้แก่ ไทยและอังกฤษ,"I speak two languages, namely Thai and English.",C,chǎn pûut dâai sɔ̌ɔng paa-sǎa dâai-gɛ̀ɛ tai lɛ́ ang-grìt
+734,dream,ฝันของคุณคืออะไร,What is your dream?,11100329,fǎn kɔ̌ɔng kun kʉʉ à-rai
+734,to dream,เมื่อคืนฉันฝันถึงแม่,Last night I dreamed about my mother.,C,mʉ̂ʉa-kʉʉn chǎn fǎn tʉ̌ng mɛ̂ɛ
+735,letter,ฉันเขียนจดหมายถึงแม่,I wrote a letter to my mother.,C,chǎn kǐian jòt-mǎai tʉ̌ng mɛ̂ɛ
+736,to wash clothes,ฉันซักผ้าทุกวันเสาร์,I do the laundry every Saturday.,C,chǎn sák pâa túk-wan sǎo
+737,to mean,หมายความว่าอะไร,What does that mean?,3388353,mǎai-kwaam wâa à-rai
+738,to prepare,แม่กำลังเตรียมอาหารเย็น,Mom is getting dinner ready.,10531776,mɛ̂ɛ gam-lang dtriiam aa-hǎan-yen
+739,"to hate, to detest",ฉันเกลียดการรีดผ้า,I hate ironing.,8692176,chǎn glìiat gaan rîit pâa
+740,to pull,ดึงประตู อย่าผลัก,"Pull the door, don't push.",C,dʉng bprà-dtuu yàa plàk
+741,left,เลี้ยวซ้ายที่ไฟแดง,Turn left at the traffic lights.,C,líao sáai tîi fai-dɛɛng
+742,evidence,คุณไม่มีหลักฐาน,You have no proof.,8717354,kun mâi mii làk-tǎan
+743,legal case,ตำรวจปิดคดีแล้ว,The police have closed the case.,C,dtam-rùuat bpìt ká-dii lɛ́ɛo
+744,"all over, throughout",ทั่วโลกพูดภาษาอังกฤษ,All the world speaks English.,10692595,tûua-lôok pûut paa-sǎa ang-grìt
+745,"counting boats, planes",มีเรือสองลำ,There are two boats.,C,mii rʉʉa sɔ̌ɔng lam
+746,tiger,เขาชอบเสือ,He likes tigers.,8703220,kǎo chɔ̂ɔp sʉ̌ʉa
+747,hooray!,เฮ เราชนะแล้ว,"Hooray, we won!",C,hee rao chá-ná lɛ́ɛo
+748,Japan,คุณกลับมาจากญี่ปุ่นหรือยัง,Are you back from Japan?,7784193,kun glàp maa-jàak yîi-bpùn rʉ̌ʉ-yang
+749,light blue,ดวงตาของเธอเป็นสีฟ้า,Her eyes are blue.,8681605,duuang-dtaa kɔ̌ɔng təə bpen sǐi fáa
+749,sky,วันนี้ท้องฟ้าสวยมาก,The sky is beautiful today.,C,wan-níi tɔ́ɔng-fáa sǔai mâak
+750,calm,ใจเย็นๆ,Calm down.,C,jai yen yen
+751,to lose,ถึงเธอจะแพ้แต่เธอก็ไปต่อ,"Even though she lost, she continues.",W:แต่,tʉ̌ng təə jà pɛ́ɛ dtɛ̀ɛ təə gɔ̂ bpai dtɔ̀ɔ
+751,to be allergic to,ฉันแพ้กุ้ง,I'm allergic to shrimp.,C,chǎn pɛ́ɛ gûng
+752,brother and/or sister,คุณมีพี่น้องไหม?,Do you have any siblings?,8675706,kun mii pîi-nɔ́ɔng mǎi
+753,"Classifier for books, candles, carts and sharp-edged objects, such as...",หนังสือเล่มไหนของคุณ?,Which book is yours?,8722677,nǎng-sʉ̌ʉ lêm nǎi kɔ̌ɔng kun
+754,to lie,เขาไม่ได้โกหก,He doesn't lie.,8695415,kǎo mâi dâai goo-hòk
+755,economy,เศรษฐกิจปีนี้ไม่ดี,The economy is not good this year.,C,sèet-tà-gìt bpii níi mâi dii
+756,to destroy,เขาเชื่อว่าพวกเขาได้ทำลายมัน,He believed they were destroying it.,3573425,kǎo chʉ̂ʉa wâa pûuak-kǎo dâai tam-laai man
+756,to ruin,พวกเขาทำลายชีวิตของฉัน,They ruined my life.,8703191,pûuak-kǎo tam-laai chii-wít kɔ̌ɔng chǎn
+757,culture,ฉันสนใจวัฒนธรรมไทย,I'm interested in Thai culture.,C,chǎn sǒn-jai wát-tá-ná-tam tai
+758,subject,วิชาใดที่คุณชอบมากที่สุด?,What subject do you like best?,8675916,wí-chaa dai tîi kun chɔ̂ɔp mâak tîi-sùt
+759,"shift, duty",คืนนี้ฉันเข้าเวร,I'm on duty tonight.,C,kʉʉn-níi chǎn kâo ween
+760,"girlfriend, boyfriend",แฟนของฉันเป็นนักเต้นที่ดี,My girlfriend is a good dancer.,8675708,fɛɛn kɔ̌ɔng chǎn bpen nák dtên tîi dii
+761,finger,เขามีสิบนิ้ว,He has ten fingers.,C,kǎo mii sìp níu
+762,to drive,ฉันขับรถไปทำงาน,I drive to work.,C,chǎn kàp rót bpai tam-ngaan
+763,now (formal),บัดนี้ถึงเวลาแล้ว,Now the time has come.,C,bàt-níi tʉ̌ng wee-laa lɛ́ɛo
+764,busy,คุณยุ่งอยู่ใช่ไหม?,Are you busy?,7878725,kun yûng yùu châi mǎi
+764,to interfere,อย่ายุ่งกับฉัน,Leave me alone.,C,yàa yûng gàp chǎn
+765,wonderful,วิวที่นี่วิเศษมาก,The view here is wonderful.,C,wiu tîi-nîi wí-sèet mâak
+766,to lick,แมวเลียขน,The cat is licking its fur.,C,mɛɛo liia kǒn
+767,"to permit, to allow",ผมไม่ได้รับอนุญาตให้ทำ,I'm not allowed to do it.,10545883,pǒm mâi dâi-ráp à-nú-yâat hâi tam
+768,pile,มีผ้ากองใหญ่อยู่บนพื้น,There's a big pile of clothes on the floor.,C,mii pâa gɔɔng yài yùu bon pʉ́ʉn
+769,father (formal),บิดาของเขาเป็นครู,His father was a teacher.,C,bì-daa kɔ̌ɔng kǎo bpen kruu
+770,boss,ตอนนี้ฉันเป็นเจ้านายของคุณ,I'm your boss now.,10986708,dtɔɔn-níi chǎn bpen jâo-naai kɔ̌ɔng kun
+771,to follow,ฉันจะติดตามคุณ,I'll follow you.,8671192,chǎn jà dtìt-dtaam kun
+772,area,พื้นที่นี้น้ำท่วมบ่อย,This area often floods.,C,pʉ́ʉn-tîi níi náam-tûuam bɔ̀i
+773,member,ฉันเป็นสมาชิกยิม,I'm a gym member.,C,chǎn bpen sà-maa-chík yim
+774,to bear,ฉันทนมันไม่ไหวแล้ว,I can't stand it anymore.,8719785,chǎn ton man mâi wǎi lɛ́ɛo
+775,hundred,ราคาสามร้อยบาท,It costs three hundred baht.,C,raa-kaa sǎam rɔ́ɔi bàat
+776,manly (slang),เขาแมนมาก,He's very manly.,C,kǎo mɛɛn mâak
+777,"to inform, report",แจ้งให้เราทราบถ้าคุณจะมา,Let us know if you're coming.,10266383,jɛ̂ɛng hâi rao sâap tâa kun jà maa
+778,pork,ฉันไม่สามารถกินเนื้อหมู,I can't eat pork.,3257861,chǎn mâi sǎa-mâat gin nʉ́ʉa mǔu
+779,low,เฮลิคอปเตอร์กำลังบินต่ำมาก,The helicopter is flying very low.,11068482,hee-lí-kɔ́p-dtə̂ə gam-lang bin dtàm mâak
+780,awareness,ขับรถต้องมีสติ,You need to stay alert when driving.,C,kàp rót dtɔ̂ng mii sà-dtì
+781,disease,โรคนี้รักษาได้,This disease can be treated.,C,rôok níi rák-sǎa dâai
+782,to fix,เราจะแก้ไขมัน,We'll get it fixed.,10089802,rao jà gɛ̂ɛ-kǎi man
+783,body,ร่างกายต้องการพักผ่อน,The body needs rest.,C,râang-gaai dtɔ̂ng-gaan pák-pɔ̀n
+784,paternal grandfather,ปู่ของฉันเป็นนักโบราณคดี,My grandfather was an archaeologist.,8722689,bpùu kɔ̌ɔng chǎn bpen nák boo-raan-ná-ká-dii
+785,beautiful,นั่นคือดาบที่สวยงาม,That's a beautiful sword.,11068452,nân kʉʉ dàap tîi sǔai-ngaam
+786,a village,หมู่บ้านนี้มีแต่ชาวเขา,Only hill tribe people live in this village.,W:แต่,mùu-bâan níi mii dtɛ̀ɛ chaao-kǎo
+787,to step,ก้าวเข้ามาข้างใน,Step inside.,8720095,gâao kâo-maa kâang-nai
+788,wind,ลมพัดทั้งวัน,The wind blew all day.,10633693,lom pát táng-wan
+789,even though,เขาไปทำงานแม้ว่าเขาป่วย,He went to work even though he was ill.,C,kǎo bpai tam-ngaan mɛ́ɛ-wâa kǎo bpùai
+790,cat,ฉันมีแมวสองตัว,I have two cats.,2905229,chǎn mii mɛɛo sɔ̌ɔng dtuua
+791,to be excited,ฉันรู้สึกตื่นเต้นมาก,I'm so excited.,11127363,chǎn rúu-sʉ̀k dtʉ̀ʉn-dtên mâak
+792,"at this time, at present, at this moment",ขณะนี้เรากำลังบินอยู่เหนืออ่าวไทย,"Currently, we are flying over the Gulf of Thailand.",W:บิน,kà-nà níi rao gam-lang bin yùu nʉ̌ʉa àao-tai
+793,"to seize, to pick up, to take",หยิบมันขึ้นมา,Pick it up.,10300926,yìp man kʉ̂n maa
+794,to pay,ฉันจ่ายเอง,I'll pay.,C,chǎn jàai eeng
+795,far away,อยู่ห่างจากประตู,Stay away from the door.,8675712,yùu hàang jàak bprà-dtuu
+796,oneself,จงเชื่อในตนเอง,Believe in yourself.,C,jong chʉ̂ʉa nai dton-eeng
+797,court,เขาต้องไปศาลพรุ่งนี้,He has to go to court tomorrow.,C,kǎo dtɔ̂ng bpai sǎan prûng-níi
+798,funny,คุณตลกจัง,You're so funny.,10078053,kun dtà-lòk jang
+799,star,คืนนี้เห็นดาวชัดมาก,You can see the stars very clearly tonight.,C,kʉʉn-níi hěn daao chát mâak
+800,the past,คุณไม่สามารถลบอดีตได้,You can't erase the past.,8669469,kun mâi sǎa-mâat lóp à-dìit dâai
+801,"end, tip",เงินเดือนออกปลายเดือน,Salaries are paid at the end of the month.,C,ngən-dʉʉan ɔ̀ɔk bplaai dʉʉan
+802,bad,เขาร้ายกับฉัน,He's bad to me.,W:กับ,kǎo ráai gàp chǎn
+803,"to get hit by, suffer",ฉันโดนฝน,I got caught in the rain.,C,chǎn doon fǒn
+804,"to protect, prevent",ใส่หมวกเพื่อป้องกันแดด,Wear a hat to protect yourself from the sun.,C,sài mùuak pʉ̂ʉa bpɔ̂ng-gan dɛ̀ɛt
+805,market,แม่ไปตลาดทุกเช้า,Mum goes to the market every morning.,C,mɛ̂ɛ bpai dtà-làat túk cháao
+806,thought,มันเป็นความคิดที่ดี,It's a good idea.,8722708,man bpen kwaam-kít tîi dii
+807,darling,ที่รัก กินข้าวหรือยัง,"Darling, have you eaten yet?",C,tîi-rák gin-kâao rʉ̌ʉ-yang
+808,"the said, that (formal)",เหตุการณ์ดังกล่าวเกิดเมื่อวาน,The said event happened yesterday.,C,hèet-gaan dang-glàao gə̀ət mʉ̂ʉa-waan
+809,"speech, words",เขารักษาคำพูดเสมอ,He always keeps his word.,8722669,kǎo rák-sǎa kam-pûut sà-mə̌ə
+810,envelope,เงินอยู่ในซอง,The money is in the envelope.,C,ngən yùu nai sɔɔng
+811,to guess,ลองเดาดูสิ,Take a guess,W:ลอง,lɔɔng dao duu sì
+812,younger brother,น้องชายของฉันดูโทรทัศน์,My younger brother watches TV.,8679151,nɔ́ɔng-chaai kɔ̌ɔng chǎn duu too-rá-tát
+813,separately,เรื่องนี้ต่างหากที่ต้องจัดการ,It's this very matter that we need to deal with.,W:ต่างหาก,rʉ̂ʉang níi dtàang-hàak tîi dtɔ̂ng jàt-gaan
+814,to jump,ฉันเห็นเขากระโดด,I saw him jump.,8722736,chǎn hěn kǎo grà-dòot
+815,"symptom, condition",คุณมีอาการอย่างไร,What are your symptoms?,C,kun mii aa-gaan yàang-rai
+816,to respect,เราต้องเคารพผู้ใหญ่,We must respect our elders.,C,rao dtɔ̂ng kao-róp pûu-yài
+817,"edge, beside",เรานั่งกินข้าวริมแม่น้ำ,We ate by the river.,C,rao nâng gin-kâao rim mɛ̂ɛ-náam
+818,to carry out,เรากำลังดำเนินการอยู่,We are working on it.,C,rao gam-lang dam-nəən-gaan yùu
+819,to flow,น้ำไหลแรงมาก,The water is flowing very fast.,C,náam lǎi rɛɛng mâak
+820,plan,แผนของเราเปลี่ยนไปแล้ว,Our plans have changed.,10116447,pɛ̌ɛn kɔ̌ɔng rao bplìian bpai lɛ́ɛo
+821,"stage, step",นี่คือขั้นแรก,This is the first step.,C,nîi kʉʉ kân rɛ̂ɛk
+822,to push,ช่วยฉันดันหน่อย,Help me push it.,13290381,chûai chǎn dan nɔ̀i
+823,short,ผมของเธอสั้น,Her hair is short.,C,pǒm kɔ̌ɔng təə sân
+824,"to record, save",อย่าลืมบันทึกไฟล์,Don't forget to save the file.,C,yàa lʉʉm ban-tʉ́k faai
+825,"age, era",นี่คือยุคดิจิทัล,This is the digital age.,C,nîi kʉʉ yúk dí-jì-tâl
+826,to separate,แยกขยะก่อนทิ้ง,Sort the rubbish before throwing it away.,C,yɛ̂ɛk kà-yà gɔ̀ɔn tíng
+827,list,กรุณาเพิ่มชื่อของฉันลงในรายการ,Please add my name to the list.,8670323,gà-rú-naa pə̂əm chʉ̂ʉ kɔ̌ɔng chǎn long nai raai-gaan
+828,"to yell, shout","เขาตะโกน ""ออกไป!""","He shouted, ""Get out!""",8675737,kǎo dtà-goon ɔ̀ɔk bpai
+829,future,คุณไม่ควรกลัวอนาคต,You shouldn't be afraid of the future.,8679100,kun mâi kuuan gluua à-naa-kót
+830,"fast, quick",ไวรัสกำลังแพร่กระจายอย่างรวดเร็ว,The virus is spreading rapidly.,8671286,wai-rát gam-lang prɛ̂ɛ grà-jaai yàang rûuat-reo
+831,"to fear, be wary",ฉันเกรงว่าเขาจะไม่มา,I'm afraid he won't come.,C,chǎn greeng wâa kǎo jà mâi maa
+832,"to raise, hold up",ใครรู้ ชูมือขึ้น,"If you know, put your hand up.",C,krai rúu chuu mʉʉ kʉ̂n
+833,elephant,ช้างกินกล้วย,The elephant is eating bananas.,C,cháang gin glûai
+834,"generation, model",โทรศัพท์รุ่นนี้ดีมาก,This phone model is very good.,C,too-rá-sàp rûn níi dii mâak
+835,to suit,เขาสองคนสมกันมาก,The two of them suit each other well.,C,kǎo sɔ̌ɔng kon sǒm gan mâak
+836,tooth,อย่าลืมแปรงฟัน,Don't forget to brush your teeth.,C,yàa lʉʉm bprɛɛng fan
+837,people,ห้องเต็มไปด้วยผู้คน,The room was filled with people.,8720157,hɔ̂ng dtem bpai dûai pûu-kon
+838,piece,ขอเค้กหนึ่งชิ้น,"One piece of cake, please.",C,kɔ̌ɔ kéek nʉ̀ng chín
+839,king,กษัตริย์องค์นี้ทรงสร้างเมืองใหม่,This king built a new city.,C,gà-sàt ong níi song sâang mʉʉang mài
+840,"due to, because",เที่ยวบินล่าช้าเนื่องจากฝนตก,The flight is delayed due to rain.,C,tîao-bin lâa cháa nʉ̂ʉang-jàak fǒn dtòk
+841,"inclined to be, more or less, on the side of",ผมค่อนข้างแน่ใจ,I am pretty sure.,10064283,pǒm kɔ̂n-kâang nɛ̂ɛ-jai
+842,green,ฉันชอบแกงเขียวหวาน,I like green curry.,C,chǎn chɔ̂ɔp gɛɛng kǐao-wǎan
+843,weapon,ตำรวจพบอาวุธในรถ,The police found a weapon in the car.,C,dtam-rùuat póp aa-wút nai rót
+844,secretly,เขาแอบชอบเธอ,He secretly likes her.,C,kǎo ɛ̀ɛp chɔ̂ɔp təə
+845,seven,หนึ่งสัปดาห์มีเจ็ดวัน,A week has seven days.,C,nʉ̀ng sàp-daa mii jèt wan
+846,to fight,เราต้องต่อสู้เพื่อความฝัน,We must fight for our dreams.,C,rao dtɔ̂ng dtɔ̀ɔ-sûu pʉ̂ʉa kwaam-fǎn
+847,cloth,เอาผ้ามาเทียบกัน,Compare these pieces of cloth.,W:เทียบ,ao pâa maa tîiap gan
+848,"order, sequence",เรียงตามลำดับ,Put them in order.,C,riiang dtaam lam-dàp
+849,"to break, crack",คุณรู้หรือเปล่าว่าใครทำกระจกแตก?,Do you know who broke the window?,4284490,kun rúu rʉ̌ʉ-bplàao wâa krai tam grà-jòk dtɛ̀ɛk
+850,"personal, private",นี่เป็นเรื่องส่วนตัว,This is a private matter.,C,nîi bpen rʉ̂ʉang sùuan-dtuua
+851,team,ทีมของเราชนะ,Our team won.,C,tiim kɔ̌ɔng rao chá-ná
+852,adult,เธอเป็นผู้ใหญ่แล้วนะ,You are an adult now.,W:แล้ว,təə bpen pûu-yài lɛ́ɛo ná
+853,type,ฉันเห็นรูปแบบ,I see a pattern.,8720318,chǎn hěn rûup-bɛ̀ɛp
+854,confident,ฉันมั่นใจว่าเขาจะชนะ,I'm confident that he will win.,C,chǎn mân-jai wâa kǎo jà chá-ná
+855,situation,มันเป็นสถานการณ์ที่สำคัญ,It's a critical situation.,10277337,man bpen sà-tǎa-ná-gaan tîi sǎm-kan
+856,proper,พวกเขาสมควรได้รับความเคารพ,They deserve respect.,8728788,pûuak-kǎo sǒm-kuuan dâi-ráp kwaam-kao-róp
+857,noodle,เส้นใหญ่ผัดซีอิ๊ว,Pad see ew with wide noodles.,W:เส้นใหญ่,sên yài pàt sii-íu
+857,line,ขีดเส้นตรงนี้,Draw a line here.,C,kìit sên-dtrong níi
+858,secret,ทุกคนมีความลับ,Everyone has secrets.,10253017,túk-kon mii kwaam-láp
+859,"tight, crowded",รถไฟแน่นมาก,The train is very crowded.,C,rót-fai nɛ̂n mâak
+860,project,โครงการนี้ใช้เวลาสองปี,This project takes two years.,C,kroong-gaan níi chái wee-laa sɔ̌ɔng bpii
+861,to check,ฉันแค่ต้องการตรวจสอบอีเมลของฉัน,I just wanted to check my email.,8714323,chǎn kɛ̂ɛ dtɔ̂ng-gaan dtrùuat-sɔ̀ɔp ii-meel kɔ̌ɔng chǎn
+862,to check,หมอตรวจตาให้ฉัน,The doctor examined my eyes.,C,mɔ̌ɔ dtrùuat dtaa hâi chǎn
+863,to hurt,อย่าทำร้ายใคร,Don't hurt anyone.,10633695,yàa tam-ráai krai
+864,river,นี่คือแม่น้ำใช่ไหม,Is this a river?,8669223,nîi kʉʉ mɛ̂ɛ-náam châi mǎi
+865,circle,เด็กๆ นั่งเป็นวงกลม,The children sat in a circle.,C,dèk dèk nâng bpen wong-glom
+865,music band,ฉันชอบวงนี้,I like this band.,C,chǎn chɔ̂ɔp wong níi
+866,to phone,โทรหาสามีของฉัน,Call my husband.,8703227,too-rá- hǎa sǎa-mii kɔ̌ɔng chǎn
+867,insignificant,เราต้องการน้ำตาลเล็กน้อย,We need a little sugar.,8720159,rao dtɔ̂ng-gaan nám-dtaan lék-nɔ́ɔi
+868,to calm down,ลมสงบลง,The wind calmed down.,8681558,lom sà-ngòp long
+868,calm (เงียบสงบ),ตอนนี้ทุกอย่างเงียบสงบ,Everything's quiet now.,10660336,dtɔɔn-níi túk-yàang ngîiap-sà-ngòp
+869,sight,เก็บยาให้ห่างจากมือและสายตาเด็ก,Keep all medicines out of the reach and sight of children.,4293642,gèp yaa hâi hàang jàak mʉʉ lɛ́ sǎai-dtaa dèk
+870,"clothes, clothing",ฉันชอบซื้อเสื้อผ้า,I like to buy clothes.,8714397,chǎn chɔ̂ɔp sʉ́ʉ sʉ̂ʉa-pâa
+871,mother's younger sibling,น้าเป็นน้องของแม่,"A ""naa"" is my mother's younger sibling.",C,náa bpen nɔ́ɔng kɔ̌ɔng mɛ̂ɛ
+872,except,เปิดทุกวันยกเว้นวันจันทร์,Open every day except Monday.,C,bpə̀ət túk-wan yók-wén wan jan
+873,to begin,ทำไมเราไม่เริ่มต้นใหม่,Why don't we start over?,10679525,tam-mai rao mâi rə̂əm-dtôn mài
+874,egg,ฉันกินไข่ทุกเช้า,I eat eggs every morning.,C,chǎn gin kài túk cháao
+875,ghost,เด็กคนนี้กลัวผี,This child is afraid of ghosts.,C,dèk kon níi gluua pǐi
+876,bad,เขาไม่ใช่คนเลว,He is not a bad person.,C,kǎo mâi châi kon leeo
+877,relative,ญาติของฉันมาจากต่างจังหวัด,My relatives came from another province.,C,yâat kɔ̌ɔng chǎn maa-jàak dtàang-jang-wàt
+878,"to resemble, similar",สองคำนี้คล้ายกัน,These two words are similar.,C,sɔ̌ɔng kam níi kláai gan
+879,"fairness, fair",นี่ไม่ยุติธรรมเลย,This isn't fair at all.,C,nîi mâi yút-dtì-tam ləəi
+880,committee,คณะกรรมการประชุมวันนี้,The committee is meeting today.,C,ká-ná-gam-má-gaan bprà-chum wan-níi
+881,madam (wife of an official),คุณนายไม่อยู่บ้าน,Madam is not at home.,C,kun-naai mâi yùu bâan
+882,a lot,วันนี้คนเยอะมาก,There are a lot of people today.,C,wan-níi kon yə́ mâak
+883,music,เธอมีความสามารถด้านดนตรี,She has a talent for music.,7784161,təə mii kwaam-sǎa-mâat dâan don-dtrii
+884,ear,ฉันได้ยินด้วยหูของฉัน,I hear with my ears.,8720291,chǎn dâi-yin dûai hǔu kɔ̌ɔng chǎn
+885,end,กรุณาส่งเอกสารนี้ก่อนสิ้นเดือน,Please send this document before the end of the month.,936742,gà-rú-naa sòng èek-gà-sǎan níi gɔ̀ɔn sîn dʉʉan
+886,great (in compounds),เขาเป็นมหาเศรษฐี,He is a billionaire.,C,kǎo bpen má-hǎa-sèet-tǐi
+887,"to care, be interested",ใครสน?,Who cares?,7878665,krai sǒn
+888,"fast, quick",เขาวิ่งไวมาก,He runs very fast.,C,kǎo wîng wai mâak
+889,leader,ประชาชนพึงมีสิทธิเลือกตั้งผู้นำของตน,The citizens should have the right to elect their own leader.,W:เลือกตั้ง,bprà-chaa-chon pʉng mii sìt-tí lʉ̂ʉak-dtâng pûu-nam kɔ̌ɔng dton
+890,to float,เรือลอยอยู่ในทะเล,The boat is floating in the sea.,C,rʉʉa lɔɔi yùu nai tá-lee
+891,both,ผมแน่ใจว่าคุณทั้งคู่จะทําได้ดี,I'm sure you'll both do well.,10161999,pǒm nɛ̂ɛ-jai wâa kun táng-kûu jà tam dâai dii
+892,business,เธอทำธุรกิจส่วนตัว,She runs her own business.,C,təə tam tú-rá-gìt sùuan-dtuua
+893,to solve,เราจะแก้ปัญหานี้อย่างไร,How can we solve this problem?,10692486,rao jà gɛ̂ɛ bpan-hǎa níi yàang-rai
+894,metre,เชือกยาวห้าเมตร,A rope five meters long,W:ยาว,chʉ̂ʉak yaao hâa méet
+895,yesterday (เมื่อวาน),เมื่อวานอากาศดีมาก,"Yesterday, the weather was very nice.",1794225,mʉ̂ʉa-waan aa-gàat dii mâak
+895,to ask a favour,ขอวานหน่อยได้ไหม,Could I ask you a favour?,C,kɔ̌ɔ waan nɔ̀i dâai mǎi
+896,"specific, only",ที่นี่เฉพาะสมาชิกเท่านั้น,Members only here.,C,tîi-nîi chà-pɔ́ sà-maa-chík tâo-nán
+897,to limit,ทางเลือกของเรามีจำกัด,Our options are limited.,10615151,taang-lʉ̂ʉak kɔ̌ɔng rao mii jam-gàt
+898,free,ตอนเย็นนี้ผมว่าง,I'm free tonight.,1123458,dtɔɔn-yen níi pǒm wâang
+898,vacant,มีห้องว่างไหม,Do you have a vacant room?,C,mii hɔ̂ng wâang mǎi
+899,university,น้องสาวเรียนที่มหาวิทยาลัย,My younger sister studies at university.,C,nɔ́ɔng-sǎao riian tîi má-hǎa-wít-tá-yaa-lai
+900,"to warn, to alarm, to alert, to caution",ผมมาเพื่อเตือนคุณ,I came to warn you.,10554134,pǒm maa pʉ̂ʉa dtʉʉan kun
+901,"real, genuine",นี่คือมิตรภาพที่แท้จริง,This is true friendship.,C,nîi kʉʉ mít-dtrà-pâap tîi tɛ́ɛ-jing
+902,history,ฉันชอบอ่านประวัติศาสตร์,I like reading history.,C,chǎn chɔ̂ɔp àan bprà-wàt-dtì-sàat
+903,inside,เข้ามาข้างใน,Come in.,7784327,kâo-maa kâang-nai
+904,child (formal),เขามีบุตรสองคน,He has two children.,C,kǎo mii bùt sɔ̌ɔng kon
+905,to smell nice,ทุเรียนมีกลิ่นหอม,Durians have a fragrant smell.,W:หอม,tú-riian mii glìn-hɔ̌ɔm
+905,to kiss with the nose,ขอหอมแก้มหน่อยสิ!,Let me kiss your cheek!,W:หอม,kɔ̌ɔ hɔ̌ɔm gɛ̂ɛm nɔ̀i sì
+905,onion,ไม่ใส่หัวหอมนะ,"No onion, please.",C,mâi sài hǔua-hɔ̌ɔm ná
+906,to carry,ทัพมดขนอาหารกลับรัง,A troop of ants carried food back to their colony.,W:ทัพ,táp mót kǒn aa-hǎan glàp rang
+906,"fur, hair",แมวตัวนี้ขนยาว,This cat has long fur.,C,mɛɛo dtuua níi kǒn yaao
+907,snake,มีงูอยู่ในสวน,There's a snake in the garden.,8670555,mii nguu yùu nai sǔuan
+908,signal,ที่นี่ไม่มีสัญญาณ,There's no signal here.,C,tîi-nîi mâi mii sǎn-yaan
+909,"objective, target, aim, goal",ฉันเห็นเป้าหมายแล้ว,I can see the target.,4284497,chǎn hěn bpâo-mǎai lɛ́ɛo
+910,to confirm,กรุณายืนยันการจอง,Please confirm your booking.,C,gà-rú-naa yʉʉn-yan gaan jɔɔng
+911,convenient,คุณสะดวกวันไหน,Which day suits you?,C,kun sà-dùuak wan nǎi
+912,to analyse,เราต้องวิเคราะห์ข้อมูล,We need to analyse the data.,C,rao dtɔ̂ng wí-krɔ́ kɔ̂ɔ-muun
+913,scary,หนังเรื่องนี้น่ากลัวมาก,This film is very scary.,C,nǎng rʉ̂ʉang níi nâa-gluua mâak
+914,to dance,คุณอยากเต้นไหม?,Do you want to dance?,8743346,kun yàak dtên mǎi
+915,arm,ผมยกแขนขวาไม่ได้,I can't raise my right arm.,10519306,pǒm yók kɛ̌ɛn kwǎa mâi dâai
+916,nurse,เธอเคยเป็นพยาบาลมาก่อน,She was a nurse before.,W:ก่อน,təə kəəi bpen pá-yaa-baan maa gɔ̀ɔn
+917,mistake,มันไม่ใช่ความผิดของฉัน,It's not my fault.,7878535,man mâi châi kwaam-pìt kɔ̌ɔng chǎn
+918,to lack,เราขาดอิสระในการคิด,We lack freedom to think.,W:อิสระ,rao kàat ìt-sà-rà nai gaan kít
+918,to be absent,อนุญาตให้นักเรียนขาดเรียนได้,Allow a student to be absent.,4287204,à-nú-yâat hâi nák-riian kàat riian dâai
+918,to be torn,กางเกงของฉันขาด,My trousers are torn.,C,gaang-geeng kɔ̌ɔng chǎn kàat
+919,to be equal to,สองคูณสองเท่ากับสี่,Two times two is four.,1791319,sɔ̌ɔng kuun sɔ̌ɔng tâo-gàp sìi
+920,"group, faculty",เขาเรียนคณะแพทย์,He studies in the faculty of medicine.,C,kǎo riian ká-ná pɛ̂ɛt
+921,while,ฉันทำอาหารในขณะที่เขาดูทีวี,I cook while he watches TV.,C,chǎn tam-aa-hǎan nai-kà-nà-tîi kǎo duu tii-wii
+922,body (formal),เขาเหนื่อยทั้งกายและใจ,He is tired in both body and mind.,C,kǎo nʉ̀ai táng gaai lɛ́ jai
+923,story,เขาเล่าเรื่องราวในอดีต,He told stories of the past.,C,kǎo lâo rʉ̂ʉang-raao nai à-dìit
+924,strong,คุณดูแข็งแรง,You look strong.,8743262,kun duu kɛ̌ng-rɛɛng
+925,French,ฉันอ่านภาษาฝรั่งเศสได้,I can read French.,8669101,chǎn àan paa-sǎa fà-ràng-sèet dâai
+925,France,เธอเคยอยู่ฝรั่งเศส,She used to live in France.,C,təə kəəi yùu fà-ràng-sèet
+926,clock,นาฬิกามีมือสองข้าง,A clock has two hands.,2928692,naa-lí-gaa mii mʉʉ-sɔ̌ɔng kâang
+926,o'clock (24-hour),รถออกเวลาสิบสี่นาฬิกา,The bus leaves at 14:00.,C,rót ɔ̀ɔk wee-laa sìp sìi naa-lí-gaa
+927,paper,ขอกระดาษหนึ่งแผ่น,"One sheet of paper, please.",C,kɔ̌ɔ grà-dàat nʉ̀ng pɛ̀n
+928,a little bit,ผมขาดเงินสดนิดหน่อย,I'm a bit short on cash.,10116286,pǒm kàat ngən-sòt nít-nɔ̀i
+929,cow,ฉันไม่เคยเห็นวัวจริง,I've never seen a real cow.,8692162,chǎn mâi kəəi hěn wuua jing
+930,to touch,อย่าสัมผัสภาพวาด,Don't touch the painting.,C,yàa sǎm-pàt pâap wâat
+931,to communicate,เราสื่อสารกันเป็นภาษาไทย,We communicate in Thai.,C,rao sʉ̀ʉ-sǎan gan bpen paa-sǎa tai
+932,group,เราไปเที่ยวกันเป็นหมู่คณะ,We travelled together as a group.,C,rao bpai-tîao gan bpen mùu ká-ná
+933,"to be enduring, patient",เหนือสิ่งอื่นใด มีความอดทน,"Above all, be patient.",8673167,nʉ̌ʉa sìng ʉ̀ʉn dai mii kwaam-òt-ton
+934,figure (รูปร่าง),เธอรูปร่างดีกว่าฉันเสียอีก,You're in better shape than I am.,4287150,təə rûup-râang dii-gwàa chǎn sǐia ìik
+934,to draft,เขากำลังร่างจดหมาย,He is drafting a letter.,C,kǎo gam-lang râang jòt-mǎai
+935,suggestion particle (formal),ไปนอนเถิด,Go to bed now.,C,bpai nɔɔn tə̀ət
+936,to affirm,ฉันจะรับรองให้สำหรับคุณ,I'll vouch for you.,3573411,chǎn jà ráp-rɔɔng hâi sǎm-ràp kun
+937,"exceedingly, extremely, very",โลกใบนี้ช่างเล็กเหลือเกิน!,What a small world!,8669343,lôok bai níi châang lék lʉ̌ʉa-gəən
+938,appointment,หมอนัดอีกทีสัปดาห์หน้า,The doctor made an appointment again for the next week.,W:นัด,mɔ̌ɔ nát ìik-tii sàp-daa nâa
+939,ministry,เธอทำงานที่กระทรวงศึกษาธิการ,She works at the Ministry of Education.,C,təə tam-ngaan tîi grà-suuang sʉ̀k-sǎa-tí-gaan
+940,experience,เขามีประสบการณ์มาก,He has a lot of experience.,C,kǎo mii bprà-sòp-gaan mâak
+941,office,สำนักงานเปิดเก้าโมง,The office opens at nine.,C,sǎm-nák-ngaan bpə̀ət gâao moong
+942,"soft, light (colour)",ฉันชอบสีฟ้าอ่อน,I like pale blue.,C,chǎn chɔ̂ɔp sǐi fáa ɔ̀ɔn
+942,weak,กาแฟแก้วนี้อ่อนไป,This coffee is too weak.,C,gaa-fɛɛ gɛ̂ɛo níi ɔ̀ɔn bpai
+943,bye,บาย เจอกันพรุ่งนี้,"Bye, see you tomorrow.",C,baai jəə-gan prûng-níi
+944,to fire (ไล่ออก),คุณจะไม่โดนไล่ออกใช่ไหม,"You're not going to get fired, are you?",10189726,kun jà mâi doon lâi-ɔ̀ɔk châi mǎi
+944,to chase,หมาไล่แมว,The dog is chasing the cat.,C,mǎa lâi mɛɛo
+945,goods,สินค้านี้ขายดีมาก,This product sells very well.,C,sǐn-káa níi kǎai dii mâak
+946,to sing,ร้องเพลงและเต้นรำกันเถอะ,Let's sing and dance.,8675902,rɔ́ɔng-pleeng lɛ́ dtên-ram gan tə̀
+947,hotel,โรงแรมนี้สะอาดมาก,This hotel is very clean.,W:สะอาด,roong-rɛɛm níi sà-àat mâak
+948,particle (very informal),ไม่รู้อะ,Dunno.,C,mâi rúu à
+949,doctor (formal),แพทย์แนะนำให้พักผ่อน,The doctor recommends rest.,C,pɛ̂ɛt nɛ́-nam hâi pák-pɔ̀n
+950,"score, mark",เขาได้คะแนนเต็ม,He got full marks.,C,kǎo dâai ká-nɛɛn dtem
+951,to dress,ทำไมคุณไม่แต่งตัว,Why aren't you dressed?,10578980,tam-mai kun mâi dtɛ̀ng-dtuua
+952,to bite,หมาตัวนี้ไม่กัด,This dog doesn't bite.,C,mǎa dtuua níi mâi gàt
+953,rule,นี่คือกฎของบ้าน,These are the house rules.,C,nîi kʉʉ gòt kɔ̌ɔng bâan
+954,foreign,ฉันไม่เคยไปต่างประเทศ,I've never been abroad.,8675890,chǎn mâi kəəi bpai dtàang-bprà-têet
+955,number,ห้องของคุณหมายเลขอะไร,What is your room number?,C,hɔ̂ng kɔ̌ɔng kun mǎai-lêek à-rai
+956,light,ห้องนี้แสงไม่พอ,This room does not have enough light.,W:แสง,hɔ̂ng níi sɛ̌ɛng mâi pɔɔ
+957,"clean, immaculate, spotless, pure, untainted",ห้องน้ำในวัดนี้สะอาดมาก,This temple's toilets are very clean.,W:ห้องน้ำ,hɔ̂ng-náam nai wát níi sà-àat mâak
+958,"age, stage of life",เขาอยู่ในวัยเรียน,He is of school age.,C,kǎo yùu nai wai riian
+959,outside,พวกเขาอยู่ข้างนอก,They're outside.,8743258,pûuak-kǎo yùu kâang-nɔ̂ɔk
+960,stone,หินก้อนนี้หนักมาก,This stone is very heavy.,C,hǐn gɔ̂ɔn níi nàk mâak
+961,to adjust,ทุกคนต้องปรับตัว,Everybody has to adjust.,10531583,túk-kon dtɔ̂ng bpràp-dtuua
+961,to fine,ตำรวจปรับเขาห้าร้อยบาท,The police fined him five hundred baht.,C,dtam-rùuat bpràp kǎo hâa rɔ́ɔi bàat
+962,screen,จอโทรศัพท์ของฉันแตก,My phone screen is broken.,C,jɔɔ too-rá-sàp kɔ̌ɔng chǎn dtɛ̀ɛk
+963,to welcome,ยินดีต้อนรับทุกท่านครับ,Welcome all of you.,W:ทุกท่าน,yin-dii dtɔ̂ɔn-ráp túk-tân kráp
+964,"one, in 11, 21, 31...",สิบเอ็ด,Eleven,W:เอ็ด,sìp-èt
+965,to pour (slowly),เธอรินชาให้แขก,She poured tea for the guests.,C,təə rin chaa hâi kɛ̀ɛk
+966,used as a prefix to the name of a capital city or a city serving as...,กรุงโรมอยู่ในอิตาลี,Rome is in Italy.,8850969,grung room yùu nai ì-dtaa-lîi
+967,"to provoke, egg on",อย่ายุให้เขาทะเลาะกัน,Don't egg them on to fight.,C,yàa yú hâi kǎo tá-lɔ́ gan
+968,milk,นมอยู่ในตู้เย็น,The milk is in the fridge.,W:ใน,nom yùu nai dtûu-yen
+969,to deny,เราต้องปฏิเสธคำขอของคุณ,We have to deny your request.,W:เรา,rao dtɔ̂ng bpà-dtì-sèet kam-kɔ̌ɔ kɔ̌ɔng kun
+970,second,นาทียาวกว่าวินาที,A minute is longer than a second.,W:ยาว,naa-tii yaao gwàa wí-naa-tii
+971,cause,สาเหตุของปัญหาคืออะไร,What is the cause of the problem?,C,sǎa-hèet kɔ̌ɔng bpan-hǎa kʉʉ à-rai
+972,play,เธอแสดงละครเป็นครั้งแรก,She acted in a play for the first time.,8673111,təə sà-dɛɛng lá-kɔɔn bpen kráng-rɛ̂ɛk
+973,"to produce, manufacture",รถคันนี้ผลิตในประเทศญี่ปุ่น,This car was made in Japan.,8673125,rót kan níi pà-lìt nai bprà-têet yîi-bpùn
+974,to go without,ฉันอดอาหาร,I'm fasting.,8681593,chǎn òt aa-hǎan
+974,to hold back,ฉันอดหัวเราะไม่ได้,I couldn't help laughing.,C,chǎn òt hǔua-rɔ́ mâi dâai
+975,number,ฉันลืมเบอร์ของคุณ,I've forgotten your number.,8669082,chǎn lʉʉm bəə kɔ̌ɔng kun
+976,"energy, power",อย่าประมาทพลังของฉัน,Don't underestimate my power.,8679133,yàa bprà-màat pá-lang kɔ̌ɔng chǎn
+977,wolf,หมาป่าอยู่กันเป็นฝูง,Wolves live in packs.,C,mǎa-bpàa yùu gan bpen fǔung
+978,zero,เบอร์โทรเริ่มด้วยศูนย์,The phone number starts with zero.,C,bəə too-rá- rə̂əm dûai sǔun
+978,centre,ศูนย์การค้าเปิดสิบโมง,The shopping centre opens at ten.,C,sǔun-gaan-káa bpə̀ət sìp moong
+979,to disturb,ฉันขอโทษที่รบกวนคุณ,I'm sorry to have disturbed you.,8817767,chǎn kɔ̌ɔ-tôot tîi róp-guuan kun
+980,service,ร้านนี้บริการดีมาก,The service at this place is very good.,C,ráan níi bɔɔ-rí-gaan dii mâak
+981,palace,นักท่องเที่ยวไปชมวัง,Tourists go to see the palace.,C,nák-tɔ̂ng-tîao bpai chom wang
+982,clump of plants,มีกอไผ่อยู่หลังบ้าน,There's a clump of bamboo behind the house.,C,mii gɔɔ pài yùu lǎng bâan
+983,to water,แม่รดน้ำต้นไม้ทุกเช้า,Mum waters the plants every morning.,C,mɛ̂ɛ rót náam dtôn-máai túk cháao
+984,"genuine, real, true",ฉันต้องการหารักแท้,I want to find true love.,8722678,chǎn dtɔ̂ng-gaan hǎa rák tɛ́ɛ
+985,game,เด็กๆ ชอบเล่นเกม,Children like playing games.,C,dèk dèk chɔ̂ɔp lên geem
+986,"again, repeated",ช่วยพูดซ้ำในสิ่งที่คุณพึ่งพูดได้ไหม,Could you please repeat what you just said?,8669150,chûai pûut sám nai sìng tîi kun pʉ̂ng pûut dâai mǎi
+987,"sweets, snack",เด็กๆ ชอบกินขนม,Children like eating sweets.,C,dèk dèk chɔ̂ɔp gin kà-nǒm
+988,high ground,บ้านของเขาอยู่บนที่ดอน,His house is on high ground.,C,bâan kɔ̌ɔng kǎo yùu bon tîi dɔɔn
+989,choice,มันคือทางเลือกของเรา,It was our choice.,10567677,man kʉʉ taang-lʉ̂ʉak kɔ̌ɔng rao
+990,"karma, deed",ทุกคนมีกรรมของตน,Everyone has their own karma.,C,túk-kon mii gam kɔ̌ɔng dton
+991,edge,อย่าวางแก้วไว้ขอบโต๊ะ,Don't put the glass on the edge of the table.,C,yàa waang gɛ̂ɛo wái kɔ̀ɔp dtó
+992,serious,เขาจริงจังกับงานมาก,He is very serious about his work.,C,kǎo jing-jang gàp ngaan mâak
+993,o'clock (evening),วงดนตรีเริ่มเล่นเวลาสองทุ่ม,The band starts playing at 8:00 p.m.,10986778,wong-don-dtrii rə̂əm lên wee-laa sɔ̌ɔng tûm
+994,afternoon,คุณต้องการทำอะไรตอนบ่าย?,What do you want to do in the afternoon?,8714368,kun dtɔ̂ng-gaan tam à-rai dtɔɔn-bàai
+995,"to fan, wave",เขาวีพัดเบาๆ,He waved the fan gently.,C,kǎo wii pát bao bao
+996,ten thousand,เงินเดือนสองหมื่นบาท,The salary is twenty thousand baht.,C,ngən-dʉʉan sɔ̌ɔng mʉ̀ʉn bàat
+997,to reserve,ฉันต้องการจองห้องเดี่ยว,I'd like to reserve a single room.,8720127,chǎn dtɔ̂ng-gaan jɔɔng hɔ̂ng dìao
+998,"experienced, clear in the mind",เขาเจนทาง,He knows the way well.,C,kǎo jeen taang
+999,dark,ข้างนอกมืดแล้ว,It's dark outside now.,C,kâang-nɔ̂ɔk mʉ̂ʉt lɛ́ɛo
+1000,rail,จับราวบันไดไว้,Hold on to the handrail.,C,jàp raao ban-dai wái
+1000,"about, roughly",เขาอายุราวสามสิบปี,He is about thirty.,C,kǎo aa-yú raao sǎam-sìp bpii

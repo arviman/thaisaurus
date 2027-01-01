@@ -51,7 +51,10 @@ table{border-collapse:collapse;width:100%;margin-top:8px}th,td{text-align:start;
 #acct{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;max-width:560px;margin:18px auto 0;text-align:center}#acct[hidden],#acct [hidden]{display:none}#who{margin:0;flex:1 1 100%}
 #in,#out{order:2}.sel{flex:1;justify-content:flex-end}@media(max-width:700px){.sel{order:3;flex:1 0 100%;justify-content:flex-start;flex-wrap:nowrap}.sel select{flex:1;padding-inline:10px;max-width:220px}}@media(max-width:420px){h1{font-size:26px;gap:8px}h1 img{width:52px;height:52px}}
 #toast{position:fixed;inset:12px 16px auto;max-width:520px;margin:auto;background:#2a0f0d;color:#fff;border:2px solid var(--gold);border-radius:8px;padding:12px 16px;text-align:center;z-index:9}#toast:empty{display:none}
+#exs{width:min(560px,calc(100vw - 24px));max-height:85dvh;overflow:auto;border:0;border-radius:12px;padding:20px;background:var(--bg);color:var(--ink)}#exs::backdrop{background:#000a}#exs .row{position:sticky;top:-20px;background:var(--bg);padding:12px 0;margin-top:-12px}#exw{margin:0;font-size:34px;line-height:1.4}
+.ex{border-top:1px solid var(--line);padding:12px 0}.ex h3{margin:0;font-size:16px;color:var(--soft)}.ex button{display:block;width:100%;background:none;padding:4px 0;text-align:start;font:400 24px/1.6 Sarabun,"Noto Sans Thai",Thonburi,sans-serif;overflow-wrap:anywhere}.ex mark{background:var(--gold);color:#2a0f0d;border-radius:4px;padding:0 2px}.ex p{margin:0}.ex small,.src{font-size:15px;color:var(--soft)}li .eg{background:none;border:0;padding:6px 0;min-height:44px;text-decoration:underline;display:block;font-size:15px}
 </style></head><body><div id="toast" role="status"></div>
+<dialog id="exs" aria-labelledby="exw"><div class="row"><h2 id="exw" lang="th"></h2><button id="exx" class="gold">Close</button></div><div id="exl"></div><p class="src">Tap a sentence to hear it.</p></dialog>
 <section id="top" class="band"><div class="in">
  <div class="row"><h1><img src="logo.svg" alt="" width="64" height="64">Thaisaurus</h1>
   <button id="in" class="gold" aria-label="Sign in with Google" hidden>Sign in</button><button id="out" class="ghost" hidden>Sign out</button>
@@ -61,7 +64,7 @@ table{border-collapse:collapse;width:100%;margin-top:8px}th,td{text-align:start;
  <div class="acts">
   <button id="flip" class="white wide">Show meaning</button>
   <button id="again" class="ghost">Still learning</button><button id="know" class="gold">I know it</button>
-  <button id="say" class="ghost">Listen</button><button id="undo" class="ghost" disabled>Undo</button></div>
+  <button id="say" class="ghost">Listen</button><button id="eg" class="ghost">Examples</button><button id="undo" class="ghost wide" disabled>Undo</button></div>
  <div class="bar"><i id="fill"></i></div><p id="stat"></p>
  <div id="acct" hidden><p id="who" aria-live="polite"></p><button id="del" class="ghost" hidden>Delete my data</button></div>
 </div></section>
@@ -93,11 +96,12 @@ table{border-collapse:collapse;width:100%;margin-top:8px}th,td{text-align:start;
  <p id="privacy">Privacy: without signing in, your progress stays in this browser. If you sign in, Google Firebase stores your name, email address, profile picture link and word progress, so your words follow you to other devices. They are used only for that. "Delete my data" removes your online account and words. Questions: <a href="https://github.com/arviman/thaisaurus/issues">GitHub</a> (public, so leave out private details).</p>
  <p>The sound map is inspired by the way Stuart Jay Raj teaches Thai through its Indian roots, in <i>Cracking Thai Fundamentals</i>. This app is independent and is not connected with or endorsed by him.</p>
  <p>Meanings and pronunciation: <a href="https://en.wiktionary.org/wiki/Category:Thai_lemmas">Wiktionary</a> contributors, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, shortened and partly rewritten, via <a href="https://kaikki.org/dictionary/Thai/">kaikki.org</a>. Kham Mueang words: Wiktionary and the <a href="https://en.wikipedia.org/wiki/Northern_Thai_language">Northern Thai</a> article on Wikipedia, with a few common phrases and the Central Thai pairs added by hand. Accents and spelling vary by province, and the sounds are shown without tones. Word order: <a href="https://github.com/hermitdave/FrequencyWords">FrequencyWords</a> film subtitles and the corpora in <a href="https://github.com/PyThaiNLP/pythainlp">PyThaiNLP</a>. This list is shared under the same CC BY-SA licence.</p>
+ <p>Example sentences: <a href="https://tatoeba.org">Tatoeba</a> contributors, <a href="https://creativecommons.org/licenses/by/2.0/fr/">CC BY 2.0 FR</a>, and Wiktionary, some with the English tidied. Each links to its source. The rest were written by AI and are marked. The romanised lines are put together word by word, so a few may be wrong.</p>
 </div></footer>
 <script>
 {
 const $=i=>document.getElementById(i),KEY='thai-words-v1';
-let W=[],T=[],N=[],by=new Map(),st={known:[],learn:[],range:1000,lang:'th',at:{},uid:''},at={},onmark=()=>{},known=new Set(),learn=[],cur=null,shown=false,turn=0,last=null,limit=60,hits=[];
+let W=[],T=[],N=[],EX=new Map(),by=new Map(),st={known:[],learn:[],range:1000,lang:'th',at:{},uid:''},at={},onmark=()=>{},known=new Set(),learn=[],cur=null,shown=false,turn=0,last=null,limit=60,hits=[];
 try{st={...st,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{}
 known=new Set(st.known);learn=[...st.learn];at={...st.at};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({known:[...known],learn,range:$('range').value,lang:$('lang').value,at,uid:st.uid}))}catch{}};
@@ -115,6 +119,14 @@ function say(t){
   u.onstart=()=>{clearTimeout(wait);$('toast').textContent=''};u.onerror=e=>{clearTimeout(wait);if(talk==u&&!/interrupted|canceled/.test(e.error))note(none)};
   if(S.speaking||S.pending)S.cancel();S.resume();S.speak(u)
  }catch{note(none)}}
+// Examples open in one pop-up, grouped by how the word is used. Top 1,000 Central Thai words only.
+const egs=w=>w?.lang=='th'&&EX.get(w.n)||null;
+function examples(w){
+ $('exw').textContent=w.th;$('exl').replaceChildren(...egs(w).map(([use,th,en,src,rom],i,all)=>{const d=el('div','ex'),b=el('button');b.lang='th';b.title='Listen';b.onclick=()=>say(th);
+  th.split(w.th).forEach((x,i)=>{if(i)b.append(el('mark','',w.th));b.append(x)});if(all.length>1)d.append(el('h3','',use));d.append(b);if(rom)d.append(el('small','',rom));d.append(el('p','',en));
+  const s=el('small','',src=='C'?'Written by AI, not checked by a Thai speaker':'From ');if(src!='C'){const a=el('a','',src[0]=='W'?'Wiktionary':'Tatoeba');a.href=src[0]=='W'?'https://en.wiktionary.org/wiki/'+encodeURIComponent(src.slice(2))+'#Thai':'https://tatoeba.org/en/sentences/show/'+src;a.target='_blank';a.rel='noopener';s.append(a)}d.append(s);return d}));
+ $('exs').showModal();$('exs').scrollTop=0}
+$('exx').onclick=()=>$('exs').close();$('exs').onclick=e=>{if(e.target==$('exs'))$('exs').close()};
 // The accent on each syllable of the romanisation is its tone. Kham Mueang has its own tones and no marks here, so it gets no lines.
 const TONES={mid:'M3 12Q20 12 33 14',low:'M3 15Q14 20 33 22',falling:'M3 6Q16-3 33 22',high:'M3 11Q20 11 33 2',rising:'M3 16Q17 31 33 3'};
 const syllables=r=>r.split(/[-–\s]+/).filter(Boolean),tone=y=>({'\u0300':'low','\u0302':'falling','\u0301':'high','\u030c':'rising'})[y.normalize('NFD').match(/[\u0300-\u0302\u030c]/)?.[0]]||'mid';
@@ -129,7 +141,7 @@ function pick(){
 function card(){
  $('word').textContent=$('formal').textContent=cur?cur.th:'เก่งมาก';$('rom').replaceChildren(...(!cur?['You know every word in this set']:!shown?[]:cur.lang=='nod'?[cur.rom]:syllables(cur.rom).map(y=>{const b=el('span','syl'),t=tone(y);b.append(curve(t),y,el('small','',t));return b})));
  $('eng').replaceChildren(...(cur&&shown?cur.en.split(' | ').map(x=>el('div','',x)):[]));
- $('flip').textContent=shown?'Hide meaning':'Show meaning';for(const i of ['flip','again','know','say'])$(i).disabled=!cur||i=='say'&&cur.lang=='nod';$('undo').disabled=!last;
+ $('flip').textContent=shown?'Hide meaning':'Show meaning';for(const i of ['flip','again','know','say'])$(i).disabled=!cur||i=='say'&&cur.lang=='nod';$('eg').disabled=!egs(cur);$('undo').disabled=!last;
  const set=W.filter(inSet),n=set.length,k=set.filter(w=>known.has(w.id)).length,l=learn.filter(t=>inSet(by.get(t))).length;
  $('sa').textContent=!cur||!shown?'':cur.ct?'Central Thai '+cur.ct:cur.sa?'Sanskrit '+cur.sa:'';
  $('fill').style.width=100*k/n+'%';$('stat').textContent=`${k.toLocaleString()} of ${n.toLocaleString()} known, ${l.toLocaleString()} still learning`}
@@ -151,14 +163,14 @@ function draw(){
   th.lang='th';th.append(el('span','fm',w.th));if(w.lang=='th'){th.title='Listen';th.onclick=()=>say(w.th)}else th.disabled=true;const m=el('small','',`${w.rom}  (no. ${w.n.toLocaleString()})`);if(w.lang=='th')m.prepend(...syllables(w.rom).map(y=>curve(tone(y))));d.prepend(m);
   k.setAttribute('aria-pressed',known.has(w.id));k.setAttribute('aria-label','Known: '+w.th);
   k.onclick=()=>{mark(w.id,known.has(w.id)?'':'known');k.setAttribute('aria-pressed',known.has(w.id));if(cur?.id==w.id)pick();else card()};
-  if(w.sa){const x=el('small','','Sanskrit '+w.sa);x.lang='sa';d.append(x)}if(w.ct)d.append(el('small','','Central Thai '+w.ct));li.append(th,d,k);return li}));
+  if(w.sa){const x=el('small','','Sanskrit '+w.sa);x.lang='sa';d.append(x)}if(w.ct)d.append(el('small','','Central Thai '+w.ct));if(egs(w)){const x=el('button','eg','Examples');x.setAttribute('aria-label','Examples of '+w.th);x.onclick=()=>examples(w);d.append(x)}li.append(th,d,k);return li}));
  $('more').hidden=hits.length<=limit}
 const answer=to=>{if(!cur)return;mark(cur.id,to);pick();if($('show').value!='all')find();else draw()};
 const flip=()=>{if(cur){shown=!shown;card()}};
-$('flip').onclick=flip;$('know').onclick=()=>answer('known');$('again').onclick=()=>answer('learn');$('say').onclick=()=>cur&&say(cur.th);
+$('flip').onclick=flip;$('know').onclick=()=>answer('known');$('again').onclick=()=>answer('learn');$('say').onclick=()=>cur&&say(cur.th);$('eg').onclick=()=>egs(cur)&&examples(cur);
 $('undo').onclick=()=>{if(!last)return;const u=last;mark(u.id,u.was);cur=u.cur;last=null;shown=false;card();find()};
 $('range').onchange=()=>{save();pick()};$('lang').onchange=()=>{$('show').value='all';save();lang()};$('q').oninput=$('show').onchange=()=>{limit=60;find()};$('more').onclick=()=>{limit+=100;draw()};
-addEventListener('keydown',e=>{if(/INPUT|SELECT|BUTTON/.test(e.target.tagName)||e.metaKey||e.ctrlKey)return;if(e.key==' '){e.preventDefault();flip()}if(e.key=='1')answer('learn');if(e.key=='2')answer('known')});
+addEventListener('keydown',e=>{if($('exs').open||/INPUT|SELECT|BUTTON/.test(e.target.tagName)||e.metaKey||e.ctrlKey)return;if(e.key==' '){e.preventDefault();flip()}if(e.key=='1')answer('learn');if(e.key=='2')answer('known')});
 // letter, Devanagari, sound at the start of a syllable; columns 1 to 5 of each row are mid, high, low, low, low
 const ROWS=[['Throat','กकk ขखkh คगkh ฆघkh งङng'],['Palate','จचj ฉछch ชजch ฌझch ญञy'],['Tongue curled back (now said like the next row)','ฏटdt ฐठth ฑडth ฒढth ณणn'],['Teeth','ตतdt ถथth ทदth ธधth นनn'],['Lips','ปपbp ผफph พबph ภभph มमm']],
  REST=['ยयy','รरr','ลलl','ววw','ศशs/high','ษषs/high','สसs/high','หहh/high','ฬळl','อअsilent, or carries a vowel/mid','ด-d/mid','บ-b/mid','ฎ-d/mid','ฝ-f/high','ฟ-f','ซ-s','ฮ-h'];
@@ -173,10 +185,11 @@ function sounds(){for(const[n,l]of ROWS){$('map').append(el('p','',n));l.split('
 for(const[t,x]of[['mid','stay level'],['low','start low, sink a little'],['falling','start high, drop'],['high','start above the middle, climb'],['rising','dip, then climb']]){const b=el('span');b.append(curve(t),`${t}: ${x}`);$('tones').append(b)}
 async function start(){
  $('range').value=String(st.range);
+ const eg=fetch('examples.csv').then(r=>r.ok?r.text():'').then(t=>{for(const[n,...x]of csv(t).slice(1)){const k=+n;if(!EX.has(k))EX.set(k,[]);EX.get(k).push(x)}}).catch(()=>{});
  const load=async(f,lang)=>{const r=await fetch(f);if(!r.ok)throw 0;
   return csv((await r.text()).replace(/^\ufeff/,'')).slice(1).map(([n,th,rom,en,sa='',ct=''])=>({n:+n,th,rom,en,sa,ct,lang,id:lang=='th'?th:lang+':'+th,key:sound(rom),words:en.toLowerCase().replace(/\([^)]*\)/g,'').split(/\s*[;,|]\s*/).map(x=>x.trim().replace(/^to /,''))}))};
  try{$('lang').value=st.lang;T=await load('words.csv','th');N=await load('kham-mueang.csv','nod').catch(()=>[]);if(!N.length){$('lang').value='th';$('lang').options[1].disabled=true}
-  by=new Map([...T,...N].map(w=>[w.id,w]));sounds();lang()
+  await eg;by=new Map([...T,...N].map(w=>[w.id,w]));sounds();lang()
  }catch{$('rom').textContent="The word list didn't load. Check your connection and reload."}}
 const ready=start();
 // Online profile. The page works without it, and this web config is public by design: the database rules protect the data.
