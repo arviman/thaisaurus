@@ -1,8 +1,14 @@
-# 10,000 Thai words
+<img src="logo.svg" alt="" width="120">
+
+# Thaisaurus
 
 Flashcards and search for 10,000 Thai words, most useful first. About 1,000 show a related Sanskrit word in Devanagari. It also has 123 Kham Mueang (Northern Thai) words with their Central Thai pairs, and a map of Thai consonants against Devanagari.
 
 Open it: https://arviman.github.io/thai-words/
+
+## Sign-in
+
+Signing in with Google is optional and keeps your words on every device, using Firebase. `firestore.rules` holds the database rules: each person can reach only their own list.
 
 ## Sources and licence
 
