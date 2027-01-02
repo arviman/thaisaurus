@@ -8,7 +8,7 @@ Open it: https://arviman.github.io/thaisaurus/
 
 ## Sign-in
 
-Signing in with Google is optional and keeps your words on every device, using Firebase. `firestore.rules` holds the database rules: each person can reach only their own list.
+Signing in with Google is optional and keeps your words and settings on every device, using Firebase. `firestore.rules` holds the database rules: each person can reach only their own list.
 
 ## Sources and licence
 

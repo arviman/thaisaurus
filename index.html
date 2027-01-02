@@ -51,15 +51,22 @@ table{border-collapse:collapse;width:100%;margin-top:8px}th,td{text-align:start;
 #acct{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;max-width:560px;margin:18px auto 0;text-align:center}#acct[hidden],#acct [hidden]{display:none}#who{margin:0;flex:1 1 100%}
 #in,#out{order:2}.sel{flex:1;justify-content:flex-end}@media(max-width:700px){.sel{order:3;flex:1 0 100%;justify-content:flex-start;flex-wrap:nowrap}.sel select{flex:1;padding-inline:10px;max-width:220px}}@media(max-width:420px){h1{font-size:26px;gap:8px}h1 img{width:52px;height:52px}}
 #toast{position:fixed;inset:12px 16px auto;max-width:520px;margin:auto;background:#2a0f0d;color:#fff;border:2px solid var(--gold);border-radius:8px;padding:12px 16px;text-align:center;z-index:9}#toast:empty{display:none}
-#exs{width:min(560px,calc(100vw - 24px));max-height:85dvh;overflow:auto;border:0;border-radius:12px;padding:20px;background:var(--bg);color:var(--ink)}#exs::backdrop{background:#000a}#exs .row{position:sticky;top:-20px;background:var(--bg);padding:12px 0;margin-top:-12px}#exw{margin:0;font-size:34px;line-height:1.4}
+dialog{width:min(560px,calc(100vw - 24px));max-height:85dvh;overflow:auto;border:0;border-radius:12px;padding:20px;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#000a}dialog .row{position:sticky;top:-20px;background:var(--bg);padding:12px 0;margin-top:-12px}#exw,#setw{margin:0;font-size:34px;line-height:1.4}
 .ex{border-top:1px solid var(--line);padding:12px 0}.ex h3{margin:0;font-size:16px;color:var(--soft)}.ex button{display:block;width:100%;background:none;padding:4px 0;text-align:start;font:400 24px/1.6 Sarabun,"Noto Sans Thai",Thonburi,sans-serif;overflow-wrap:anywhere}.ex mark{background:var(--gold);color:#2a0f0d;border-radius:4px;padding:0 2px}.ex p{margin:0}.ex small,.src{font-size:15px;color:var(--soft)}li .eg{background:none;border:0;padding:6px 0;min-height:44px;text-decoration:underline;display:block;font-size:15px}
+@media(max-width:360px){.sel{gap:6px}.sel select{padding-inline:4px}}#gear{padding:0;width:44px;flex:none;display:grid;place-content:center}.opt{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line);cursor:pointer}.opt input{flex:none;width:24px;height:24px;min-height:0;margin:2px 0 0;accent-color:var(--red)}.opt small{display:block;font-size:15px;color:var(--soft)}
+#days{--h0:light-dark(#f1e4d6,#35201d);--h1:light-dark(#eb9c8c,#8a3630);--h2:light-dark(#e27a6d,#b0463d);--h3:light-dark(#cb4a48,#d46454);--h4:light-dark(#a01a25,#f08f7c);--h5:light-dark(#650a12,#ffc9b8)}
+#heat{overflow-x:auto;padding-bottom:8px}#grid{display:grid;grid-template:20px repeat(7,16px)/32px;grid-auto-columns:16px;grid-auto-flow:column;width:max-content;font-size:12px;line-height:16px;color:var(--soft)}#grid span{white-space:nowrap}#grid .wd{position:sticky;left:0;background:var(--bg)}
+#grid i,.scale i{border:1.5px solid var(--bg);border-radius:5px;background:var(--h0)}#grid i:hover,#grid i.on{border-color:var(--ink)}#days i[data-v="1"]{background:var(--h1)}#days i[data-v="2"]{background:var(--h2)}#days i[data-v="3"]{background:var(--h3)}#days i[data-v="4"]{background:var(--h4)}#days i[data-v="5"]{background:var(--h5)}
+.scale{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;color:var(--soft);margin:6px 0 12px}.scale span{display:flex;align-items:center;gap:5px}.scale i{width:16px;height:16px}#day{margin:0 0 8px;min-height:26px}summary{cursor:pointer;min-height:44px;padding:9px 0}
 </style></head><body><div id="toast" role="status"></div>
 <dialog id="exs" aria-labelledby="exw"><div class="row"><h2 id="exw" lang="th"></h2><button id="exx" class="gold">Close</button></div><div id="exl"></div><p class="src">Tap a sentence to hear it.</p></dialog>
+<dialog id="set" aria-labelledby="setw"><div class="row"><h2 id="setw">Settings</h2><button id="setx" class="gold">Close</button></div>
+ <label class="opt"><input type="checkbox" id="roman"><span>Show the English spelling with the Thai word<small>The flashcard shows how to say the word, such as sǔai for สวย, before you tap Show meaning.</small></span></label><p class="src" id="setn"></p></dialog>
 <section id="top" class="band"><div class="in">
  <div class="row"><h1><img src="logo.svg" alt="" width="64" height="64">Thaisaurus</h1>
   <button id="in" class="gold" aria-label="Sign in with Google" hidden>Sign in</button><button id="out" class="ghost" hidden>Sign out</button>
   <div class="row sel"><select id="lang" aria-label="Language"><option value="th">Central Thai</option><option value="nod">Kham Mueang</option></select>
-  <select id="range" aria-label="Which words to practise"><option value="1000">First 1,000</option><option value="3000">First 3,000</option><option value="10000">All 10,000</option><option value="sa">Sanskrit links</option></select></div></div>
+  <select id="range" aria-label="Which words to practise"><option value="1000">First 1,000</option><option value="3000">First 3,000</option><option value="10000">All 10,000</option><option value="sa">Sanskrit links</option></select><button id="gear" class="ghost" aria-label="Settings" title="Settings"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2.2"/><path stroke-width="3.4" d="M12 5.5v-4M12 18.5v4M5.5 12h-4M18.5 12h4M7.4 7.4 4.6 4.6M16.6 16.6l2.8 2.8M7.4 16.6l-2.8 2.8M16.6 7.4l2.8-2.8"/></svg></button></div></div>
  <div id="card" aria-live="polite"><div id="word" lang="th">สวัสดี</div><div id="formal" lang="th" title="Formal script, with loops"></div><div id="rom">Loading the words</div><div id="eng"></div><div id="sa" lang="sa"></div></div>
  <div class="acts">
   <button id="flip" class="white wide">Show meaning</button>
@@ -67,6 +74,12 @@ table{border-collapse:collapse;width:100%;margin-top:8px}th,td{text-align:start;
   <button id="say" class="ghost">Listen</button><button id="eg" class="ghost">Examples</button><button id="undo" class="ghost wide" disabled>Undo</button></div>
  <div class="bar"><i id="fill"></i></div><p id="stat"></p>
  <div id="acct" hidden><p id="who" aria-live="polite"></p><button id="del" class="ghost" hidden>Delete my data</button></div>
+</div></section>
+<section class="band" id="days"><div class="in">
+ <h2>Words learnt each day</h2>
+ <div id="heat" tabindex="0" role="region" aria-label="Calendar of words learnt, last 12 months"><div id="grid" aria-hidden="true"></div></div>
+ <div class="scale"></div><p id="day"></p>
+ <details><summary>Show as a list</summary><table><thead><tr><th>Day</th><th>Words learnt</th></tr></thead><tbody id="dayt"></tbody></table></details>
 </div></section>
 <section class="band"><div class="in">
  <h2>Find a word</h2>
@@ -93,7 +106,7 @@ table{border-collapse:collapse;width:100%;margin-top:8px}th,td{text-align:start;
 </div></section>
 <footer class="band"><div class="in">
  <p>Most meanings come straight from a dictionary and haven't been checked by a Thai speaker. Some words are rude or slang. A Sanskrit link shows a related word, sometimes through Pali or Khmer, and its meaning may have shifted.</p>
- <p id="privacy">Privacy: without signing in, your progress stays in this browser. If you sign in, Google Firebase stores your name, email address, profile picture link and word progress, so your words follow you to other devices. They are used only for that. "Delete my data" removes your online account and words. Questions: <a href="https://github.com/arviman/thaisaurus/issues">GitHub</a> (public, so leave out private details).</p>
+ <p id="privacy">Privacy: without signing in, your progress stays in this browser. If you sign in, Google Firebase stores your name, email address, profile picture link, settings and word progress, including when you marked each word, so they follow you to other devices. They are used only for that. "Delete my data" removes your online account and words. Questions: <a href="https://github.com/arviman/thaisaurus/issues">GitHub</a> (public, so leave out private details).</p>
  <p>The sound map is inspired by the way Stuart Jay Raj teaches Thai through its Indian roots, in <i>Cracking Thai Fundamentals</i>. This app is independent and is not connected with or endorsed by him.</p>
  <p>Meanings and pronunciation: <a href="https://en.wiktionary.org/wiki/Category:Thai_lemmas">Wiktionary</a> contributors, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, shortened and partly rewritten, via <a href="https://kaikki.org/dictionary/Thai/">kaikki.org</a>. Kham Mueang words: Wiktionary and the <a href="https://en.wikipedia.org/wiki/Northern_Thai_language">Northern Thai</a> article on Wikipedia, with a few common phrases and the Central Thai pairs added by hand. Accents and spelling vary by province, and the sounds are shown without tones. Word order: <a href="https://github.com/hermitdave/FrequencyWords">FrequencyWords</a> film subtitles and the corpora in <a href="https://github.com/PyThaiNLP/pythainlp">PyThaiNLP</a>. This list is shared under the same CC BY-SA licence.</p>
  <p>Example sentences: <a href="https://tatoeba.org">Tatoeba</a> contributors, <a href="https://creativecommons.org/licenses/by/2.0/fr/">CC BY 2.0 FR</a>, and Wiktionary, some with the English tidied. Each links to its source. The rest were written by AI and are marked. The romanised lines are put together word by word, so a few may be wrong.</p>
@@ -101,14 +114,32 @@ table{border-collapse:collapse;width:100%;margin-top:8px}th,td{text-align:start;
 <script>
 {
 const $=i=>document.getElementById(i),KEY='thai-words-v1';
-let W=[],T=[],N=[],EX=new Map(),by=new Map(),st={known:[],learn:[],range:1000,lang:'th',at:{},uid:''},at={},onmark=()=>{},known=new Set(),learn=[],cur=null,shown=false,turn=0,last=null,limit=60,hits=[];
+let W=[],T=[],N=[],EX=new Map(),by=new Map(),st={known:[],learn:[],range:1000,lang:'th',at:{},opt:{},uid:''},at={},opt={},onmark=()=>{},known=new Set(),learn=[],cur=null,shown=false,turn=0,last=null,limit=60,hits=[];
 try{st={...st,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{}
-known=new Set(st.known);learn=[...st.learn];at={...st.at};
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({known:[...known],learn,range:$('range').value,lang:$('lang').value,at,uid:st.uid}))}catch{}};
+known=new Set(st.known);learn=[...st.learn];at={...st.at};opt={...st.opt};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({known:[...known],learn,range:$('range').value,lang:$('lang').value,at,opt,uid:st.uid}))}catch{}heat()};
+// Words learnt per day, from the time each known word was marked, in this device's time zone.
+// ponytail: a word unmarked and marked again moves to the new day; keep a separate first-learnt time if that matters
+const LEVELS=['None','1–5','6–10','11–30','31–50','51+'],level=n=>n>50?5:n>30?4:n>10?3:n>5?2:n?1:0,dated=d=>d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}),many=n=>`${n.toLocaleString()} word${n==1?'':'s'}`;
+let rest='';
+function heat(){
+ const by={},t=new Date(),back=364+t.getDay(),cells=[],rows=[];let old=0,sum=0,today=0,month=-1,col=2;
+ for(const w of known){if(!(at[w]>1e12)){old++;continue}const k=new Date(at[w]).toDateString();by[k]=(by[k]||0)+1}
+ const put=(e,c,r)=>{e.style.gridArea=`${r}/${c}`;cells.push(e);return e};
+ put(el('span','wd'),1,1).style.gridRowEnd=9;['Mon','Wed','Fri'].forEach((x,i)=>put(el('span','wd',x),1,3+2*i));
+ for(let i=back;i>=0;i--){const d=new Date(t.getFullYear(),t.getMonth(),t.getDate()-i),n=by[d.toDateString()]||0,r=d.getDay();
+  if(r==0&&i<back)col++;if(r==0&&d.getMonth()!=month){month=d.getMonth();if(d.getDate()<15&&i>14)put(el('span','',d.toLocaleDateString('en-GB',{month:'short'})),col,1)}
+  const c=put(el('i'),col,r+2);c.dataset.v=level(n);c.dataset.t=`${dated(d)}: ${many(n)} learnt`;sum+=n;if(!i)today=n;
+  if(n){const tr=el('tr');tr.append(el('td','',dated(d)),el('td','',n));rows.unshift(tr)}}
+ const first=!$('grid').childElementCount;$('grid').replaceChildren(...cells);if(first)$('heat').scrollLeft=1e5;
+ $('dayt').replaceChildren(...rows);$('day').textContent=rest=`Today: ${many(today)}. Last 12 months: ${many(sum)}.${old?` ${many(old)} marked before dates were kept ${old==1?'is':'are'} not shown.`:''}`}
+const point=e=>{$('grid').querySelector('.on')?.classList.remove('on');const c=e.target.closest('i');if(c)c.classList.add('on');$('day').textContent=c?c.dataset.t:rest};
+$('grid').onpointerover=$('grid').onclick=point;$('grid').onpointerleave=e=>{if(e.pointerType=='mouse')point({target:$('grid')})};
 // rough sound key, so "suay", "khrap" and "ngam" find sǔai, kráp and ngaam
 const sound=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\s-]/g,'').replace(/(.)\1+/g,'$1').replace(/ɔ/g,'o').replace(/ɛ/g,'ae').replace(/ʉ|ue/g,'u').replace(/ə/g,'oe').replace(/bp|ph/g,'p').replace(/dt|th/g,'t').replace(/kh/g,'k').replace(/(^|[^n])g/g,'$1k').replace(/y/g,'i').replace(/w/g,'o');
 function csv(t){const out=[];let r=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}else if(c=='"')q=true;else if(c==','){r.push(f);f=''}else if(c=='\n'){r.push(f.replace(/\r$/,''));out.push(r);r=[];f=''}else f+=c}if(f||r.length){r.push(f);out.push(r)}return out}
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+LEVELS.forEach((x,i)=>{const s=el('span'),b=el('i');b.dataset.v=i;s.append(b,x);document.querySelector('.scale').append(s)});
 // Speech comes from the device. If nothing starts, say so instead of staying silent.
 let talk=null,hush=0;
 const note=t=>{$('toast').textContent=t;clearTimeout(hush);hush=setTimeout(()=>$('toast').textContent='',9000)};
@@ -126,7 +157,10 @@ function examples(w){
   th.split(w.th).forEach((x,i)=>{if(i)b.append(el('mark','',w.th));b.append(x)});if(all.length>1)d.append(el('h3','',use));d.append(b);if(rom)d.append(el('small','',rom));d.append(el('p','',en));
   const s=el('small','',src=='C'?'Written by AI, not checked by a Thai speaker':'From ');if(src!='C'){const a=el('a','',src[0]=='W'?'Wiktionary':'Tatoeba');a.href=src[0]=='W'?'https://en.wiktionary.org/wiki/'+encodeURIComponent(src.slice(2))+'#Thai':'https://tatoeba.org/en/sentences/show/'+src;a.target='_blank';a.rel='noopener';s.append(a)}d.append(s);return d}));
  $('exs').showModal();$('exs').scrollTop=0}
-$('exx').onclick=()=>$('exs').close();$('exs').onclick=e=>{if(e.target==$('exs'))$('exs').close()};
+for(const[d,x]of[['exs','exx'],['set','setx']]){$(x).onclick=()=>$(d).close();$(d).onclick=e=>{if(e.target==$(d))$(d).close()}}
+// Each setting is [1 or 0, time changed] and travels with the words under a # key, so the newest choice wins on every device.
+$('gear').onclick=()=>{$('roman').checked=!!opt.roman?.[0];$('setn').textContent=st.uid?'Saved with your account.':'Saved in this browser. Sign in to keep your choices on every device.';$('set').showModal()};
+$('roman').onchange=e=>{opt.roman=[+e.target.checked,Math.max(now(),(opt.roman?.[1]||0)+1)];save();card();onmark()};
 // The accent on each syllable of the romanisation is its tone. Kham Mueang has its own tones and no marks here, so it gets no lines.
 const TONES={mid:'M3 12Q20 12 33 14',low:'M3 15Q14 20 33 22',falling:'M3 6Q16-3 33 22',high:'M3 11Q20 11 33 2',rising:'M3 16Q17 31 33 3'};
 const syllables=r=>r.split(/[-–\s]+/).filter(Boolean),tone=y=>({'\u0300':'low','\u0302':'falling','\u0301':'high','\u030c':'rising'})[y.normalize('NFD').match(/[\u0300-\u0302\u030c]/)?.[0]]||'mid';
@@ -139,7 +173,7 @@ function pick(){
  const fresh=W.find(w=>inSet(w)&&!known.has(w.id)&&!learn.includes(w.id));
  turn++;cur=(turn%4==0||!fresh)&&due.length?by.get(due[0]):fresh||by.get(learn.find(t=>inSet(by.get(t))))||null;shown=false;card()}
 function card(){
- $('word').textContent=$('formal').textContent=cur?cur.th:'เก่งมาก';$('rom').replaceChildren(...(!cur?['You know every word in this set']:!shown?[]:cur.lang=='nod'?[cur.rom]:syllables(cur.rom).map(y=>{const b=el('span','syl'),t=tone(y);b.append(curve(t),y,el('small','',t));return b})));
+ $('word').textContent=$('formal').textContent=cur?cur.th:'เก่งมาก';$('rom').replaceChildren(...(!cur?['You know every word in this set']:!shown&&!opt.roman?.[0]?[]:cur.lang=='nod'?[cur.rom]:syllables(cur.rom).map(y=>{const b=el('span','syl'),t=tone(y);b.append(curve(t),y,el('small','',t));return b})));
  $('eng').replaceChildren(...(cur&&shown?cur.en.split(' | ').map(x=>el('div','',x)):[]));
  $('flip').textContent=shown?'Hide meaning':'Show meaning';for(const i of ['flip','again','know','say'])$(i).disabled=!cur||i=='say'&&cur.lang=='nod';$('eg').disabled=!egs(cur);$('undo').disabled=!last;
  const set=W.filter(inSet),n=set.length,k=set.filter(w=>known.has(w.id)).length,l=learn.filter(t=>inSet(by.get(t))).length;
@@ -149,8 +183,8 @@ function card(){
 const now=()=>Date.now();
 function put(t,to){known.delete(t);learn=learn.filter(x=>x!==t);if(to=='known')known.add(t);if(to=='learn')learn.push(t)}
 function mark(t,to){last={id:t,was:known.has(t)?'known':learn.includes(t)?'learn':'',cur};put(t,to);at[t]=Math.max(now(),(at[t]||0)+1);save();onmark()}
-const words=()=>{const o={};for(const t of new Set([...Object.keys(at),...known,...learn]))o[t]=[known.has(t)?'k':learn.includes(t)?'l':'',at[t]||1];return o};
-function merge(o){let n=0;for(const[t,v]of Object.entries(o||{})){if(!Array.isArray(v)||typeof v[1]!='number')continue;const mine=at[t]||(known.has(t)||learn.includes(t)?1:0);const is=known.has(t)?'k':learn.includes(t)?'l':'';if(v[1]>mine||v[1]==mine&&v[0]!=is){put(t,{k:'known',l:'learn'}[v[0]]||'');at[t]=v[1];n++}}return n}
+const words=()=>{const o={};for(const t of new Set([...Object.keys(at),...known,...learn]))o[t]=[known.has(t)?'k':learn.includes(t)?'l':'',at[t]||1];for(const k in opt)o['#'+k]=opt[k];return o};
+function merge(o){let n=0;for(const[t,v]of Object.entries(o||{})){if(!Array.isArray(v)||typeof v[1]!='number')continue;if(t[0]=='#'){const k=t.slice(1);if(v[1]>(opt[k]?.[1]||0)){opt[k]=v;n++}continue}const mine=at[t]||(known.has(t)||learn.includes(t)?1:0);const is=known.has(t)?'k':learn.includes(t)?'l':'';if(v[1]>mine||v[1]==mine&&v[0]!=is){put(t,{k:'known',l:'learn'}[v[0]]||'');at[t]=v[1];n++}}return n}
 function find(){
  const q=$('q').value.trim().toLowerCase(),s=$('show').value,k=/[a-z]/.test(q)?sound(q):'',L=new Set(learn);
  hits=W.filter(w=>s=='all'||(s=='sa'?!!w.sa:s=='known'?known.has(w.id):s=='learn'?L.has(w.id):!known.has(w.id)&&!L.has(w.id)));
@@ -170,7 +204,7 @@ const flip=()=>{if(cur){shown=!shown;card()}};
 $('flip').onclick=flip;$('know').onclick=()=>answer('known');$('again').onclick=()=>answer('learn');$('say').onclick=()=>cur&&say(cur.th);$('eg').onclick=()=>egs(cur)&&examples(cur);
 $('undo').onclick=()=>{if(!last)return;const u=last;mark(u.id,u.was);cur=u.cur;last=null;shown=false;card();find()};
 $('range').onchange=()=>{save();pick()};$('lang').onchange=()=>{$('show').value='all';save();lang()};$('q').oninput=$('show').onchange=()=>{limit=60;find()};$('more').onclick=()=>{limit+=100;draw()};
-addEventListener('keydown',e=>{if($('exs').open||/INPUT|SELECT|BUTTON/.test(e.target.tagName)||e.metaKey||e.ctrlKey)return;if(e.key==' '){e.preventDefault();flip()}if(e.key=='1')answer('learn');if(e.key=='2')answer('known')});
+addEventListener('keydown',e=>{if(document.querySelector('dialog[open]')||/INPUT|SELECT|BUTTON/.test(e.target.tagName)||e.metaKey||e.ctrlKey)return;if(e.key==' '){e.preventDefault();flip()}if(e.key=='1')answer('learn');if(e.key=='2')answer('known')});
 // letter, Devanagari, sound at the start of a syllable; columns 1 to 5 of each row are mid, high, low, low, low
 const ROWS=[['Throat','กकk ขखkh คगkh ฆघkh งङng'],['Palate','จचj ฉछch ชजch ฌझch ญञy'],['Tongue curled back (now said like the next row)','ฏटdt ฐठth ฑडth ฒढth ณणn'],['Teeth','ตतdt ถथth ทदth ธधth นनn'],['Lips','ปपbp ผफph พबph ภभph มमm']],
  REST=['ยयy','รरr','ลलl','ววw','ศशs/high','ษषs/high','สसs/high','หहh/high','ฬळl','อअsilent, or carries a vowel/mid','ด-d/mid','บ-b/mid','ฎ-d/mid','ฝ-f/high','ฟ-f','ซ-s','ฮ-h'];
@@ -184,7 +218,7 @@ function sounds(){for(const[n,l]of ROWS){$('map').append(el('p','',n));l.split('
  for(const x of REST)$('rest').append(letter(x,x.split('/')[1]||'low',''));$('map').querySelector('button').click()}
 for(const[t,x]of[['mid','stay level'],['low','start low, sink a little'],['falling','start high, drop'],['high','start above the middle, climb'],['rising','dip, then climb']]){const b=el('span');b.append(curve(t),`${t}: ${x}`);$('tones').append(b)}
 async function start(){
- $('range').value=String(st.range);
+ $('range').value=String(st.range);heat();
  const eg=fetch('examples.csv').then(r=>r.ok?r.text():'').then(t=>{for(const[n,...x]of csv(t).slice(1)){const k=+n;if(!EX.has(k))EX.set(k,[]);EX.get(k).push(x)}}).catch(()=>{});
  const load=async(f,lang)=>{const r=await fetch(f);if(!r.ok)throw 0;
   return csv((await r.text()).replace(/^\ufeff/,'')).slice(1).map(([n,th,rom,en,sa='',ct=''])=>({n:+n,th,rom,en,sa,ct,lang,id:lang=='th'?th:lang+':'+th,key:sound(rom),words:en.toLowerCase().replace(/\([^)]*\)/g,'').split(/\s*[;,|]\s*/).map(x=>x.trim().replace(/^to /,''))}))};
@@ -198,7 +232,7 @@ const ready=start();
  const app=A.initializeApp({apiKey:'AIzaSyBXkbh3sVgC9FGPMc3rsXea0nM0Q7Q4Vbo',authDomain:'thai-words-fbdab.firebaseapp.com',projectId:'thai-words-fbdab',appId:'1:216492375600:web:19b1252f531fac9362f7f5'}),auth=U.getAuth(app),db=F.getFirestore(app),google=new U.GoogleAuthProvider();
  let timer=0,busy=null,sure=false;
  const say=t=>{$('who').textContent=t},name=()=>auth.currentUser?.displayName||auth.currentUser?.email||'your account';
- const clear=()=>{known=new Set();learn=[];at={};last=null;st.uid='';save();pick();find()};
+ const clear=()=>{known=new Set();learn=[];at={};opt={};last=null;st.uid='';save();pick();find()};
  const once=async()=>{const u=auth.currentUser;if(!u)return true;clearTimeout(timer);const d=F.doc(db,'users',u.uid);
   try{let got={},sent='';
    await F.runTransaction(db,async tx=>{const x=await tx.get(d);got=x.exists()?JSON.parse(x.data().words):{};
